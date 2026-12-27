@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "name": "audio-arxiv",
+  "description": "Statik sayt + bitta serverless funksiya (tashrif sanagichi)",
+  "dependencies": {
+    "redis": "^4.7.1"
+  }
+}

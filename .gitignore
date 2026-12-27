@@ -9,3 +9,6 @@ __pycache__/
 *.part
 .DS_Store
 Thumbs.db
+
+# serverless funksiya bogliqliklari
+node_modules/
