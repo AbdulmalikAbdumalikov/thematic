@@ -413,6 +413,44 @@
     el.about.hidden = false;
   }
 
+  /* ---------------- faol vaqt ---------------- */
+
+  /* Har 60 soniyada bitta "daqiqa" yuboriladi. Faol deb hisoblanadi:
+     sahifa ko'rinib turgan bo'lsa VA audio o'ynayotgan bo'lsa yoki
+     oxirgi 5 daqiqa ichida biror harakat bo'lgan bo'lsa. Shunday qilib
+     ochiq qolib ketgan varaq soatlab vaqt yozib ketmaydi. */
+  var lastAct = Date.now();
+  var IDLE_MS = 5 * 60 * 1000;
+
+  function markActive() { lastAct = Date.now(); }
+
+  function isActive() {
+    if (document.hidden) return false;
+    if (!el.audio.paused) return true;   // eshitayotgan bo'lsa harakat shart emas
+    return Date.now() - lastAct < IDLE_MS;
+  }
+
+  function beat() {
+    if (!isActive() || !window.fetch) return;
+    fetch('/api/visits?beat=1', { method: 'POST' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && visitStats) { visitStats.minutes = d.minutes; visitStats.today = d.today; }
+      })
+      .catch(function () { /* sanagich ishlamasa sayt baribir ishlayveradi */ });
+  }
+
+  function startBeat() {
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+      window.addEventListener(ev, markActive, { passive: true });
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (!document.hidden) markActive();
+    });
+    // birinchi daqiqa 60 soniyadan keyin yoziladi - qisqa kirish sanalmaydi
+    window.setInterval(beat, 60000);
+  }
+
   /* ---------------- yig'iluvchi sarlavha ---------------- */
 
   var compact = false;
@@ -957,6 +995,7 @@
 
     onScroll();
     loadVisitors();
+    startBeat();
 
     syncPlayerHeight();
     syncTopHeight();

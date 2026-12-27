@@ -1,10 +1,11 @@
-/* Tashrif sanagichi — Vercel serverless funksiyasi.
+/* Tashrif va faol vaqt sanagichi — Vercel serverless funksiyasi.
  *
- * POST /api/visits?new=1  -> ko'rishni +1, yangi odamni ham +1
- * POST /api/visits?new=0  -> faqat ko'rishni +1
- * GET  /api/visits        -> hech narsani oshirmaydi, faqat o'qiydi
+ * POST /api/visits?new=1   -> ko'rishni +1, yangi odamni ham +1
+ * POST /api/visits?new=0   -> faqat ko'rishni +1
+ * POST /api/visits?beat=1  -> faol vaqtga +1 daqiqa (sayt har 60 soniyada yuboradi)
+ * GET  /api/visits         -> hech narsani oshirmaydi, faqat o'qiydi
  *
- * Javob: { "people": 123, "views": 456 }
+ * Javob: { "people": 9, "views": 13, "minutes": 420, "today": 35 }
  *
  * Ikki xil ombor bilan ishlaydi:
  *   1) REDIS_URL  — oddiy Redis (Redis Cloud va h.k.), TCP orqali
@@ -20,6 +21,16 @@ var REST_TOKEN_RE = /(^|_)(KV_REST_API_TOKEN|UPSTASH_REDIS_REST_TOKEN)$/;
 
 var KEY_PEOPLE = 'aa:people';
 var KEY_VIEWS = 'aa:views';
+var KEY_MIN = 'aa:minutes';
+
+// kunlik kalitlar 400 kundan keyin o'zi o'chadi — ombor to'lib ketmaydi
+var DAY_TTL = 400 * 24 * 60 * 60;
+// kun chegarasi Toshkent vaqti bo'yicha (UTC+5)
+var TZ_SHIFT = 5 * 60 * 60 * 1000;
+
+function dayKey() {
+  return 'aa:min:' + new Date(Date.now() + TZ_SHIFT).toISOString().slice(0, 10);
+}
 
 function envOne(pattern) {
   var names = Object.keys(process.env);
@@ -34,13 +45,36 @@ function toNum(x) {
   return isFinite(n) && n > 0 ? n : 0;
 }
 
+/* ---- Bajariladigan buyruqlar ro'yxati ---- */
+
+function buildCmds(mode) {
+  var day = dayKey();
+  if (mode === 'beat') {
+    // EXPIRE har safar yangilanadi: kalit oxirgi yozuvdan 400 kun yashaydi
+    return [['INCR', KEY_MIN], ['INCR', day], ['EXPIRE', day, String(DAY_TTL)]];
+  }
+  if (mode === 'new') {
+    return [['INCR', KEY_PEOPLE], ['INCR', KEY_VIEWS], ['GET', KEY_MIN], ['GET', day]];
+  }
+  if (mode === 'visit') {
+    return [['GET', KEY_PEOPLE], ['INCR', KEY_VIEWS], ['GET', KEY_MIN], ['GET', day]];
+  }
+  return [['GET', KEY_PEOPLE], ['GET', KEY_VIEWS], ['GET', KEY_MIN], ['GET', day]];
+}
+
+function shape(mode, out) {
+  if (mode === 'beat') return { minutes: toNum(out[0]), today: toNum(out[1]) };
+  return {
+    people: toNum(out[0]),
+    views: toNum(out[1]),
+    minutes: toNum(out[2]),
+    today: toNum(out[3])
+  };
+}
+
 /* ---- 1-yo'l: Upstash REST (ulanish kerak emas) ---- */
 
-async function viaRest(base, token, isWrite, isNew) {
-  var cmds = isWrite
-    ? [[isNew ? 'INCR' : 'GET', KEY_PEOPLE], ['INCR', KEY_VIEWS]]
-    : [['GET', KEY_PEOPLE], ['GET', KEY_VIEWS]];
-
+async function viaRest(base, token, cmds) {
   var r = await fetch(base.replace(/\/+$/, '') + '/pipeline', {
     method: 'POST',
     headers: { 'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json' },
@@ -48,7 +82,7 @@ async function viaRest(base, token, isWrite, isNew) {
   });
   if (!r.ok) throw new Error('rest ' + r.status);
   var out = await r.json();
-  return { people: toNum(out[0] && out[0].result), views: toNum(out[1] && out[1].result) };
+  return out.map(function (x) { return x && x.result; });
 }
 
 /* ---- 2-yo'l: oddiy Redis (TCP) ---- */
@@ -65,25 +99,22 @@ async function getClient(url) {
   return client;
 }
 
-async function viaRedis(url, isWrite, isNew) {
+async function viaRedis(url, cmds) {
   var c = await getClient(url);
-  var tx = c.multi();
-  if (isWrite) {
-    if (isNew) tx.incr(KEY_PEOPLE); else tx.get(KEY_PEOPLE);
-    tx.incr(KEY_VIEWS);
-  } else {
-    tx.get(KEY_PEOPLE);
-    tx.get(KEY_VIEWS);
-  }
-  var out = await tx.exec();
-  return { people: toNum(out[0]), views: toNum(out[1]) };
+  // birvarakayiga yuboriladi: node-redis ularni bitta paketga yig'adi
+  return Promise.all(cmds.map(function (cmd) { return c.sendCommand(cmd); }));
 }
 
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
 
+  var q = req.query || {};
   var isWrite = req.method === 'POST';
-  var isNew = isWrite && String((req.query && req.query['new']) || '') === '1';
+  var mode = 'read';
+  if (isWrite) {
+    if (String(q.beat || '') === '1') mode = 'beat';
+    else mode = String(q['new'] || '') === '1' ? 'new' : 'visit';
+  }
 
   var restUrl = envOne(REST_URL_RE);
   var restToken = envOne(REST_TOKEN_RE);
@@ -96,10 +127,11 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    var data = (restUrl && restToken)
-      ? await viaRest(restUrl, restToken, isWrite, isNew)
-      : await viaRedis(redisUrl, isWrite, isNew);
-    res.status(200).json(data);
+    var cmds = buildCmds(mode);
+    var out = (restUrl && restToken)
+      ? await viaRest(restUrl, restToken, cmds)
+      : await viaRedis(redisUrl, cmds);
+    res.status(200).json(shape(mode, out));
   } catch (e) {
     // Ulanish buzilgan bo'lsa keyingi chaqiruv yangisini ochsin
     try { if (client) { client.destroy ? client.destroy() : client.disconnect(); } } catch (e2) {}
