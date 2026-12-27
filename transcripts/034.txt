@@ -1,86 +1,82 @@
 [00:00] You will hear a woman talking to a doctor at a clinic about a medical problem.
 [00:07] First, you have some time to look at questions one to four.
-[00:12] You will see that there is an example that has been done for you.
-[00:36] On this occasion only, the conversation relating to this will be played first.
-[00:42] Hey, come and take a seat.
+[00:32] You will see that there is an example that has been done for you.
+[00:37] On this occasion only, the conversation relating to this will be played first.
+[00:46] Hey, come and take a seat.
 [00:48] Thank you.
 [00:49] My name's Carl Rogers and I'm one of the doctors here at the Total Health Clinic.
-[00:53] So I understand this is your first visit to the clinic?
-[00:55] Yes it is.
-[00:56] Okay, well I hope you'll be very happy with the service you receive here.
-[01:00] So if it's alright with you, I'll take a few details to help me give you the best possible service.
+[00:52] So I understand this is your first visit to the clinic?
+[00:55] Yes, it is.
+[00:56] Okay.
+[00:57] Well, I hope you'll be very happy with the service you receive here.
+[01:00] So if it's all right with you, I'll take a few details to help me give you the best possible
+[01:04] service.
 [01:05] Sure.
-[01:06] So can I check first of all that we have the correct personal details for you?
+[01:06] So can I check, first of all, that we have the correct personal details for you?
 [01:11] So your full name is Julie-Ann Garcia.
 [01:14] That's correct.
-[01:15] The woman's name is Julie-Ann Garcia.
-[01:22] So Garcia has been written in the space.
-[01:27] Now we shall begin.
-[01:30] You should answer the questions as you listen because you will not hear the recording a second time.
+[01:18] The woman's name is Julie-Ann Garcia.
+[01:21] So Garcia has been written in the space. Now we shall begin. You should answer the
+[01:31] questions as you listen because you will not hear the recording a second time.
 [01:38] Listen carefully and answer questions one to four.
-[01:46] Come and take a seat.
-[01:47] Thank you.
-[01:48] My name's Carl Rogers and I'm one of the doctors here at the Total Health Clinic.
-[01:52] So I understand this is your first visit to the clinic.
-[01:54] Yes it is.
+[01:46] Come and take a seat. Thank you.
+[01:49] My name's Carl Rogers and I'm one of the doctors here at the Total Health Clinic.
+[01:53] So I understand this is your first visit to the clinic?
 [01:55] Yes it is.
-[01:56] OK.
-[01:57] Well I hope you'll be very happy with the service you receive here.
-[02:00] So if it's all right with you, I'll take a few details to help me give you the best possible
-[02:05] service.
-[02:06] Sure.
-[02:07] So can I check first of all that we have the correct personal details for you?
+[01:56] OK. Well I hope you'll be very happy with the service you receive here.
+[02:00] So if it's alright with you, I'll take a few details to help me give you the best possible service.
+[02:05] Sure.
+[02:06] So, can I check first of all that we have the correct personal details for you?
 [02:11] So your full name is Julie Ann Garcia.
 [02:14] That's correct.
-[02:15] Perfect.
-[02:16] And can I have a contact phone number?
+[02:15] Perfect. And can I have a contact phone number?
 [02:19] It's 219-442-9785.
 [02:23] Okay, and then can I just check that we have the correct date of birth?
-[02:27] October 10, 1992.
-[02:29] Oh, I actually have 1991.
-[02:32] I'll just correct that now.
-[02:35] Right, so that's all good.
-[02:37] Now I just need a few more personal details.
-[02:40] Do you have an occupation, either full-time or part-time?
-[02:43] Yes, I work full-time in Esterhazy's, you know, the restaurant chain.
-[02:48] I started off as a waitress there a few years ago, and I'm a manager
-[02:52] now.
-[02:53] know them yeah they're down on 114th Street aren't they? That's right. Yeah
-[02:58] I've been there a few times I just love their salads. That's good to hear. Right
-[03:03] so one more thing I need to know before we talk about why you're here Julie and
-[03:07] that's the name of your insurance company. It's Cauley Life Insurance
-[03:11] that's C-A-W-L-E-Y. Excellent thank you so much. Before you hear the rest of the
-[03:22] conversation you have some time to look at questions five to ten now listen and
-[03:58] answer questions five to ten now Julie let's look at how we can help you so
-[04:08] tell me a little about what brought you here today well I've been getting a pain
-[04:12] in my knee the left one not very serious at first but it's gotten worse so I
-[04:18] thought I ought to see someone about it that's certainly the right decision so
+[02:28] October 10, 1992.
+[02:30] Oh, I actually have 1991. I'll just correct that now. Right, so that's all good. Now I
+[02:37] just need a few more personal details. Do you have an occupation, either full-time or
+[02:42] part-time?
+[02:43] Yes, I work full-time in Esterhazy's. You know, the restaurant chain. I started off
+[02:49] as a waitress there a few years ago, and I'm a manager now.
+[02:53] Oh, I know them. Yeah, they're down on 114th Street, aren't they?
+[02:57] Uh, that's right.
+[02:58] Yeah, I've been there a few times. I just love their salads.
+[03:01] That's good to hear.
+[03:03] Right, so one more thing I need to know before we talk about why you're here, Julie, and
+[03:07] that's the name of your insurance company.
+[03:09] It's Cauley Life Insurance. That's C-A-W-L-E-Y.
+[03:15] Excellent. Thank you so much.
+[03:20] Before you hear the rest of the conversation, you have some time to look at questions five
+[03:26] to ten. Now listen and answer questions five to ten.
+[04:05] Now, Julie, let's look at how we can help you. So tell me a little about what brought
+[04:09] you here today. Well, I've been getting a pain in my knee,
+[04:13] the left one. Not very serious at first, but it's gotten worse, so I thought I ought to
+[04:19] see someone about it.
+[04:20] That's certainly the right decision.
 [04:22] So how long have you been aware of this pain?
 [04:24] Is it just a few days, or is it longer than that?
 [04:27] Longer.
-[04:29] It's been worse for the last couple of days, but it's three weeks since I first
-[04:33] noticed it.
-[04:35] It came on quite gradually, though, so I kind of ignored it at first.
+[04:28] It's been worse for the last couple of days, but it's three weeks since I first noticed
+[04:34] it.
+[04:34] It came on quite gradually, though, so I kind of ignored it at first.
 [04:39] And have you taken any medication yourself, or treated it in any way?
-[04:42] Um, yeah, I've been taking medication to deal with the pain, Tylenol, and that works
-[04:48] okay for a few hours, but I don't like to keep taking it.
+[04:42] Um, yeah, I've been taking medication to deal with the pain, Tylenol, and that works okay
+[04:48] for a few hours, but I don't like to keep taking it.
 [04:52] Okay, and what about heat treatment? Have you tried applying heat at all?
 [04:56] No, but I have been using ice on it for the last few days.
-[05:00] And does that seem to help the pain at all?
-[05:03] A little, yes.
-[05:04] Good. Now you look as if you're quite fit normally.
-[05:07] I am, yes.
-[05:08] So do you do any sport on a regular basis?
-[05:11] Yes, I play a lot of tennis. I belong to a club, so I go there a lot.
-[05:15] I'm quite competitive, so I enjoy that side of it as well as the exercise,
-[05:20] But I haven't gone since this started sure and you do any other types of exercise
-[05:25] Yeah, I sometimes do a little swimming, but usually just when I'm on vacation
-[05:30] But normally I go running a few times a week. Maybe three or four times mmm
-[05:35] So your legs are getting quite a pounding, but you haven't had any problems up to now. No not with my legs
-[05:41] I did have an accident last year when I slipped and hurt my shoulder, but that's better now
-[05:46] Excellent. And do you have any allergies? No, none that I'm aware of.
-[05:51] And do you take any medication on a regular basis?
-[05:54] Well, I take vitamins, but that's all. I'm generally very healthy.
-[05:58] Okay. Well, let's have a closer look and see what might be causing this problem.
-[06:02] If you can just get up...
-[06:08] You now have half a minute to check your answers.
+[05:00] And does that seem to help the pain at all? A little, yes.
+[05:04] Good. Now, you look as if you're quite fit normally. I am, yes.
+[05:08] So do you do any sport on a regular basis? Yes, I play a lot of tennis.
+[05:13] I belong to a club, so I go there a lot. I'm quite
+[05:16] competitive, so I enjoy that side of it as well as the exercise, but I haven't gone since
+[05:21] this started.
+[05:22] Sure. And you do any other types of exercise?
+[05:25] Yeah, I sometimes do a little swimming, but usually just when I'm on vacation. But normally
+[05:31] I go running a few times a week, maybe three or four times.
+[05:35] Hmm. So your legs are getting quite a pounding, but you haven't had any problems up to now.
+[05:40] No, not with my legs. I did have an accident last year when I slipped and hurt my shoulder,
+[05:45] but that's better now. Excellent. And do you have any allergies? No, none that I'm
+[05:51] aware of. And do you take any medication on a regular basis? Well, I take vitamins,
+[05:56] but that's all. I'm generally very healthy. Okay, well let's have a closer
+[06:00] look and see what might be causing this problem. If you can just get up. You now
+[06:08] have half a minute to check your answers.

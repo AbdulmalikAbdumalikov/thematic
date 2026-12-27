@@ -1,70 +1,55 @@
 [00:00] You will hear a woman phoning a company that converts old photographs to digital format.
 [00:07] First you have some time to look at questions one to three.
-[00:12] Now listen carefully and answer questions one to three.
+[00:26] Now listen carefully and answer questions one to three.
 [00:34] Hello picture rep, can I help you?
 [00:36] Oh hi, I saw your advertisement about copying pictures to disk and I'd like a bit more information about what you do.
 [00:45] Sure, what would you like to know?
 [00:47] Well, I've got a box full of old family photos that's been up in the attic for years.
-[00:54] Some of them must be 50 or 60 years old, and I'd like to get them converted to digital format.
-[01:01] Sure, we can do that for you.
-[01:03] Right. And what about size? The photos are all sorts of sizes. Are there any restrictions?
+[00:55] Some of them must be 50 or 60 years old, and I'd like to get them converted to digital format.
+[01:02] Sure, we can do that for you.
+[01:04] Right. And what about size? The photos are all sorts of sizes. Are there any restrictions?
 [01:12] Well, the maximum size of photo we can do with our normal service is 30 centimetres
-[01:19] and each picture must be at least 4 centimetres. That's the minimum we can cope with.
-[01:24] Well, that should be fine. And some of them are in a frame.
-[01:28] Should I take them out before I send them?
-[01:31] Yes, please. We can't copy them otherwise.
-[01:34] And also the photos must all be separate. They mustn't be stuck into an album.
-[01:39] OK, that's not a problem.
-[01:42] So can you give me an idea of how much this will cost?
-[01:46] I've got about 360 photos, I think.
-[01:50] We charge 195 pounds for 300 to 400 photos
-[01:55] for the basic service.
+[01:18] and each picture must be at least 4 centimetres. That's the minimum we can cope with.
+[01:24] Well, that should be fine. And some of them are in a frame. Should I take them out before I send them?
+[01:31] Yes, please. We can't copy them otherwise. And also the photos must all be separate.
+[01:37] They mustn't be stuck into an album.
+[01:39] OK, that's not a problem. So, can you give me an idea of how much this will cost? I've
+[01:46] got about 360 photos, I think.
+[01:50] We charge £195 for 300 to 400 photos for the basic service.
 [01:57] OK, and does that include the disc?
-[02:01] Yes, one disc, but you can get extra ones for five pounds each.
-[02:06] That's good.
-[02:07] So, do I need to pay when I send you the photos?
+[02:01] Yes, one disc, but you can get extra ones for £5 each.
+[02:05] That's good. So do I need to pay when I send you the photos?
 [02:11] No, we won't need anything until we've actually copied the pictures.
 [02:15] Then we'll let you know how much it is, and once we've received the payments, we'll send the parcel off to you.
 [02:22] Right.
 [02:26] Before you hear the rest of the conversation, you have some time to look at questions 4 to 10.
 [03:03] Now listen and answer questions 4 to 10.
 [03:09] Is there anything else you'd like to ask about our services?
-[03:13] Yes, I've roughly sorted out the photos into groups, according to what they're about.
+[03:14] Yes, I've roughly sorted out the photos into groups, according to what they're about.
 [03:20] So, can you keep them in those groups when you copy them?
-[03:24] Sure. We'll save each group in a different folder on the disk, and if you like, you can suggest a name for each folder.
+[03:24] Sure. We'll save each group in a different folder on the disk and, if you like, you can suggest a name for each folder.
 [03:32] So, I could have one called Grandparents, for instance.
 [03:36] Exactly.
-[03:38] And do you do anything besides scan the photos?
-[03:42] Like, can you make any improvements?
-[03:45] Yes, in the standard service each photo is checked
-[03:49] and we can sometimes touch up the colour a bit
-[03:52] or improve the contrast. That can make a big difference.
-[03:56] Okay, and some of the photos are actually quite fragile.
-[04:00] They won't get damaged in the process, will they?
-[04:03] No, if any look particularly fragile
-[04:07] we'd do them by hand.
-[04:08] We do realise how precious these old photos can be.
+[03:37] And do you do anything besides scan the photos? Like, can you make any improvements?
+[03:45] Yes. In the standard service, each photo is checked and we can sometimes touch up the colour a bit or improve the contrast. That can make a big difference.
+[03:56] Okay. And some of the photos are actually quite fragile. They won't get damaged in the process, will they?
+[04:03] No, if any look particularly fragile, we'd do them by hand.
+[04:09] We do realise how precious these old photos can be.
 [04:12] Sure.
-[04:13] And another thing is we can make changes to a photo if you want.
-[04:17] So if you want to remove an object from a photo
-[04:21] or maybe alter the background, we can do that.
-[04:25] Really?
-[04:26] I might be interested in that.
-[04:28] I'll have a look through the photos and see.
-[04:32] Oh, and talking of fixing photos,
-[04:35] I've got a few that aren't properly in focus.
+[04:13] And another thing is we can make changes to a photo if you want,
+[04:17] so if you want to remove an object from a photo or maybe alter the background, we can do that.
+[04:25] Really? I might be interested in that. I'll have a look through the photos and see.
+[04:31] Oh, and talking of fixing photos, I've got a few that aren't properly in focus.
 [04:38] Can you do anything to make that better?
 [04:41] No, I'm afraid that's one thing we can't do.
+[04:44] Okay.
 [04:45] Any other information I can give you?
-[04:49] How long will it all take?
+[04:48] Ah, oh, how long will it all take?
 [04:52] We aim to get the copying done in ten days.
 [04:55] Fine.
-[04:56] Right, well I'll get the photos packed up in a box and post them off to you.
-[05:02] If you've got a strong cardboard box, that's best.
+[04:56] Right, well, I'll get the photos packed up in a box and post them off to you.
+[05:02] Right. If you've got a strong cardboard box, that's best.
 [05:06] We've found that plastic ones sometimes break in the post.
-[05:10] OK.
-[05:11] Right.
-[05:12] Thanks for your help.
-[05:14] Bye.
+[05:10] OK. Right. Thanks for your help. Bye.
 [05:15] Bye.
 [05:18] You now have half a minute to check your answers.

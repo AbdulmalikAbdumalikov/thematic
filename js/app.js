@@ -18,6 +18,8 @@
     play: $('btn-play'), prev: $('btn-prev'), next: $('btn-next'),
     back: $('btn-back'), fwd: $('btn-fwd'),
     rate: $('btn-rate'), rates: $('rates'),
+    volBtn: $('btn-vol'), volPanel: $('volume'), volRange: $('vol'),
+    volNum: $('vol-num'), muteBtn: $('btn-mute'), volHint: $('vol-hint'),
     transcript: $('btn-transcript'),
     sheet: $('sheet'), sheetTitle: $('sheet-title'), sheetBody: $('sheet-body'),
     sheetClose: $('btn-sheet-close'), scrim: $('scrim'), player: $('player'),
@@ -325,12 +327,45 @@
     toast('Tezlik ' + RATES[i] + '×');
   }
 
-  function setVolume(v) {
+  function setVolume(v, quiet) {
     v = Math.max(0, Math.min(1, v));
     el.audio.volume = v;
-    el.audio.muted = false;
+    if (v > 0) el.audio.muted = false;
     store('vol', v);
-    toast('Ovoz ' + Math.round(v * 100) + '%');
+    if (!quiet) toast('Ovoz ' + Math.round(v * 100) + '%');
+  }
+
+  function toggleMute() {
+    el.audio.muted = !el.audio.muted;
+    // 0% da turib ovozni yoqsa - eshitiladigan darajaga qaytaramiz
+    if (!el.audio.muted && el.audio.volume === 0) setVolume(0.5, true);
+    store('muted', el.audio.muted ? '1' : '');
+    toast(el.audio.muted ? 'Ovoz o\'chirildi' : 'Ovoz yoqildi');
+  }
+
+  /* Ovoz holatini ekranga chizish. volumechange hodisasiga ulangani uchun
+     ovoz qayerdan o'zgarsa ham (slayder, klaviatura, mute) bir joyda yangilanadi. */
+  function paintVolume() {
+    var off = el.audio.muted || el.audio.volume === 0;
+    var pct = Math.round((off ? 0 : el.audio.volume) * 100);
+    el.volRange.value = pct;
+    el.volRange.style.setProperty('--p', pct + '%');
+    el.volNum.textContent = pct + '%';
+    el.volBtn.classList.toggle('is-muted', off);
+    el.muteBtn.classList.toggle('is-muted', off);
+  }
+
+  /* iPhone/iPad da audio.volume o'zgarmaydi - ovoz faqat apparat tugmalari bilan.
+     Shunday bo'lsa slayderni ko'rsatmaymiz, mute esa ishlayveradi. */
+  function volumeIsAdjustable() {
+    try {
+      var old = el.audio.volume;
+      var probe = old > 0.5 ? 0.3 : 0.7;
+      el.audio.volume = probe;
+      var ok = Math.abs(el.audio.volume - probe) < 0.01;
+      el.audio.volume = old;
+      return ok;
+    } catch (e) { return false; }
   }
 
   /* ---------------- transkript ---------------- */
@@ -590,7 +625,31 @@
     var willOpen = el.rates.hidden;
     el.rates.hidden = !willOpen;
     el.rate.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    if (willOpen) closeVolume();   // ikkalasi birvarakay ochilmasin
   });
+
+  function closeVolume() {
+    el.volPanel.hidden = true;
+    el.volBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  el.volBtn.addEventListener('click', function () {
+    var willOpen = el.volPanel.hidden;
+    el.volPanel.hidden = !willOpen;
+    el.volBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    if (willOpen) {
+      el.rates.hidden = true;
+      el.rate.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  el.muteBtn.addEventListener('click', toggleMute);
+
+  el.volRange.addEventListener('input', function () {
+    setVolume(parseInt(el.volRange.value, 10) / 100, true);
+  });
+
+  el.audio.addEventListener('volumechange', paintVolume);
 
   el.rates.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('button[data-rate]') : null;
@@ -735,10 +794,7 @@
       case 'n': case 'N': go(1); return;
       case 'p': case 'P': go(-1); return;
 
-      case 'm': case 'M':
-        el.audio.muted = !el.audio.muted;
-        toast(el.audio.muted ? 'Ovoz o\'chirildi' : 'Ovoz yoqildi');
-        return;
+      case 'm': case 'M': toggleMute(); return;
 
       case 't': case 'T': toggleTranscript(); return;
 
@@ -781,6 +837,14 @@
 
     var r = parseFloat(store('rate'));
     setRate(RATES.indexOf(r) !== -1 ? r : 1);
+
+    if (!volumeIsAdjustable()) {
+      el.volRange.hidden = true;
+      el.volNum.hidden = true;
+      if (el.volHint) el.volHint.hidden = false;
+    }
+    if (store('muted')) el.audio.muted = true;
+    paintVolume();
 
     syncPlayerHeight();
     window.addEventListener('resize', syncPlayerHeight);
