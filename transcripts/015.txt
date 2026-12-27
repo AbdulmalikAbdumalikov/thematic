@@ -1,8 +1,8 @@
 [00:00] You will hear a woman talking on the phone to a hotel receptionist.
-[00:04] First, you have some time to look at questions one to five.
-[00:10] You will see that there is an example that has been done for you.
-[00:29] On this occasion only, the conversation relating to this will be played first.
-[00:44] Good morning Atlas Hotel, can I help you?
+[00:05] First, you have some time to look at questions one to five.
+[00:25] You will see that there is an example that has been done for you.
+[00:30] On this occasion only, the conversation relating to this will be played first.
+[00:45] Good morning Atlas Hotel, can I help you?
 [00:47] Oh yes, a friend has told me about your hotel and I'd like to book some rooms please.
 [00:53] OK, when would you like to stay here?
 [00:56] Well, we've booked flights on the 23rd of August.
@@ -12,80 +12,74 @@
 [01:16] Now we shall begin.
 [01:18] You should answer the questions as you listen,
 [01:21] because you will not hear the recording a second time.
-[01:25] Listen carefully, and answer questions one to five.
-[01:39] Good morning, Atlas Hotel. Can I help you?
-[01:42] Oh, yes. A friend has told me about your hotel, and I'd like to book some rooms, please.
+[01:24] Listen carefully and answer questions one to five.
+[01:39] Good morning Atlas Hotel, can I help you?
+[01:42] Oh yes, a friend has told me about your hotel and I'd like to book some rooms please.
 [01:48] Okay, when would you like to stay here?
 [01:50] Well, we've booked flights on the 23rd of August.
-[01:54] Okay, I'll just find that date.
+[01:55] Okay, I'll just find that date.
 [01:59] That seems to be fine. We have a few rooms available then?
-[02:03] Oh, that's good. I was a bit worried. We've left things rather late.
-[02:07] Well, you're lucky. We had two cancellations last week.
+[02:02] Oh, that's good. I was a bit worried. We've left things rather late.
+[02:08] Well, you're lucky. We had two cancellations last week.
 [02:11] Oh!
 [02:12] Now, how long do you want to stay for?
 [02:15] Well, last year we only stayed a week, and it wasn't long enough.
 [02:20] So this time we thought two weeks, if it's possible.
 [02:24] Hmm. That looks fine. Yes, you do need plenty of time here to really relax.
 [02:31] It'll be getting towards the end of the tourist season as well, so it won't be quite so hot then.
-[02:37] Oh good.
-[02:38] Um, we've got two children and I was wondering if you have any rooms that are next to each other.
-[02:45] Hmm, let's see.
-[02:49] I'm afraid that isn't possible, but we do have what we call a family room,
+[02:37] Oh good. We've got two children and I was wondering if you have any rooms that are next to each other?
+[02:46] Hmm, let's see. I'm afraid that isn't possible, but we do have what we call a family room,
 [02:54] which is a lot bigger than a double room and can take two adults and two children.
 [02:59] Oh, that sounds perfect.
 [03:01] OK, I'll book you in for that. So, can I have your name and address, please?
-[03:06] Yes, it's Mr. and Mrs. Shriver.
+[03:06] Yes, it's Mr and Mrs Shriver.
 [03:10] Can you spell that for me?
 [03:12] Yes, it's S-H-R-I-V-E-R.
-[03:19] Thank you. And you said two children, didn't you?
+[03:20] Thank you. And you said two children, didn't you?
 [03:23] Yes, they're two boys of ten and twelve.
 [03:29] Fine. And can I have your home address?
 [03:31] Yes, we live at flat 29, Tower Heights.
-[03:37] Okay, is that England?
-[03:40] No, it's Scotland actually. We're from Dunbar.
-[03:44] The postcode's EH41, 2GK.
-[03:50] Okay, great. That's a country I'd really like to visit.
-[03:55] You'd have to bring a lot of warm clothes.
+[03:38] Okay, is that England?
+[03:41] No, it's Scotland actually. We're from Dunbar.
+[03:45] The postcode's EH41, 2GK.
+[03:51] Okay, great. That's a country I'd really like to visit.
+[03:56] You'd have to bring a lot of warm clothes.
 [03:58] I know. And can I have a contact telephone number?
-[04:03] Sure. Our home number is 0131 9946 5723.
+[04:03] Sure. Our home number is 0131-9946-5723.
 [04:15] 723. Thank you. I hope you don't mind, but we always ask our guests what the purpose of their trip is.
 [04:23] I'm guessing yours is a holiday?
-[04:25] Yes. We're really looking forward to it.
-[04:28] Before you hear the rest of the conversation, you have some time to look at questions six to ten.
-[05:19] Now listen and answer questions six to ten.
-[05:23] As you've been here before, I wonder if you'd mind answering a few short questions for our tourist board?
+[04:24] Yes, we're really looking forward to it.
+[04:32] Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.
+[05:19] Now listen and answer questions 6 to 10.
+[05:26] As you've been here before, I wonder if you'd mind answering a few short questions for our tourist board?
 [05:32] No, not at all.
 [05:34] They collect information from tourists so that they can try to improve the tourism industry here.
 [05:39] That's a good idea.
-[05:41] Okay. So, what type of holiday activity do you like best?
-[05:47] Well, I like a lot of things. I like shopping and sightseeing.
-[05:55] I think as a family we all enjoy swimming the most.
+[05:42] Okay. So, what type of holiday activity do you like best?
+[05:48] Well, I like a lot of things. I like shopping and sightseeing.
+[05:56] I think as a family we all enjoy swimming the most.
 [06:00] Okay, and do you go to the beaches to do that?
-[06:04] Well, sometimes we do. We also like to sit around the pool at the hotel.
+[06:03] Well, sometimes we do. We also like to sit around the pool at the hotel.
 [06:10] When you go to the beaches, what do you think of them?
-[06:13] Well, they're a bit crowded.
+[06:14] Well, they're a bit crowded.
 [06:16] I know.
-[06:17] But then you expect that in the holidays.
-[06:20] The main thing is that they're very clean.
-[06:23] That's why we come back.
-[06:25] I'm glad to hear that.
-[06:26] And you said you like shopping?
+[06:17] But then you expect that in the holidays. The main thing is that they're very clean. That's why we come back.
+[06:25] I'm glad to hear that. And you said you like shopping?
 [06:29] Yes, it's fun.
-[06:31] How are the shop staff? Are they...
-[06:33] Well, I don't want to criticise, but sometimes...
-[06:38] Well, they're a bit too helpful.
+[06:31] How are the shop staff? Are they...?
+[06:34] Well, I don't want to criticise, but sometimes...
+[06:39] Well, they're a bit too helpful.
 [06:42] Trying to sell you souvenirs?
 [06:44] Yes. I prefer to choose things myself.
 [06:48] Aha. What about eating and the service in the restaurants?
-[06:52] Oh, the food is delicious, always.
-[06:56] And the waiters, well, they're polite and so fast. Nothing takes very long.
-[07:03] That's good news. Sometimes people complain, but...
-[07:06] Well, I haven't been to every restaurant. There are rude waiters everywhere, I suppose.
-[07:13] Well, we like to avoid it if we can. Do you have suggestions for things which might improve your holiday experience here?
-[07:21] Um, not really. Let me think. Oh, yes. I did notice the last time I was there that there are local buses, but you don't seem to have any bikes.
-[07:36] No, we don't. Most people have cars.
-[07:39] It's just nice to hire one and get some exercise.
-[07:43] Go at a slower pace so that you can really see the landscape.
-[07:48] Okay, I'll note that down.
-[07:50] Well, thank you very much.
-[07:53] You now have half a minute to check your answers.
+[06:53] Oh, the food is delicious, always.
+[06:56] And the waiters? Well, they're polite and so fast. Nothing takes very long.
+[07:04] That's good news. Sometimes people complain, but...
+[07:07] Well, I haven't been to every restaurant. There are rude waiters everywhere, I suppose.
+[07:14] Well, we like to avoid it if we can. Do you have suggestions for things which might improve your holiday experience here?
+[07:22] Um, not really. Let me think.
+[07:28] Oh, yes. I did notice the last time I was there that there are local buses, but you don't seem to have any bikes.
+[07:37] No, we don't. Most people have cars.
+[07:40] It's just nice to hire one and get some exercise. Go at a slower pace so that you can really see the landscape.
+[07:49] OK, I'll note that down. Well, thank you very much.
+[07:57] You now have half a minute to check your answers.

@@ -1,50 +1,45 @@
 [00:00] You will hear an employee at the Museum of London Life taking a booking.
 [00:04] First you have some time to look at questions one to ten.
-[00:09] Hello the Museum of London Life, how can I help?
+[00:10] Hello the Museum of London Life, how can I help?
 [00:13] Oh hi, I was wondering if you could send me some information.
 [00:17] I've been looking on your website and can't seem to find what I need to know.
 [00:22] Certainly sir, can I take your name first of all?
 [00:25] Yes, it's James Graham.
-[00:27] Ah, OK.
-[00:30] So that's G-R-A-H-A-M, correct?
+[00:28] Ah, okay. So that's G-R-A-H-A-M, correct?
 [00:35] No, it's G-R-A-E-M-E.
-[00:40] OK, great.
-[00:41] Got there in the end.
-[00:43] So how can I help?
-[00:45] Well, it says that I can print off
-[00:47] some vouchers for reduced entry, but I haven't got a printer.
+[00:40] Okay, great. Got there in the end. So, how can I help?
+[00:45] Well, it says that I can print off some vouchers for reduced entry, but I haven't got a printer.
 [00:51] Could you send me some through the post?
 [00:53] Sure, what's your address?
-[00:55] 16 Mounthill Road, that's M-O-U-N-T, Hill Road, London, E15 2TP.
+[00:56] 16 Mounthill Road, that's M-O-U-N-T, Hill Road, London, E15 2TP
 [01:07] OK, can I take a contact number for you for our records?
-[01:12] Yes, it's double seven oh three six four, sorry, I mean double seven oh four six four.
+[01:12] Yes, it's double seven oh three six four, sorry, I mean double seven oh four six four
 [01:21] OK, great. I'll get some vouchers sent out to you.
 [01:25] Thanks. Could you just clarify what the discount structure is?
-[01:29] Of course. So for groups of four or more, there's a 10% discount applied. If you manage
-[01:35] to get together a larger gang of people, 10 or more to be precise, then that figure goes
-[01:41] up to 15%.
+[01:29] Of course. So for groups of four or more, there's a 10% discount applied.
+[01:35] If you manage to get together a larger gang of people, 10 or more to be precise,
+[01:40] then that figure goes up to 15%.
 [01:43] And what about students like me? Anything extra?
-[01:47] Yes, all students get that same 15% discount automatically, but in groups of four or more
+[01:46] Yes, all students get that same 15% discount automatically, but in groups of four or more
 [01:54] that goes up by another 5% to 20%. Would you be coming with friends?
 [01:59] No, I think the likelihood is that I'll be on my own. So how much exactly would that
 [02:05] cost me for entry?
 [02:07] That's £4.25.
 [02:09] So with the discount, that makes £3.61, doesn't it?
 [02:15] No, sorry, that price was with the discount already applied.
-[02:20] Oh, okay. And are there any special exhibitions at the moment? I'll book tickets for that
+[02:20] Oh, OK. And are there any special exhibitions at the moment? I'll book tickets for that
 [02:26] as well today, provided there's something special that I'm particularly interested in.
-[02:32] There is actually. You've just missed a really popular one that took in the Viking period,
-[02:38] and coming up we've got the period known as the Industrial Revolution, but the one we're
-[02:42] currently running is called Underground London, which looks at the tunnels, sewers and catacombs
+[02:32] There is actually. You've just missed a really popular one that took in the Viking period
+[02:37] and coming up we've got the period known as the Industrial Revolution, but the one we're
+[02:43] currently running, is called Underground London, which looks at the tunnels, sewers and catacombs
 [02:49] beneath the streets of the city.
 [02:51] Great!
 [02:52] Ideally, I'd like to visit on my birthday, the 13th of July.
 [02:57] Let me check.
-[02:58] No, that's a Monday.
+[02:59] No, that's a Monday.
 [03:01] We're closed on Mondays.
-[03:02] Ah, that's a shame.
+[03:02] Oh, that's a shame.
 [03:04] Never mind, I'll come the day before.
 [03:07] Can I book over the phone now?
 [03:09] Certainly.
-[03:10] So that's one student ticket for the 12th.
-[03:13] Let me take your payment details.
+[03:10] so that's one student ticket for the 12th. Let me take your payment details.

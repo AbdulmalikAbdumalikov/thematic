@@ -5,6 +5,8 @@
   /* yagona rangli urg'u: transkriptda aytilayotgan qator markeri */
   --mark: #ffe95c;
   --mark-fg: #141414;
+  /* yengil sariq: so'zma-so'z rejimda butun qatorni belgilaydi */
+  --mark-soft: rgba(255, 233, 92, .42);
   --bg: #ffffff;
   --fg: #0a0a0a;
   --muted: #6b6b6b;
@@ -23,6 +25,7 @@
 html[data-theme="dark"] {
   --mark: #f0d23f;
   --mark-fg: #141414;
+  --mark-soft: rgba(240, 210, 63, .20);
   --bg: #0a0a0a;
   --fg: #f7f7f7;
   --muted: #9a9a9a;
@@ -564,6 +567,27 @@ body.is-playing .ctl-play .ic-pause { display: block; }
   transition: background .13s;
 }
 .cue:hover { background: var(--soft); }
+
+/* So'z vaqtlari bor transkriptda: qator yengil sariq bilan yuviladi
+   (matn rangi o'zgarmaydi - oq va qora rejimda ham o'qiladi),
+   aytilayotgan so'z esa to'liq sariq marker bo'ladi. */
+.sheet-body.has-words .cue.is-active .cue-ink {
+  background: var(--mark-soft);
+  color: inherit;
+  font-weight: 500;
+}
+.w {
+  border-radius: 5px;
+  transition: background .08s linear;
+}
+.w.is-now {
+  background: var(--mark);
+  color: var(--mark-fg);
+  font-weight: 600;
+  /* gorizontal padding manfiy margin bilan qoplanadi - matn joyidan siljimaydi */
+  padding: 2px 5px;
+  margin: 0 -5px;
+}
 
 /* Hozir aytilayotgan qator - sariq marker.
    box-decoration-break: clone - matn bir necha qatorga bo'linsa,

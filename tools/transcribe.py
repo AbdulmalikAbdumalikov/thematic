@@ -19,6 +19,7 @@ o'tkazib yuborib, qolganidan davom etadi.
 """
 
 import argparse
+import json
 import os
 import re
 import sys
@@ -87,6 +88,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--num", default="")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--words", action="store_true",
+                    help="har bir so'zning vaqtini ham yozadi (NNN.json)")
     args = ap.parse_args()
 
     if not os.path.isdir(AUDIO_DIR):
@@ -104,11 +107,14 @@ def main():
         if args.num and num != args.num.zfill(3):
             continue
         out = os.path.join(TEXT_DIR, num + ".txt")
-        if os.path.exists(out) and not args.force:
+        # --words rejimida tayyorlik belgisi .json, aks holda .txt
+        marker = os.path.join(TEXT_DIR, num + ".json") if args.words else out
+        if os.path.exists(marker) and not args.force:
             continue
         jobs.append((num, os.path.join(AUDIO_DIR, name), out))
 
-    done_already = len([f for f in os.listdir(TEXT_DIR) if f.endswith(".txt")])
+    suffix = ".json" if args.words else ".txt"
+    done_already = len([f for f in os.listdir(TEXT_DIR) if f.endswith(suffix)])
     if not jobs:
         print("Qilinadigan ish yo'q (%d ta transkript allaqachon tayyor)." % done_already)
         return 0
@@ -158,12 +164,31 @@ def main():
                 vad_filter=True,
                 vad_parameters={"min_silence_duration_ms": 500},
                 condition_on_previous_text=False,
+                word_timestamps=args.words,
             )
             lines = []
+            cues = []
             for seg in segments:
                 text = seg.text.strip()
-                if text:
-                    lines.append("[%s] %s" % (stamp(seg.start), text))
+                if not text:
+                    continue
+                lines.append("[%s] %s" % (stamp(seg.start), text))
+                if not args.words:
+                    continue
+                words = []
+                for wd in (seg.words or []):
+                    w = wd.word.strip()
+                    if not w:
+                        continue
+                    ws = seg.start if wd.start is None else wd.start
+                    we = seg.end if wd.end is None else wd.end
+                    words.append([round(ws, 2), round(we, 2), w])
+                cues.append({
+                    "t": round(seg.start, 2),
+                    "e": round(seg.end, 2),
+                    "x": text,
+                    "w": words,
+                })
         except Exception as exc:
             print("    XATO: %s" % exc, flush=True)
             failed.append(num)
@@ -179,14 +204,24 @@ def main():
             fh.write("\n".join(lines) + "\n")
         os.replace(tmp, out)
 
+        if args.words:
+            jpath = os.path.join(TEXT_DIR, num + ".json")
+            jtmp = jpath + ".part"
+            payload = {"num": num, "duration": round(info.duration, 2), "lines": cues}
+            with open(jtmp, "w", encoding="utf-8") as fh:
+                json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
+            os.replace(jtmp, jpath)
+
         spent = time.time() - t
         total_spent += spent
         ok += 1
 
         speed = info.duration / spent if spent else 0
         eta = (total_spent / i) * (len(jobs) - i)
-        print("    %d qator · audio %s · ketdi %s · %.1fx · qoldi ~%s"
-              % (len(lines), human(info.duration), human(spent), speed, human(eta)),
+        nwords = sum(len(c["w"]) for c in cues) if args.words else 0
+        extra = (" · %d so'z" % nwords) if args.words else ""
+        print("    %d qator%s · audio %s · ketdi %s · %.1fx · qoldi ~%s"
+              % (len(lines), extra, human(info.duration), human(spent), speed, human(eta)),
               flush=True)
 
     print("\nYakun: %d ta tayyor, %d ta xato. Umumiy vaqt: %s"

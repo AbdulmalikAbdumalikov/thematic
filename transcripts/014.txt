@@ -1,10 +1,10 @@
 [00:00] You will hear a conversation between a customer and a booking officer at a theatre.
 [00:06] First, you have some time to look at questions one to four on page two.
-[00:11] You will see that there is an example that has been done for you. On this occasion only,
+[00:31] You will see that there is an example that has been done for you. On this occasion only,
 [00:37] the conversation relating to this will be played first.
 [00:44] Hello, Theatre Royal Plymouth.
 [00:47] Oh, hello. I'd like to make a booking, please.
-[00:49] yes what is it you want to see the imposter right the man wants to see the
+[00:50] yes what is it you want to see the imposter right the man wants to see the
 [01:00] imposter so imposter has been written in the space now we shall begin you should
 [01:07] answer the questions as you listen because you will not hear the recording
 [01:11] a second time listen carefully and answer questions one to four hello
@@ -15,52 +15,46 @@
 [01:30] Right. And which day did you want to come?
 [01:33] Friday the 25th.
 [01:35] Just a moment and I'll check availability on the computer.
-[01:39] Oh, sorry. We're fully booked for that performance.
+[01:39] Oh, sorry, we're fully booked for that performance.
 [01:42] Oh, dear. What about the following day, then?
-[01:46] The 26th? Yes, that's OK.
-[01:50] We've got two performances on that day. One at 3.30 and one at 7. Which would you prefer?
-[01:57] Oh, the later one, please.
-[02:00] How many people?
-[02:01] Well, there are four of us.
-[02:03] Are there any concessions? Any children?
-[02:07] I'm not sure. My daughters are 15 and 12. Do they get concessions?
-[02:13] Only the 12-year-old, I'm afraid. So that's one child and three adults.
-[02:18] Any idea where you'd like to sit, stalls or circle?
-[02:22] Erm...
-[02:23] Tickets for the stalls are a bit more expensive.
-[02:26] £12 for adults and £8.50 for children.
-[02:30] The circle costs £10.50 and £6.50.
-[02:35] Do you get a good view from the circle?
-[02:37] Oh yes, and in fact we've got some seats left at the front if you'd like those.
-[02:42] Right, we'll go for those then.
-[02:44] then right that's seats a 21 to 24 then they're very good seats that sounds fine
-[02:53] so let's see that comes to 38 pounds altogether for the tickets how do you
-[02:59] want to collect them shall I put them in the post they'd be sent today by
-[03:04] first-class mail and there'd be an additional charge of one pound to cover
-[03:09] postage and administration or do you want to get them from the box office
-[03:13] yourself oh yes could you send them please no problem that'll be 39 pounds
-[03:20] altogether before you hear the rest of the conversation you have some time to
-[03:28] look at questions five to ten on page two now listen and answer questions five
-[04:04] to ten could I just take your card details what kind of card is it visa
-[04:13] switch mastercard okay and the number it's three two nine zero five eight seven
-[04:23] six double four zero one two eight double nine two eight double nine okay
-[04:33] Okay, and the name on the card, please.
-[04:36] It's Mr J. Witten. W-H-I-T-T-O-N.
-[04:43] N for Never or M for Mother.
-[04:47] N for Never.
-[04:49] Thank you. And now I've nearly finished, but I just need your address and postcode.
-[04:54] Yes, it's 42 South Street.
-[04:58] Okay. Is that Plymouth?
-[05:01] London.
-[05:02] And the postcode?
-[05:04] It's SW2 5GE
-[05:08] That's fine then. The ticket should be with you tomorrow. Is there anything else I can do for you?
-[05:14] Yes. I was wondering if I could get regular information about what's on?
-[05:19] Certainly. I can just add your name to our mailing list. Would that be OK?
-[05:24] That would be very good. Yes please.
-[05:27] Oh, and there is something else, sorry. One of our group is hard of hearing, and I've heard that you can supply special headphones.
-[05:35] That's right. As long as you tell us in advance, we can always do that. I'll book those for you now, and you can just collect them from the box office before the show.
+[01:47] The 26th? Yes, that's OK.
+[01:49] we've got two performances on that day one at 3.30 and one at 7 which would you
+[01:56] prefer oh the later one please hmm how many people well there are four of us
+[02:03] are there any concessions any children oh I'm not sure my daughters are 15 and
+[02:10] 12 do they get concessions only the 12 year old I'm afraid so that's one child
+[02:17] and three adults. Any idea where you'd like to sit? Stalls or circle?
+[02:23] Erm...
+[02:24] Tickets for the stalls are a bit more expensive.
+[02:27] £12 for adults and £8.50 for children.
+[02:31] The circle costs £10.50 and £6.50.
+[02:36] Do you get a good view from the circle?
+[02:38] Oh yes, and in fact we've got some seats left at the front if you'd like those.
+[02:43] Right, we'll go for those then.
+[02:45] Right, that's seats A21 to 24, then. They're very good seats.
+[02:52] That sounds fine.
+[02:54] So let's see, that comes to £38 altogether for the tickets. How do you want to collect them? Shall I put them in the post?
+[03:02] They'd be sent today by first class mail and there'd be an additional charge of £1 to cover postage and administration.
+[03:11] Or do you want to get them from the box office yourself?
+[03:14] Oh, yes. Could you send them, please?
+[03:18] No problem. That'll be £39 altogether.
+[03:25] Before you hear the rest of the conversation, you have some time to look at questions 5 to 10 on page 2.
+[04:01] Now listen and answer questions 5 to 10.
+[04:08] Could I just take your card details? What kind of card is it? Visa? Switch?
+[04:14] Mastercard.
+[04:16] OK. And the number?
+[04:18] it's three two nine zero five eight seven six double four zero one two eight
+[04:27] double nine two eight double nine okay and the name on the card please it's mr.
+[04:47] never thank you and now I've nearly finished but I just need your address
+[04:53] and postcode yes it's 42 South Street okay is that Plymouth London and the
+[05:03] postcode it's SW to 5 GE that's fine then the ticket should be with you
+[05:11] tomorrow is there anything else I can do for you yes I was wondering if I could
+[05:16] get regular information about what's on certainly I can just add your name to a
+[05:22] mailing list would that be okay that would be very good yes please oh and
+[05:28] there is something else sorry one of our group is hard of hearing and I've heard
+[05:33] that you can supply special headphones that's right as long as you tell us in
+[05:38] advance we can always do that I'll book those for you now and you can just
+[05:43] collect them from the box office before the show.
 [05:46] Thanks very much for your help.
-[05:47] No problem. Thank you for calling.
-[05:49] Thank you. Bye.
-[05:50] You now have half a minute to check your answers.
+[05:48] No problem, thank you for calling.
+[05:49] Thank you, bye.
+[05:53] You now have half a minute to check your answers.

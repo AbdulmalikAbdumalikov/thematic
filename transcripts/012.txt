@@ -1,5 +1,5 @@
 [00:00] You will hear a conversation between a customer and a salesman at a car showroom.
-[00:06] First, you have some time to look at questions one to four.
+[00:07] First, you have some time to look at questions one to four.
 [00:31] You will see that there is an example which has been done for you.
 [00:35] On this occasion only, the conversation relating to this will be played first.
 [00:44] Good morning. Please take a seat. How can I help you?
@@ -7,74 +7,73 @@
 [00:52] Sure, yes. Had you got any particular make in mind?
 [00:57] I'm interested in a leader. I've had one before and liked it, but I haven't really made up my mind.
 [01:07] The customer states that she is interested in a leader, so leader has been written in the space.
-[01:14] Now we shall begin. You should answer the questions as you listen because you will not hear the recording a second time.
-[01:23] Listen carefully and answer questions one to four.
-[01:29] Good morning. Please take a seat. How can I help you?
+[01:15] Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time.
+[01:24] Listen carefully and answer questions 1 to 4.
+[01:32] Good morning. Please take a seat. How can I help you?
 [01:36] Well, I'm thinking of buying a new car and I'd like some advice.
-[01:40] Sure, yes. Had you got any particular make in mind?
+[01:41] Sure, yes. Had you got any particular make in mind?
 [01:45] I'm interested in a leader. I've had one before and liked it, but I haven't really made up my mind.
 [01:52] Sure. We've got various models. Right. What about the engine size? Any ideas?
 [02:00] The one I've got at the moment is a 1.2 litre engine, but I find it a bit slow on long journeys.
 [02:07] I'd like a bit more power this time. A 1.4 should do. I don't think I need a 1.6 or anything.
 [02:14] Right. Well, I think the model you're looking at is the Max. Here's a picture.
-[02:19] Oh, yes. Have you got one in?
+[02:21] Oh, yes. Have you got one in?
 [02:23] Yes, I'll take you to have a look at it in a minute.
 [02:26] I'll just get a few more details. Is there anything else to do with the engine?
-[02:31] What kind of gear change do you want? I presume you want a manual?
+[02:31] What kind of gear change do you want? I presume you want a manual.
 [02:35] I'd want automatic. I've never driven a car with manual gears.
 [02:39] Right. Well now, here's the colour chart for the Max. Have you given that any thought?
 [02:45] Are these blues very popular at the moment?
-[02:47] Yes, it is nice. I like blue. What's it called? Royal?
+[02:48] Yes, it is nice. I like blue. What's it called? Royal?
 [02:53] Yes.
-[02:54] But actually, I think I prefer this lighter shade here. Sky.
-[02:58] Yes, that's popular too.
+[02:55] But actually, I think I prefer this lighter shade here. Sky.
+[02:59] Yes, that's popular too.
 [03:00] I think I'll go for that.
 [03:01] You might have to wait a week or so for that colour, but I assume that'll be OK.
-[03:05] Oh, yes, fine.
+[03:06] Oh, yes, fine.
 [03:07] Well, we can go outside and you can have a good look at one, and perhaps take it out.
-[03:12] But first, can I just ask you about finance? The cash price is going to be somewhere in
-[03:18] the region of seven and a half thousand. How would you like to pay? Are you in a position
-[03:23] to pay cash or would you need credit?
-[03:25] I'd like credit, provided the terms are reasonable.
-[03:29] Well, you can discuss that with my colleague in a moment. We have various arrangements.
-[03:34] Would you be interested in us taking your present car as part exchange?
-[03:38] Yes.
-[03:39] OK, fine. So I'll just need some details from you and then we can do evaluation. Is that OK?
-[03:46] Fine, yes.
-[03:47] Before you hear the rest of the conversation, you have some time to look at questions five to ten.
-[04:17] Now listen and answer questions five to ten.
-[04:21] Could I have your full name?
-[04:26] Wendy Harries. That's H-A-R-R-I-E-S.
-[04:31] And is that Mrs? Miss? Ms?
-[04:35] It's Doctor, actually.
-[04:37] Oh, right. And your address?
+[03:12] But first, can I just ask you about finance?
+[03:16] The cash price is going to be somewhere in the region of
+[03:19] seven and a half thousand. How would you like to pay?
+[03:22] Are you in a position to pay cash or would you need credit?
+[03:26] I'd like credit provided the terms are reasonable.
+[03:29] Well you can discuss that with my colleague in a moment. We have
+[03:32] various arrangements and would you be interested in us taking your present car
+[03:37] as part exchange?
+[03:38] Yes. Okay fine. So I'll just need some
+[03:42] details from you and then we can do evaluation. Is that OK?
+[03:46] Fine, yes. Before you hear the rest of the conversation,
+[03:53] you have some time to look at questions five to ten. Now listen and answer questions five to ten.
+[04:24] Could I have your full name? Wendy Harries. That's H-A-R-R-I-E-S.
+[04:32] And is that Mrs? Miss? Ms? It's Doctor, actually.
+[04:36] Oh, right. And your address?
 [04:40] 20 Greenbanks.
 [04:42] Is that green spelled as in the colour?
 [04:45] Yes, that's right.
 [04:46] OK.
 [04:48] Alton.
 [04:49] Is that O-L-T-O-N?
-[04:52] Not quite. It begins with an A, not an O.
+[04:51] Not quite. It begins with an A, not an O.
 [04:55] Oh, yes. That's in Hampshire, isn't it?
 [04:57] That's right.
 [04:58] And do you know your postcode?
 [05:00] Yes, it's GU89EW.
 [05:04] Do you have a daytime phone number?
-[05:06] Well, I work at the hospital but it's a bit difficult to get hold of me.
-[05:10] I can give you a number just for messages and then I'll get back to you when I can. Is that OK?
-[05:15] That's fine.
-[05:16] It's 0798257643.
-[05:22] Fine. And about the car you have now, what make is it?
+[05:07] Well, I work at the hospital but it's a bit difficult to get hold of me.
+[05:11] I can give you a number just for messages and then I'll get back to you when I can. Is that OK?
+[05:16] That's fine.
+[05:21] It's 0798257643.
+[05:23] Fine. And about the car you have now, what make is it?
 [05:28] It's a Conti.
 [05:29] Do you know the year or the model name?
-[05:32] I think it's 1996 and it's called a lion, like the animal.
+[05:31] I think it's 1996 and it's called a lion, like the animal.
 [05:38] Then it must be 1994 because they brought out the fox after that.
 [05:42] Oh, right, yes.
-[05:44] Mileage? Roughly?
+[05:44] Mileage, roughly?
 [05:46] I'm not sure. I know it's less than 70,000.
-[05:50] OK. What colour is it?
-[05:53] It's grey. Metallic grey.
+[05:51] OK. What colour is it?
+[05:53] It's grey, metallic grey.
 [05:56] Right. And one last thing. What sort of condition would you say it's in?
 [06:01] I'd probably describe it as reasonable. Do you need to see it? It's parked outside.
-[06:06] Not at the moment, no. Perhaps you could call in one day next week?
-[06:10] You now have half a minute to check your answers.
+[06:06] Not at the moment, no. Perhaps you could call in one day next week.
+[06:13] You now have half a minute to check your answers.

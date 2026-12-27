@@ -213,6 +213,10 @@ def main() -> int:
             item["cover"] = covers[num]
         if texts.get(num):
             item["transcript"] = texts[num]
+        # so'z vaqtlari bo'lsa, manzilini yozamiz - sayt uni kerak bo'lganda yuklaydi
+        # (ichiga joylasak tracks.js bir necha megabayt bo'lib ketardi)
+        if os.path.isfile(os.path.join(TEXT_DIR, num + ".json")):
+            item["words"] = "transcripts/" + num + ".json"
         tracks.append(item)
 
     tracks.sort(key=lambda t: t["num"])
@@ -231,9 +235,11 @@ def main() -> int:
         fh.write("\n")
 
     with_text = sum(1 for t in tracks if t.get("transcript"))
+    with_words = sum(1 for t in tracks if t.get("words"))
     with_cover = sum(1 for t in tracks if t.get("cover"))
     print("Tayyor: %d ta audio, %d tasida transkript, %d tasida rasm bor."
           % (len(tracks), with_text, with_cover))
+    print("  So'z vaqtlari: %d ta" % with_words)
     if tracks:
         print("  Raqamlar: %s … %s" % (tracks[0]["num"], tracks[-1]["num"]))
     orphans = sorted(set(texts) - seen)

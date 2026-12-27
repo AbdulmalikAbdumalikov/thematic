@@ -1,61 +1,57 @@
 [00:00] You will hear a conversation between a college tutor and a student about a book review.
-[00:04] First you have some time to look at questions one to ten.
-[00:07] Oh, hello. Can you spare me a few minutes, please?
-[00:11] Yes, of course, Rachel. What can I do for you?
+[00:05] First you have some time to look at questions one to ten.
+[00:08] Oh, hello. Can you spare me a few minutes, please?
+[00:12] Yes, of course, Rachel. What can I do for you?
 [00:14] It's about the book review you've asked us to write as part of the academic writing course.
 [00:19] You said we should ask if we didn't know how to set about it.
-[00:22] OK. Well, sit down and let's talk about it.
+[00:23] OK. Well, sit down and let's talk about it.
 [00:26] I presume you've chosen the book you want to write about.
 [00:31] Yes. Good. Then have a look at this
 [00:34] outline. If we talk it through and you make notes on it, it'll help you to
 [00:39] structure your review.
 [00:41] Right. First of all, what's the name of the book?
-[00:44] The Human Mind. Ah, yes, by Robert Winston.
-[00:48] It was tied in with a very good television series, wasn't it?
+[00:45] The Human Mind. Ah, yes, by Robert Winston.
+[00:49] It was tied in with a very good television series, wasn't it?
 [00:52] So you should start your review with the title and author.
-[00:55] The next question is, what category would you put it in?
-[01:00] For example, fiction, history, math?
+[00:55] The next question is, what category would you put it in? For example, fiction, history, math?
 [01:03] Well, I suppose it's science.
-[01:05] Can you limit the field a little?
-[01:08] Er, how about popular science?
+[01:06] Can you limit the field a little?
+[01:09] How about popular science?
 [01:11] Yes, I think that's more helpful.
-[01:13] Then I suppose the subject area is the brain.
-[01:17] OK. And it's important to mention the intended readership,
-[01:22] because you can't judge how effective a book is without considering who it's meant for.
-[01:28] Well, it doesn't assume you know a lot about the subject, so I'd say it's for non-specialists.
+[01:14] Then I suppose the subject area is the brain.
+[01:17] OK. And it's important to mention the intended readership, because you can't judge how effective
+[01:25] a book is without considering who it's meant for.
+[01:29] Well, it doesn't assume you know a lot about the subject, so I'd say it's for non-specialists.
 [01:36] It was promoted in general bookshops.
 [01:38] Right. Now the overview. What would you say Winston is trying to do?
-[01:46] It's very informative, but I think he's also telling us how to make the most of our brains.
-[01:51] Then you should briefly discuss the main topics.
+[01:44] Oh, it's very informative, but I think he's also telling us how to make the most of our brains.
+[01:52] Then you should briefly discuss the main topics.
 [01:55] I'd recommend mentioning the ones that you found the most significant and interesting.
-[02:01] Well, it starts by looking back at the last few thousand years and looks briefly at some of the theories that have been developed about the brain and about its importance.
-[02:12] It wasn't always considered as important as we now believe.
+[02:01] Well, it starts by looking back at the last few thousand years and looks briefly at some of the
+[02:08] theories that have been developed about the brain and about its importance. It wasn't always
+[02:14] considered as important as we now believe.
 [02:16] True. And the next topic?
-[02:19] I think it should be the structure and activities of the brain that make it function.
-[02:24] I found that chapter very interesting, but it was probably the hardest to understand.
-[02:28] Hmm, I'd probably agree with you. Any more topics you want to mention?
-[02:34] Oh, it covers so much, like the emotions, memory, but I think the role of the brain
-[02:41] in creating personality should be mentioned, because I think that's an important aspect
-[02:45] of the book. And then there's the advice on how we can use our brains to boost our intelligence.
-[02:51] I've already started acting on some of the suggestions. Good luck! Now let's look at the
-[02:56] next section of your review where you should analyze and evaluate the book. This is the main
-[03:03] section where you give your own opinions. This first point is really a question of whether we
-[03:08] should take the writer seriously. A musician may be qualified to write about music but not
-[03:14] Not necessarily to write about the brain, for instance.
+[02:19] I think it should be the structure and activities of the brain that make it function. I found
+[02:25] that chapter very interesting, but it was probably the hardest to understand.
+[02:29] I'd probably agree with you. Any more topics you want to mention?
+[02:35] It covers so much, like the emotions, memory. But I think the role of the brain in creating
+[02:41] personality should be mentioned because I think that's an important aspect of
+[02:46] the book. And then there's the advice on how we can use our brains to boost our
+[02:50] intelligence. I've already started acting on some of the suggestions. Good luck! Now
+[02:56] let's look at the next section of your review where you should analyze and
+[03:00] evaluate the book. This is the main section where you give your own opinions.
+[03:06] This first point is really a question of whether we should take the writer
+[03:09] seriously. A musician may be qualified to write about music, but not necessarily to
+[03:15] write about the brain, for instance.
 [03:18] Winston is a professor at the University of London and he's done a lot of research in
 [03:23] various medical fields, so he's very well qualified to write about this subject.
 [03:28] What would you say are the strengths of the book?
 [03:33] It's a complex subject, but he makes it as accessible as it can be for the general reader.
-[03:40] That's partly because he illustrates his points with a lot of stories, both about well-known
-[03:45] people like Einstein and from his own life.
+[03:39] That's partly because he illustrates his points with a lot of stories, both about well-known people like Einstein and from his own life.
 [03:49] Okay. Are there any other strengths you want to add?
-[03:53] Er, I was glad he included a word list to explain the meanings of medical terms, and
-[03:59] I didn't find any weaknesses.
-[04:01] Hmm, right. Then that brings us to the conclusion. How would you sum up your overall response
-[04:08] to the book?
-[04:09] Well, I found it fascinating. I think Winston is quite ambitious in the goal he's set himself,
-[04:16] but he's succeeded in reaching it.
-[04:18] Well, there you are. You've got the skeleton of your review. Keep that in front of you
-[04:23] while you're writing it up and it should be fine.
+[03:53] I was glad he included a word list to explain the meanings of medical terms, and I didn't find any weaknesses.
+[04:02] Right. Then that brings us to the conclusion. How would you sum up your overall response to the book?
+[04:10] Well, I found it fascinating. I think Winston is quite ambitious in the goal he set himself, but he's succeeded in reaching it.
+[04:18] Well, there you are. You've got the skeleton of your review. Keep that in front of you while you're writing it up and it should be fine.
 [04:27] Thank you very much.
 [04:28] You're welcome.

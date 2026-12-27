@@ -1,12 +1,12 @@
 [00:00] You will hear a conversation between a student looking for a host family and a housing advisor.
 [00:07] First, you have some time to look at questions one to five.
-[00:11] You will see that there is an example which has been done for you.
+[00:31] You will see that there is an example which has been done for you.
 [00:35] On this occasion only, the conversation relating to this will be played first.
-[00:41] Good morning. How can I help you?
+[00:44] Good morning. How can I help you?
 [00:46] Good morning. I understand you help fix up students with host families.
-[00:52] That's right. Are you interested in…
-[00:55] Yes.
-[00:56] Well, please sit down and I'll just take a few details.
+[00:53] That's right. Are you interested in…
+[00:56] Yes.
+[00:57] Well, please sit down and I'll just take a few details.
 [01:00] Thank you.
 [01:01] Right. Now, what name is it?
 [01:04] Jenny Chan.
@@ -14,14 +14,13 @@
 [01:07] Yes. J-E-N-N-Y-C-H-A-N.
 [01:15] Right. And what is your present address?
 [01:22] The student's name is Jenny Chan, so Jenny Chan has been written on the form.
-[01:29] Now we shall begin.
-[01:31] You should answer the questions as you listen because you will not hear the recording a second time.
-[01:37] Listen carefully and answer questions one to five.
-[01:43] Good morning. How can I help you?
+[01:30] Now we shall begin. You should answer the questions as you listen because you will not hear the recording a second time.
+[01:39] Listen carefully and answer questions one to five.
+[01:46] Good morning. How can I help you?
 [01:48] Good morning. I understand you help fix up students with host families.
-[01:54] That's right. Are you interested in…
-[01:57] Yes.
-[01:58] Well, please sit down and I'll just take a few details.
+[01:55] That's right. Are you interested in…
+[01:58] Yes.
+[01:59] Well, please sit down and I'll just take a few details.
 [02:02] Thank you.
 [02:03] Right. Now, what name is it?
 [02:06] Jenny Chan.
@@ -30,49 +29,44 @@
 [02:17] Right. And what is your present address?
 [02:21] Seaview Guesthouse, 14 Hill Road.
 [02:25] OK. And do you know the phone number there?
-[02:29] Yes. I have it here.
-[02:34] 2-2-3-7-6-7-6.
-[02:38] But I'm only there after about 7 p.m.
-[02:42] So when would be the best time to catch you?
-[02:46] between nine and, let me see, half past, before I leave for the college.
+[02:28] Yes. I have it here. 2-2-3-7-6-7-6. But I'm only there after about 7 p.m.
+[02:41] So when would be the best time to catch you?
+[02:44] I suppose between nine and, let me see, half past before I leave for the college.
 [02:53] Great. And can I ask you your age?
-[02:57] I've just had my 19th birthday.
+[02:57] I've just had my nineteenth birthday.
 [02:59] And how long would you want to stay with the host family?
 [03:03] I'm planning on staying a year, but at the moment I'm definitely here for four months only.
-[03:10] I have to get an extension to my permit.
-[03:13] You're working on it?
+[03:09] I have to get an extension to my permit.
+[03:12] You're working on it?
 [03:14] Fine. And what will be your occupation while you're in the UK?
-[03:19] Studying English.
+[03:20] Studying English.
 [03:21] And what would you say your level of English is?
-[03:24] Good, I think. I'd like to say advanced, but my written work is below the level of my spoken, so I suppose it's intermediate.
-[03:37] Certainly your spoken English is advanced. Anyway, which area do you think you would prefer?
-[03:43] Um, well, I'm studying right in the centre, but I'd really like to live in the north-west.
-[03:52] That shouldn't be a great problem.
-[03:54] We usually have lots of families up there.
-[04:01] Before you hear the rest of the conversation, you have some time to look at questions six
-[04:06] to ten.
-[04:27] Now listen and answer questions six to ten.
+[03:26] Good, I think. I'd like to say advanced, but my written work is below the level of my spoken, so I suppose it's intermediate.
+[03:37] Certainly, your spoken English is advanced.
+[03:40] Anyway, which area do you think you would prefer?
+[03:44] Um, well, I'm studying right in the centre, but I'd really like to live in the North West.
+[03:52] That shouldn't be a great problem. We usually have lots of families up there.
+[04:00] Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.
+[04:26] Now listen and answer questions six to ten.
 [04:34] And do you have any particular requirements for diet?
 [04:37] Well, I'm nearly a vegetarian. Not quite.
-[04:41] Shall I say you are? It's probably easier that way.
-[04:44] That would be best.
+[04:42] Shall I say you are? It's probably easier that way.
+[04:45] That would be best.
 [04:46] Anything about your actual room?
 [04:49] I would prefer my own facilities. En suite, is that right?
-[04:55] And also, if it's possible, a TV.
-[04:59] And I'd also like the house to have a real garden, rather than just a yard.
-[05:04] somewhere I could sit and be peaceful. Is that all? Well, I'm really serious about
-[05:12] improving my English, so I'd prefer to be the only guest, if that's possible. No
-[05:19] other guests? Yes, you get more practice that way. Anyway, obviously all this is
-[05:25] partly dependent on how much you're willing to pay. What did you have in mind?
-[05:29] I was thinking in terms of about sixty to eighty pounds a week, but I'd go up to a hundred if it was something special.
-[05:38] Well, I don't think we'd have any problems finding something for you.
+[04:55] And also, if it's possible, a TV, and I'd also like the house to have a real garden rather than just a yard, somewhere I could sit and be peaceful.
+[05:08] Is that all?
+[05:09] Well, I'm really serious about improving my English, so I'd prefer to be the only guest, if that's possible.
+[05:19] No other guests. Yes, you get more practice that way.
+[05:22] Anyway, obviously all this is partly dependent on how much you're willing to pay.
+[05:28] What did you have in mind?
+[05:30] I was thinking in terms of about sixty to eighty pounds a week, but I'd go up to a
+[05:37] hundred if it was something special.
+[05:39] Well, I don't think we'd have any problems finding something for you.
 [05:42] Oh, good.
-[05:43] And when would you want it for?
-[05:45] I'd like to move in approximately two weeks.
-[05:49] Let me see. It's the tenth today, so if we go for the Monday, it's the twenty-third of March.
-[05:57] Yes.
+[05:44] And when would you want it for?
+[05:46] I'd like to move in approximately two weeks.
+[05:49] Let me see. It's the 10th today, so if we go for the Monday, it's the 23rd of March.
 [05:58] Yes.
-[05:59] Right.
-[06:00] Good.
-[06:01] And if I could ask one last question…
+[05:59] Right. Good. And if I could ask one last question…
 [06:07] You now have half a minute to check your answers.

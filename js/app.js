@@ -30,6 +30,10 @@
   var cur = -1;         // tracks ichidagi joriy indeks
   var cues = [];        // joriy transkript qatorlari (vaqtli)
   var activeCue = -1;
+  var wordSpans = [];   // joriy transkriptdagi so'zlar: [{t, el}], vaqt bo'yicha tartibda
+  var activeWord = -1;
+  var wordCache = {};   // raqam -> yuklangan so'z vaqtlari (qayta yuklamaslik uchun)
+  var rafId = 0;
   var seeking = false;
   var toastTimer = null;
   var lastSaved = 0;        // 'pos:' ni tez-tez yozmaslik uchun
@@ -91,6 +95,7 @@
       src: t.src || t.file || ('audio/' + num + '.mp3'),
       transcript: t.transcript || '',
       transcriptFile: t.transcriptFile || '',
+      words: t.words || '',          // so'z vaqtlari fayli (bo'lsa)
       cover: t.cover || '',
       duration: typeof t.duration === 'number' ? t.duration : null,
       demo: !!t.demo
@@ -226,6 +231,8 @@
       el.audio.load();
       cues = [];
       activeCue = -1;
+      wordSpans = [];
+      activeWord = -1;
       el.tNow.textContent = '0:00';
       el.tEnd.textContent = t.duration ? fmt(t.duration) : '0:00';
       el.seek.value = 0;
@@ -377,6 +384,65 @@
     }
     el.sheetBody.scrollTop = 0;
     activeCue = -1;
+    wordSpans = [];
+    activeWord = -1;
+    el.sheetBody.classList.remove('has-words');
+  }
+
+  /* So'z vaqtlari bilan chizish: har bir so'z alohida <span class="w"> bo'ladi,
+     shunda aytilayotgan so'zni sariq bilan belgilash mumkin. */
+  function renderWords(data) {
+    var lines = data && data.lines;
+    if (!lines || !lines.length) return false;
+
+    cues = [];
+    var html = '';
+    for (var i = 0; i < lines.length; i++) {
+      var L = lines[i];
+      cues.push({ time: L.t, text: L.x });
+      var inner = '';
+      if (L.w && L.w.length) {
+        for (var k = 0; k < L.w.length; k++) {
+          inner += (k ? ' ' : '') +
+            '<span class="w" data-t="' + L.w[k][0] + '">' + esc(L.w[k][2]) + '</span>';
+        }
+      } else {
+        inner = esc(L.x);
+      }
+      html += '<div class="cue" data-t="' + L.t + '">' +
+        '<span class="cue-time">' + fmt(L.t) + '</span>' +
+        '<span class="cue-text"><span class="cue-ink">' + inner + '</span></span></div>';
+    }
+    el.sheetBody.innerHTML = html;
+    el.sheetBody.classList.add('has-words');
+
+    wordSpans = [];
+    var nodes = el.sheetBody.querySelectorAll('.w');
+    for (var j = 0; j < nodes.length; j++) {
+      wordSpans.push({ t: parseFloat(nodes[j].getAttribute('data-t')), el: nodes[j] });
+    }
+    activeCue = -1;
+    activeWord = -1;
+    return true;
+  }
+
+  function loadWords(t) {
+    if (wordCache[t.num]) { applyWords(t, wordCache[t.num]); return; }
+    fetch(t.words)
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) { wordCache[t.num] = d; applyWords(t, d); } })
+      .catch(function () { /* so'z vaqtlari yo'q - qator darajasida qolaveradi */ });
+  }
+
+  function applyWords(t, d) {
+    // yuklash paytida transkript yopilgan yoki boshqa trek ochilgan bo'lishi mumkin
+    if (el.sheet.hidden || cur < 0 || tracks[cur].num !== t.num) return;
+    var top = el.sheetBody.scrollTop;
+    if (renderWords(d)) {
+      el.sheetBody.scrollTop = top;
+      syncCue(el.audio.currentTime);
+      startTick();
+    }
   }
 
   function openTranscript(keepScroll) {
@@ -400,6 +466,8 @@
       showTranscript('');
     }
     if (keepScroll !== true) el.sheetBody.scrollTop = 0;
+    if (t.words && window.fetch) loadWords(t);
+    startTick();
   }
 
   function closeTranscript() {
@@ -412,8 +480,38 @@
     if (el.sheet.hidden) openTranscript(); else closeTranscript();
   }
 
+  /* Aytilayotgan so'zni belgilash. timeupdate sekundiga ~4 marta keladi -
+     bu so'zlar uchun kam, shuning uchun ijro paytida rAF bilan yuritamiz. */
+  function syncWord(time) {
+    if (!wordSpans.length) return;
+    var idx = activeWord;
+    if (idx < 0 || wordSpans[idx].t > time) idx = -1;   // orqaga sakradi
+    while (idx + 1 < wordSpans.length && wordSpans[idx + 1].t <= time + 0.05) idx++;
+    if (idx === activeWord) return;
+    if (activeWord >= 0 && wordSpans[activeWord]) {
+      wordSpans[activeWord].el.classList.remove('is-now');
+    }
+    activeWord = idx;
+    if (idx >= 0) wordSpans[idx].el.classList.add('is-now');
+  }
+
+  function tick() {
+    rafId = 0;
+    if (el.sheet.hidden || el.audio.paused) return;
+    syncWord(el.audio.currentTime);
+    rafId = window.requestAnimationFrame(tick);
+  }
+
+  function startTick() {
+    if (!rafId && window.requestAnimationFrame && !el.sheet.hidden && !el.audio.paused) {
+      rafId = window.requestAnimationFrame(tick);
+    }
+  }
+
   function syncCue(time) {
-    if (!cues.length || el.sheet.hidden) return;
+    if (el.sheet.hidden) return;
+    syncWord(time);
+    if (!cues.length) return;
     var idx = -1;
     for (var i = 0; i < cues.length; i++) {
       if (cues[i].time != null && cues[i].time <= time + 0.25) idx = i;
@@ -505,7 +603,15 @@
   el.scrim.addEventListener('click', closeTranscript);
 
   el.sheetBody.addEventListener('click', function (e) {
-    var c = e.target.closest ? e.target.closest('.cue') : null;
+    if (!e.target.closest) return;
+    // so'z bosilsa - aynan o'sha so'zdan, aks holda qator boshidan
+    var w = e.target.closest('.w');
+    if (w && w.getAttribute('data-t')) {
+      el.audio.currentTime = parseFloat(w.getAttribute('data-t'));
+      if (el.audio.paused) play();
+      return;
+    }
+    var c = e.target.closest('.cue');
     if (!c || !c.dataset.t) return;
     el.audio.currentTime = parseFloat(c.dataset.t);
     if (el.audio.paused) play();
@@ -529,7 +635,11 @@
 
   /* ---- audio hodisalari ---- */
 
-  el.audio.addEventListener('play', function () { document.body.classList.add('is-playing'); });
+  el.audio.addEventListener('play', function () {
+    document.body.classList.add('is-playing');
+    startTick();   // so'z yoritishni jonlantiramiz
+  });
+  el.audio.addEventListener('seeked', function () { syncWord(el.audio.currentTime); });
   el.audio.addEventListener('pause', function () { document.body.classList.remove('is-playing'); });
 
   el.audio.addEventListener('loadedmetadata', function () {
