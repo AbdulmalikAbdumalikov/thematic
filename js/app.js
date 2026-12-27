@@ -365,7 +365,7 @@
         var c = parsed[i];
         html += '<div class="cue" data-t="' + (c.time == null ? '' : c.time) + '">' +
           '<span class="cue-time">' + (c.time == null ? '\u00b7' : fmt(c.time)) + '</span>' +
-          '<span class="cue-text">' + esc(c.text) + '</span></div>';
+          '<span class="cue-text"><span class="cue-ink">' + esc(c.text) + '</span></span></div>';
       }
       el.sheetBody.innerHTML = html;
     } else {

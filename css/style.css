@@ -2,6 +2,9 @@
    index.html shu faylni 6-qatorda yuklaydi. */
 
 :root {
+  /* yagona rangli urg'u: transkriptda aytilayotgan qator markeri */
+  --mark: #ffe95c;
+  --mark-fg: #141414;
   --bg: #ffffff;
   --fg: #0a0a0a;
   --muted: #6b6b6b;
@@ -18,6 +21,8 @@
 }
 
 html[data-theme="dark"] {
+  --mark: #f0d23f;
+  --mark-fg: #141414;
   --bg: #0a0a0a;
   --fg: #f7f7f7;
   --muted: #9a9a9a;
@@ -277,12 +282,16 @@ main { max-width: 760px; margin: 0 auto; padding: 18px 16px 28px; }
 .row.is-current .row-meta { color: var(--inv-fg); opacity: .62; }
 .row.is-current .row-ico { fill: var(--inv-fg); opacity: 1; }
 
+/* Qidiruvda topilgan raqam - sariq marker */
 mark {
-  background: transparent;
-  color: inherit;
+  background: var(--mark);
+  color: var(--mark-fg);
   font-weight: 750;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  border-radius: 5px;
+  padding: 1px 4px;
+  margin: 0 -2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .empty {
@@ -555,8 +564,20 @@ body.is-playing .ctl-play .ic-pause { display: block; }
   transition: background .13s;
 }
 .cue:hover { background: var(--soft); }
-.cue.is-active { background: var(--soft-2); }
-.cue.is-active .cue-text { font-weight: 600; }
+
+/* Hozir aytilayotgan qator - sariq marker.
+   box-decoration-break: clone - matn bir necha qatorga bo'linsa,
+   har bir qator alohida yumaloq sariq bo'lak bo'ladi. */
+.cue.is-active .cue-ink {
+  background: var(--mark);
+  color: var(--mark-fg);
+  font-weight: 600;
+  border-radius: 7px;
+  padding: 2px 7px;
+  margin: 0 -1px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
 
 .cue-time {
   font-family: var(--mono);
@@ -568,6 +589,8 @@ body.is-playing .ctl-play .ic-pause { display: block; }
 }
 
 .cue-text { flex: 1; }
+/* ichki span: marker so'zlarni quchoqlashi uchun inline bo'lishi shart */
+.cue-ink { display: inline; }
 
 .sheet-empty { color: var(--muted); font-size: 14.5px; }
 
