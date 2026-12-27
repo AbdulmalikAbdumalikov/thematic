@@ -3,57 +3,49 @@
 [01:01] Now listen carefully and answer questions 31 to 40.
 [01:09] For my project on invertebrates, I chose to study tardigrades.
 [01:13] These are microscopic, or to be more precise, near-microscopic animals.
-[01:18] There are well over a thousand known species of these tiny animals, which belong to the
-[01:24] phylum Tardigrada.
-[01:27] Most tardigrades range in length from 0.05 to 1 mm, though the largest species can grow
-[01:35] to be 1.2 mm in length.
-[01:39] They're also sometimes called water bears, water because that's where they thrive best,
-[01:45] and bear because of the way they move.
-[01:48] This piglet is another name for tardigrades because of the way they look when viewed from
-[01:53] the front.
-[01:55] They were first discovered in Germany in 1773 by Johann Goerzer, who coined the name tardigrade.
+[01:18] There are well over a thousand known species of these tiny animals, which belong to the phylum Tardigrada.
+[01:26] Most tardigrades range in length from 0.05 to 1 mm, though the largest species can grow to be 1.2 mm in length.
+[01:38] They are also sometimes called water bears, water because that's where they thrive best, and bear because of the way they move.
+[01:47] Moss piglet is another name for tardigrades because of the way they look when viewed from the front.
+[01:55] They were first discovered in Germany in 1773 by Johann Goethe who coined the name tardigrade.
 [02:04] As I say, there are many different species of tardigrade.
-[02:09] Too many to describe here, but generally speaking, the different species share similar physical
-[02:15] traits.
-[02:16] They have a body which is short and also rounded, a bit like a barrel, and the body comprises
-[02:24] four segments. Each segment has a pair of legs, at the end of which are between four
-[02:30] and eight sharp claws. I should also say that some species don't have any claws. What they
-[02:37] have are discs, and these work by means of suction. They enable the tardigrade to cling
-[02:45] onto surfaces, or to grip its prey. Within the body, there are no lungs or any organs
-[02:52] for breathing at all. Instead, oxygen and also blood are transported in a fluid that
-[02:59] fills the cavity of the body.
-[03:02] As far as the tardigrade's head is concerned, the best way I can describe this is that it
-[03:08] looks rather strange, a bit squashed even. Though many of the websites I looked at described
-[03:14] its appearance as cute, which isn't exactly very scientific.
-[03:19] The tardigrade's mouth is a kind of tube that can open outwards to reveal teeth-like
-[03:25] structures known as stylets. These are sharp enough to pierce plant or animal cells.
-[03:33] So where are tardigrades found? Well, they live in every part of the world, in a variety
-[03:40] of habitats, most commonly on the bed of a lake, or on many kinds of plants, or in very
-[03:47] wet environments. There's been some interesting research which has found that tardigrades
-[03:53] are capable of surviving radiation and very high pressure, and they're also able to withstand
-[04:00] temperatures as cold as minus 200 degrees centigrade, or highs of more than 148 degrees
-[04:09] centigrade, which is incredibly hot. It has been said that tardigrades could survive long
-[04:20] after human beings have been wiped out, even in the event of an asteroid hitting the Earth.
+[02:09] Too many to describe here, but generally speaking, the different species share similar physical traits.
+[02:15] They have a body which is short and also rounded, a bit like a barrel, and the body comprises four segments.
+[02:25] Each segment has a pair of legs, at the end of which are between four and eight sharp claws.
+[02:33] I should also say that some species don't have any claws. What they have are discs, and these work by means of suction.
+[02:42] They enable the tardigrade to cling on to surfaces or to grip its prey.
+[02:49] Within the body, there are no lungs or any organs for breathing at all.
+[02:54] Instead, oxygen and also blood are transported in a fluid that fills the cavity of the body.
+[03:02] As far as the tardigrade's head is concerned, the best way I can describe this is that it looks rather strange, a bit squashed even.
+[03:11] though many of the websites I looked at described its appearance as cute, which isn't exactly very scientific.
+[03:19] The tardigrade's mouth is a kind of tube that can open outwards to reveal teeth-like structures known as stylets.
+[03:28] These are sharp enough to pierce plant or animal cells.
+[03:33] So where are tardigrades found?
+[03:35] Well, they live in every part of the world, in a variety of habitats, most commonly on
+[03:42] the bed of a lake, or on many kinds of plants, or in very wet environments.
+[03:49] There's been some interesting research which has found that tardigrades are capable of
+[03:54] surviving radiation and very high pressure, and they're also able to withstand temperatures
+[04:01] as cold as minus 200 degrees centigrade or highs of more than 148 degrees centigrade,
+[04:10] which is incredibly hot. It has been said that tardigrades could survive long after
+[04:21] human beings have been wiped out, even in the event of an asteroid hitting the Earth.
 [04:27] If conditions become too extreme and tardigrades are at risk of drying out, they enter a state
-[04:33] called cryptobiosis. They curl into a ball called a tun, that's t-u-n, by retracting
+[04:33] called cryptobiosis. They curl into a ball called a tun, that's T-U-N, by retracting
 [04:41] their head and legs, and their metabolism drops to less than 1% of normal levels. They
 [04:48] can remain like this until they are reintroduced to water, when they will come back to life
 [04:53] in a matter of a few hours. While in a state of cryptobiosis, tardigrades produce a protein
-[05:01] that protects their DNA. In 2016, scientists revived two tardigrades that had been tons
-[05:09] for more than 30 years. There was a report that, in 1948, a 120-year-old tonne was revived,
-[05:19] but this experiment has never been repeated. There are currently several tests taking place
-[05:25] in space to determine how long tardigrades might be able to survive there. I believe
-[05:32] the record so far is 10 days.
+[05:01] that protects their DNA. In 2016 scientists revived two tardigrades that
+[05:08] had been tons for more than 30 years. There was a report that in 1948 a 120
+[05:16] year old ton was revived but this experiment has never been repeated. There
+[05:22] are currently several tests taking place in space to determine how long
+[05:28] tardigrades might be able to survive there. I believe the record so far is ten days.
 [05:35] So, moving on. In terms of their diet, tardigrades consume liquids in order to survive. Although
-[05:44] they have teeth, they don't use these for chewing. They suck the juices from moss or
-[05:50] extract fluid from seaweed. But some species prey on other tardigrades, from other species
-[05:58] or within their own. I suppose this isn't surprising, given that tardigrades are mainly
-[06:04] comprised of liquid and are coated with a type of gel.
-[06:08] Finally, I'd like to mention the conservation status of tardigrades.
-[06:14] It is estimated that they have been in existence for approximately half a billion years and,
-[06:20] in that time, they have survived five mass extinctions.
-[06:25] So it will probably come as no surprise to you that tardigrades have not been evaluated
-[06:31] by the International Union for Conservation of Nature and are not on any endangered list.
-[06:38] Some researchers have described them as thriving.
-[06:43] Does anyone have any questions they'd like to ask?
-[06:49] You now have one minute to check your answers.
+[05:44] they have teeth, they don't use these for chewing. They suck the juices from moss or extract fluid
+[05:52] from seaweed. But some species prey on other tardigrades, from other species or within
+[05:59] their own. I suppose this isn't surprising, given that tardigrades are mainly comprised
+[06:05] of liquid and are coated with a type of gel. Finally, I'd like to mention the conservation
+[06:12] status of tardigrades. It is estimated that they have been in existence for approximately
+[06:17] half a billion years and in that time they have survived five mass extinctions. So it
+[06:25] will probably come as no surprise to you that tardigrades have not been evaluated by the
+[06:31] International Union for Conservation of Nature and are not on any endangered list. Some researchers
+[06:39] have described them as thriving. Does anyone have any questions they'd like to ask?
+[06:48] You now have one minute to check your answers.

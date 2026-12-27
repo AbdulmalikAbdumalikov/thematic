@@ -1,6 +1,6 @@
 [00:00] Question 16 to 19.
-[00:03] Excuse me, can you tell me how to get to the library?
-[00:07] I seem to have got rather lost.
+[00:04] Excuse me, can you tell me how to get to the library?
+[00:08] I seem to have got rather lost.
 [00:09] Sure. Well, you're a little off course.
 [00:13] It's about a ten minute walk from here.
 [00:16] Have you got a map?
@@ -9,20 +9,23 @@
 [00:22] You're here at the moment.
 [00:24] I'll put a cross on the map to show you where you are.
 [00:27] Thanks.
-[00:28] OK. So you walk along George Street past the Queen Victoria building on your left. We call that the QVB.
+[00:28] Okay. So you walk along George Street past the Queen Victoria building on your left.
+[00:35] We call that the QVB.
 [00:37] Oh, I see.
-[00:38] Go past the QVB and turn right into Market Street. There's a bank on the opposite corner and a department store on the other corner.
+[00:39] Go past the QVB and turn right into Market Street.
+[00:43] There's a bank on the opposite corner and a department store on the other corner.
 [00:49] So I turn right?
-[00:50] Yes, you turn right and walk past a lovely old theatre on your right. That's opposite the department store.
+[00:50] Yes, you turn right and walk past a lovely old theatre on your right.
+[00:55] That's opposite the department store.
 [00:57] That's called the State Theatre.
-[01:00] Okay, pass the theatre and...
+[01:00] OK, pass the theatre and...
 [01:02] Then you need to turn left into Pitt Street.
 [01:06] That's a pedestrian street with no cars and lots of shops.
 [01:10] There are shops along both sides of the street.
 [01:13] Oh yes, I think I've been there before.
-[01:15] Walk along Pitt Street until you come to Martin Place.
-[01:19] The old post office building is on your left,
-[01:22] except that it's not the post office anymore.
+[01:16] Walk along Pitt Street until you come to Martin Place.
+[01:19] The old Post Office building is on your left,
+[01:22] except that it's not the Post Office anymore.
 [01:25] It's now a big hotel. The post office is gone.
 [01:28] Oh, that's a shame. I bet it's an expensive hotel.
 [01:31] Probably. I've never stayed there myself.
@@ -31,4 +34,4 @@
 [01:42] Turn right and then walk straight ahead for a couple of blocks
 [01:46] until you come to a main road.
 [01:48] The library is on the other side of the road but you can't miss it.
-[01:52] Thank you so much.
+[01:53] Thank you so much.

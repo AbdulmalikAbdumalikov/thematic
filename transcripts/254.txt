@@ -1,52 +1,63 @@
 [00:02] Section 4. You will hear a British university lecturer in music talking about concerts in an arts festival.
-[00:12] First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.
+[00:14] First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.
 [01:17] As you all know, the university is planning an arts festival for later this year and here in the music department
-[01:25] we've planned three concerts. These will be public performances, and the program has just
-[01:32] been finalized. The theme of the festival is links between the UK and Australia, and this is
-[01:40] reflected in the music. Each concert will feature both British and Australian composers. I'll tell
-[01:48] you briefly about the Australian music, as you probably won't be familiar with that.
-[01:53] The first concert will include music by Liza Lim, who was born in Perth, Western Australia in 1966.
-[02:03] As a child, Lim originally learned to play the piano, like so many children, and also the violin.
-[02:12] But when she was eleven, her teachers encouraged her to start composing.
-[02:18] She found this was her real strength, and she studied and later taught composition both in Australia and in other countries.
-[02:28] As a composer, she has received commissions from numerous orchestras, other performers, and festivals in several countries.
-[02:38] Liza Lim's compositions are vibrant and full of energy,
-[02:43] and she often explores Asian and Australian Aboriginal cultural sources, including the
-[02:51] native instrument, the didgeridoo. This is featured in a work called The Compass. Her
-[02:58] music is very expressive, so although it is complex, it has the power of connecting with
-[03:05] audiences and performers alike. In the festival, we're going to give a semi-staged performance
-[03:13] of the Oresteia. This is an opera in seven parts, based on the trilogy of ancient Greek tragedies
-[03:22] by Aeschylus. Lim composed this when she was in her mid-twenties, and she also wrote the text,
-[03:31] along with Barry Koski. It's performed by six singers, a dancer, and an orchestra that,
-[03:39] as well as standard orchestral instruments includes electric guitar and a traditional
-[03:45] Turkish stringed instrument. Lim wrote that because the stories in the tragedies are not
-[03:51] easy to tell. The sounds she creates are also disturbing and they include breathing, sobbing,
-[04:00] laughing and whistling. The work lasts around 75 minutes and the rest of the concert
-[04:09] will consist of orchestral works by the British composers Rafe Vaughan-Williams and Frederick
-[04:15] Delius. Moving on now to our second concert, this will begin with instrumental music by
-[04:27] British composers Benjamin Britten and Judith Weir. After the interval we'll go to Australia
-[04:35] for a piece by Ross Edwards, The Tower of Remoteness. According to Edwards,
-[04:43] The inspiration for this piece came from nature when he was sitting alone in the dry bed of a
-[04:49] creek, overshadowed by the leaves of palm trees, listening to the birds and insects.
-[04:56] The Tower of Remoteness is scored for piano and clarinet.
-[05:03] Edwards says he realised years after writing the piece
-[05:07] that he had subconsciously modelled its opening phrase on a bird call.
-[05:11] Ross Edwards was born in 1943 in Sydney, Australia, and studied at the Sydney Conservatorium of
-[05:21] Music and the Universities of Adelaide and Sydney.
-[05:26] He's well known in Australia, and in fact, he's one of the country's most performed composers.
-[05:34] He's written a wide range of music, from symphonies and concertos, to some composed specifically
-[05:41] for children. Edwards' music has been described as being deeply connected to Australia and
-[05:50] it can be regarded as a celebration of the diversity of cultures that Australia can be
-[05:56] proud of. The last of the three Australian composers
-[06:01] to be represented in our festival is Carl Vine. Born in 1954, Vine like Liza Lim comes
-[06:11] from Perth, Western Australia. He took up the cornet at the age of five, switching to
-[06:18] the piano five years later. However, he went to university to study physics before changing
-[06:26] to composition. After graduating, he moved to Sydney and worked as a freelance pianist
-[06:33] and composer. Before long, he had become prominent in Australia as a composer for dance, and
-[06:41] fact has written 25 scores of that type. In our third concert, Vine will be represented
-[06:50] by his music for the flag handover ceremony of the Olympics, held in 1996. This seven-minute
-[06:59] orchestral piece was of course heard by millions of people worldwide, and we'll hear it alongside
-[07:07] works written by British composers Edward Elgar and more recently Thomas Adès.
-[07:13] That is the end of section four. You now have half a minute to check your answers.
-[07:23] That is the end of the listening test. In the IELTS test you would now have ten
-[08:01] minutes to transfer your answers to the answer sheet.
+[01:25] And we've planned three concerts.
+[01:28] These will be public performances, and the program has just been finalized.
+[01:34] The theme of the festival is links between the UK and Australia, and this is reflected
+[01:40] in the music.
+[01:42] Each concert will feature both British and Australian composers.
+[01:47] I'll tell you briefly about the Australian music, as you probably won't be familiar
+[01:53] with that.
+[01:54] The first concert will include music by Liza Lim, who was born in Perth, Western Australia,
+[02:02] in 1966.
+[02:04] As a child, Lim originally learned to play the piano, like so many children, and also
+[02:11] the violin.
+[02:13] But when she was eleven, her teachers encouraged her to start composing.
+[02:17] She found this was her real strength, and she studied and later taught composition,
+[02:24] both in Australia and in other countries.
+[02:28] As a composer, she has received commissions from numerous orchestras,
+[02:34] other performers, and festivals in several countries.
+[02:39] Liza Lim's compositions are vibrant and full of energy,
+[02:43] and she often explores Asian and Australian Aboriginal cultural sources,
+[02:50] including the native instrument, the didgeridoo.
+[02:54] This is featured in a work called The Compass.
+[02:58] Her music is very expressive, so although it is complex,
+[03:02] it has the power of connecting with audiences and performers alike.
+[03:07] In the festival, we're going to give a semi-staged performance of the Oresteia.
+[03:15] This is an opera in seven parts, based on the trilogy of ancient Greek tragedies by Aeschylus.
+[03:24] Lim composed this when she was in her mid-twenties, and she also wrote the text, along with Barry Koski.
+[03:32] It's performed by six singers, a dancer, and an orchestra that, as well as standard
+[03:40] orchestral instruments, includes electric guitar and a traditional Turkish stringed
+[03:46] instrument.
+[03:48] Lim wrote that because the stories in the tragedies are not easy to tell.
+[03:53] The sounds she creates are also disturbing, and they include breathing, sobbing, laughing,
+[04:01] and whistling. The work lasts around 75 minutes and the rest of the concert will
+[04:09] consist of orchestral works by the British composers Rafe Vaughan-Williams
+[04:14] and Frederick Delius. Moving on now to our second concert. This will begin with
+[04:25] instrumental music by British composers Benjamin Britten and Judith Weir. After
+[04:33] the interval, we'll go to Australia for a piece by Ross Edwards, The Tower of Remoteness.
+[04:41] According to Edwards, the inspiration for this piece came from nature, when he was sitting
+[04:47] alone in the dry bed of a creek, overshadowed by the leaves of palm trees, listening to
+[04:54] the birds and insects. The Tower of Remoteness is scored for piano and clarinet. Edwards
+[05:03] says he realised years after writing the piece that he had subconsciously modelled its opening
+[05:09] phrase on a bird call. Ross Edwards was born in 1943 in Sydney, Australia, and studied
+[05:19] at the Sydney Conservatorium of Music and the Universities of Adelaide and Sydney. He's
+[05:26] well known in Australia, and in fact he's one of the country's most performed composers.
+[05:33] He's written a wide range of music, from symphonies and concertos, to some composed
+[05:40] specifically for children.
+[05:43] Edwards' music has been described as being deeply connected to Australia, and it can
+[05:50] be regarded as a celebration of the diversity of cultures that Australia can be proud of.
+[05:58] The last of the three Australian composers to be represented in our festival is Carl
+[06:05] Vine.
+[06:07] Born in 1954, Vine, like Liza Lim, comes from Perth, Western Australia.
+[06:14] He took up the cornet at the age of five, switching to the piano five years later.
+[06:21] However, he went to university to study physics before changing to composition.
+[06:28] After graduating, he moved to Sydney and worked as a freelance pianist and composer.
+[06:35] Before long, he had become prominent in Australia as a composer for dance, and in fact has written 25 scores of that type.
+[06:47] In our third concert, Vine will be represented by his music for the flag handover ceremony of the Olympics, held in 1996.
+[06:57] six. This seven-minute orchestral piece was of course heard by millions of people worldwide,
+[07:05] and we'll hear it alongside works written by British composers Edward Elgar and more
+[07:11] recently Thomas Adès.
+[07:16] That is the end of section four. You now have half a minute to check your answers. That
+[07:54] That is the end of the listening test.
+[07:58] In the IELTS test, you would now have 10 minutes to transfer your answers to the answer sheet.

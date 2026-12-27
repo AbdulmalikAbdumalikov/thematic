@@ -1,41 +1,47 @@
 [00:00] You will hear part of a talk about winds high above the earth.
-[00:05] First you have some time to look at questions 1 to 11.
-[00:10] Now listen carefully and answer questions 1 to 11.
-[00:45] Today I'm going to talk about one of the major influences on the weather, jet streams, and one in particular.
-[00:56] Basically, a jet stream is a wind, although it blows much more regularly than most of
+[00:06] First you have some time to look at questions 1 to 11.
+[00:41] Now listen carefully and answer questions 1 to 11.
+[00:48] Today I'm going to talk about one of the major influences on the weather, jet streams, and one in particular.
+[00:57] Basically, a jet stream is a wind, although it blows much more regularly than most of
 [01:02] the winds we experience.
-[01:05] It may help to think of it as a narrow, fast-flowing river of air.
-[01:11] The polar front jet stream, which affects the weather of North America and the British
+[01:04] It may help to think of it as a narrow, fast-flowing river of air.
+[01:11] The Polar Front jet stream, which affects the weather of North America and the British
 [01:16] Isles, is between 9 and 13 kilometres above sea level.
-[01:21] flows right round the globe in sections thousands of kilometres long and moves much faster than
-[01:28] winds at ground level, reaching a maximum during the winter. Then the normal speed is
-[01:35] about 400 kilometres an hour, though speeds of over 600 kilometres an hour have been recorded.
-[01:43] The stream moves from west to east because of the rotation of the Earth. The jet stream
-[01:50] is formed on the boundary between two blocks of air of different temperatures. To the north
-[01:56] there's the cold air of the North Pole region and to the south the subtropical air closer
-[02:02] to the equator. This of course is much warmer. The difference in temperature results in a
-[02:09] difference in pressure and this in turn forces the air to move.
-[02:15] Unlike rain or snow, which we've always known about, jet streams are a relatively
-[02:21] recent discovery.
-[02:23] In the 1940s, during the Second World War, pilots flying high-altitude planes noticed
-[02:30] that they travelled faster when they were going eastwards, helped by strong tailwinds.
+[01:20] It flows right round the globe in sections thousands of kilometres long
+[01:26] and moves much faster than winds at ground level, reaching a maximum during the winter.
+[01:33] Then the normal speed is about 400 kilometres an hour,
+[01:38] though speeds of over 600 kilometres an hour have been recorded.
+[01:43] The stream moves from west to east because of the rotation of the Earth.
+[01:48] The jet stream is formed on the boundary between two blocks of air of different temperatures.
+[01:55] To the north, there's the cold air of the North Pole region,
+[01:59] and to the south, the subtropical air closer to the equator.
+[02:04] This of course is much warmer.
+[02:06] The difference in temperature results in a difference in pressure,
+[02:10] and this in turn forces the air to move.
+[02:15] Unlike rain or snow, which we've always known about,
+[02:19] Jet streams are a relatively recent discovery.
+[02:23] In the 1940s, during the Second World War, pilots flying high-altitude planes
+[02:29] noticed that they travelled faster when they were going eastwards, helped by strong tailwinds.
 [02:36] Modern planes are affected too.
-[02:38] A flight from London to New York takes about seven and a half hours, but travelling in
-[02:44] opposite direction takes an hour less. This of course means a considerable
-[02:49] saving in time and fuel. The drawback is that when planes enter and leave a jet
-[02:55] stream they meet considerable turbulence. So even for highly sophisticated modern
-[03:01] aircraft navigation isn't as easy as you might expect. As I mentioned jet streams
-[03:09] affect the weather so weather forecasters need to include them in
-[03:13] in their calculations. Data about the jet stream and other high-level conditions is
-[03:19] fed into computers, making it possible to pick out the areas where depressions may form.
-[03:26] In the British Isles, forecasters then calculate whether these depressions are likely to develop
-[03:31] into storms which may cause structural damage as they rush in from the Atlantic or whether
-[03:38] there'll be nothing more serious than showers. In fact, the jet stream has a
-[03:43] major influence on the Atlantic depressions that bring rainfall to the
-[03:48] British Isles all year round. This is actually a very beneficial climate,
-[03:52] although not everyone would agree. If global warming really starts to
-[03:59] accelerate in the second half of this century, as many scientists expect, the
-[04:04] The area of warm air will be much larger during the summer than it is now.
-[04:10] The impact on the jet stream will be that it will be located further north.
-[04:16] The British Isles will then become dry with an almost complete lack of summer rain.
+[02:38] A flight from London to New York takes about seven and a half hours,
+[02:43] but travelling in the opposite direction takes an hour less.
+[02:46] This, of course, means a considerable saving in time and fuel.
+[02:52] The drawback is that when planes enter and leave a jet stream, they meet considerable
+[02:57] turbulence.
+[02:58] So, even for highly sophisticated modern aircraft, navigation isn't as easy as you might expect.
+[03:07] As I mentioned, jet streams affect the weather, so weather forecasters need to include them
+[03:13] in their calculations.
+[03:15] Data about the jet stream and other high-level conditions is fed into computers,
+[03:21] making it possible to pick out the areas where depressions may form.
+[03:26] In the British Isles, forecasters then calculate whether these depressions are likely to develop into storms
+[03:32] which may cause structural damage as they rush in from the Atlantic,
+[03:37] or whether they'll be nothing more serious than showers.
+[03:40] In fact, the jet stream has a major influence on the Atlantic depressions that bring rainfall
+[03:47] to the British Isles all year round.
+[03:50] This is actually a very beneficial climate, although not everyone would agree.
+[03:56] If global warming really starts to accelerate in the second half of this century, as many
+[04:02] scientists expect, the area of warm air will be much larger during the summer than it is
+[04:09] now.
+[04:09] The impact on the jet stream will be that it will be located further north.
+[04:15] The British Isles will then become dry with an almost complete lack of summer rain.
 [04:22] So there's a pretty unpleasant change in prospect.

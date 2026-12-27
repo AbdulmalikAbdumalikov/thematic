@@ -1,83 +1,72 @@
 [00:00] You will hear two psychology students, called Lisa and Greg, discussing a project they have to do.
-[00:08] First, you have some time to look at questions 21 to 27.
-[00:15] Now listen carefully and answer questions 21 to 27.
-[00:57] OK Greg, so I finally managed to read the article you mentioned.
-[01:05] The one about the study on gender in physics.
+[00:10] First, you have some time to look at questions 21 to 27.
+[00:51] Now listen carefully and answer questions 21 to 27.
+[01:00] OK Greg, so I finally managed to read the article you mentioned.
+[01:06] The one about the study on gender in physics.
 [01:08] About the study of college students done by Akira Miyake and his team.
-[01:13] Yeah, I was interested that the researchers were actually a mix of psychologists and physicists.
-[01:20] That's an unusual combination.
-[01:22] Yeah. I got a little confused at first about which students the study was based on.
-[01:29] They weren't actually majoring in physics, they were majoring in what's known as the STEM disciplines.
+[01:14] Yeah, I was interested that the researchers were actually a mix of psychologists and physicists.
+[01:21] That's an unusual combination.
+[01:23] Yeah. I got a little confused at first about which students the study was based on.
+[01:30] They weren't actually majoring in physics, they were majoring in what's known as the STEM disciplines.
 [01:36] – that's science, technology, engineering, and…
 [01:41] And math. Yes, but they were all doing physics courses as part of their studies.
 [01:47] That's correct. So, as I understood it, Miyake and Co. started from the fact that
 [01:54] women are underrepresented in introductory physics courses at college, and also that
-[02:01] on average, the women who do enrol on these courses perform more poorly than the men.
+[02:01] on average, the women who do enroll on these courses perform more poorly than the men.
 [02:08] No one really knows why this is the case.
-[02:10] Yeah, but what the researchers wanted to find out was basically what they could do about
-[02:16] the relatively low level of the women's results, but in order to find a solution they needed
+[02:11] Yeah, but what the researchers wanted to find out was basically what they could do about
+[02:16] the relatively low level of the women's results. But in order to find a solution, they needed
 [02:22] to find out more about the nature of the problem.
-[02:25] Right. Now, let's see if I can remember. It was that in the physics class, the female
-[02:32] students thought the male students all assumed that women weren't any good at physics.
-[02:39] Was that it? And they thought that the men expected them to get poor results in their tests.
+[02:25] Right. Now, let's see if I can remember. It was that in the physics class the female students thought the male students all assumed that women weren't any good at physics. Was that it?
+[02:40] And they thought that the men expected them to get poor results in their tests.
 [02:45] That's what the women thought, and that made them nervous, so they did get poor results.
-[02:51] But actually they were wrong. No one was making any assumptions about the female students at all.
-[02:58] Anyway, what Miyake's team did was quite simple, getting the students to do some writing before
-[03:05] they went into the physics class. What did they call it?
-[03:09] Values affirmation. They had to write an essay focusing on things that were significant to them,
-[03:15] not particularly to do with the subject they were studying,
-[03:19] but more general things like music or people who mattered to them.
-[03:24] Right, so the idea of doing the writing is that this gets the students thinking in a positive way.
-[03:31] And putting these thoughts into words can relax them
-[03:34] and help them overcome the psychological factors that lead to poor performance.
-[03:39] Yeah, but what the researchers in the study hadn't expected was that this one activity
-[03:45] raised the women's physics grades from the C to the B range.
-[03:50] A huge change. Pity it wasn't to an A, but still. No, but it does suggest that the women
-[03:58] were seriously underperforming beforehand in comparison with the men.
-[04:02] Yes. Mind you, Miyake's article left out a lot of details, like did the students do
-[04:09] the writing just once or several times, and had they been told why they were doing the
-[04:15] writing that might have affected the results.
-[04:18] You mean, if they know the researchers thought it might help them to improve, then they just
-[04:24] try to fulfil that expectation?
+[02:51] But actually they were wrong.
+[02:53] No one was making any assumptions about the female students at all.
+[02:58] Anyway, what Miyake's team did was quite simple – getting the students to do some
+[03:04] writing before they went into the physics class.
+[03:07] What did they call it?
+[03:09] Values affirmation.
+[03:10] They had to write an essay focusing on things that were significant to them, not particularly
+[03:16] to do with the subject they were studying, but more general things like music or people
+[03:22] who mattered to them.
+[03:25] So the idea of doing the writing is that this gets the students thinking in a positive way.
+[03:31] And putting these thoughts into words can relax them and help them overcome the psychological
+[03:36] factors that lead to poor performance.
+[03:39] Yeah. But what the researchers in the study hadn't expected was that this one activity raised the women's physics grades from the C to the B range.
+[03:50] A huge change. Pity it wasn't to an A, but still. No, but it does suggest that the women were seriously underperforming beforehand in comparison with the men.
+[04:02] Yes. Mind you, Miyake's article left out a lot of details, like did the students do the writing just once or several times?
+[04:12] And had they been told why they were doing the writing, that might have affected the results.
+[04:18] You mean, if they know the researchers thought it might help them to improve, then they just try to fulfil that expectation?
 [04:26] Exactly.
-[04:30] Before you hear the rest of the discussion, you have some time to look at questions twenty-eight
-[04:37] to thirty.
+[04:29] Before you hear the rest of the discussion, you have some time to look at questions twenty-eight
+[04:36] to thirty.
 [04:53] Now listen and answer questions twenty-eight to thirty.
-[05:01] So anyway, I thought for our project we could do a similar study, but investigate whether
+[05:00] So anyway, I thought for our project we could do a similar study, but investigate whether
 [05:07] it really was the writing activity that had that result.
-[05:11] OK, so we could ask them to do a writing task about something completely different, something
-[05:19] more factual, like a general knowledge topic?
+[05:10] OK, so we could ask them to do a writing task about something completely different, something
+[05:19] more factual, like a general knowledge topic.
 [05:23] Maybe, or we could have half the students doing a writing task and half doing something
-[05:29] else, like an oral task?
-[05:32] Or even half do the same writing task as in the original research, and half do a factual
-[05:39] writing task.
-[05:41] Then we'd see if it really is the topic that made the difference, or something else.
-[05:46] That's it.
-[05:47] Good.
-[05:48] So at our meeting with the supervisor on Monday, we can tell him we've decided on our project.
-[05:54] We should have our aims ready by then.
-[05:56] I suppose we need to read the original study.
-[06:00] The article's just a summary.
-[06:02] And there was another article I read by Smolinski.
-[06:06] It was about her research on how women and men perform in mixed teams in class, compared
-[06:12] with single-sex teams and on their own.
+[05:29] else like an oral task.
+[05:32] Or even half do the same writing task as in the original research and half do a factual
+[05:39] writing task. Then we'd see if it really is the topic that made the difference, or
+[05:45] something else.
+[05:46] That's it. Good. So, at our meeting with the supervisor on Monday, we can tell him
+[05:52] we've decided on our project. We should have our aims ready by then. I suppose we
+[05:58] need to read the original study. The article's just a summary.
+[06:02] And there was another article I read, by Smolinski. It was about her research on how women and
+[06:09] men perform in mixed teams in class, compared with single-sex teams and on their own.
 [06:15] Let me guess, the women were better at teamwork.
-[06:18] That's what I expected.
-[06:20] But actually, the men and the women got the same results whether they were working in
-[06:25] teams or on their own. But I guess it's not that relevant to us.
+[06:18] That's what I expected. But actually, the men and the women got the same results,
+[06:24] whether they were working in teams or on their own. But I guess it's not that relevant to us.
 [06:31] What worries me anyway is how we're going to get everything done in the time.
-[06:36] We'll be OK now we know what we're doing, though I'm not clear how we assess whether
+[06:35] We'll be OK now we know what we're doing, though I'm not clear how we assess whether
 [06:41] the students in our experiment actually make any progress or not.
-[06:47] No, we may need some advice on that. The main thing's to make sure we have the right size
-[06:53] sample, not too big or too small.
-[06:57] That shouldn't be difficult.
+[06:47] No, we may need some advice on that.
+[06:50] The main thing's to make sure we have the right size sample, not too big or too small.
+[06:56] That shouldn't be difficult.
 [06:58] Right, what do we need to do next?
-[07:02] We could have a look at the timetable for the science classes, or perhaps we should
-[07:06] just make an appointment to see one of the science professors.
-[07:10] That'd be better.
-[07:11] Great!
-[07:12] And we could even get to observe one of the classes.
+[07:01] We could have a look at the timetable for the science classes, or perhaps we should just make an appointment to see one of the science professors. That'd be better.
+[07:11] Great! And we could even get to observe one of the classes.
 [07:15] What for?
-[07:16] Well, OK, maybe let's just go with your idea.
-[07:20] Right, well, I think that's everything for now…
-[07:26] You now have half a minute to check your answers.
+[07:16] Well, OK, maybe let's just go with your idea. Right, well, I think that's everything for now.
+[07:25] You now have half a minute to check your answers.

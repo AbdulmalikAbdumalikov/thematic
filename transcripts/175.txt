@@ -8,21 +8,20 @@
 [01:07] OK. And I'd need two groups of equal sizes, so six in each group.
 [01:14] And how would I tell them apart?
 [01:16] I suppose I could put some sort of tag on one group, or just mark them in some way.
-[01:22] You could use food colouring, that wouldn't hurt them.
-[01:25] Perfect. Then each group would go into a separate cage and one group, let's call them Group A,
-[01:33] would be the control group. So they'd just have ordinary mouse food. I suppose you can buy that?
+[01:22] You could use food colouring. That wouldn't hurt them.
+[01:25] Perfect. Then each group would go into a separate cage and one group, let's call them Group A, would be the control group.
+[01:34] So they'd just have ordinary mouse food. I suppose you can buy that?
 [01:39] Yes, it comes in dry pellets.
-[01:41] And the other group would have the same as the first group,
-[01:44] but they'd also have the extra sugar.
-[01:46] Would you just give them straight sugar?
-[01:49] It might be better to give them something like cereal with it.
-[01:53] Then you'd need to weigh the mice, I should think, once a week.
+[01:41] And the other group would have the same as the first group, but they'd also have the extra sugar.
+[01:47] Would you just give them straight sugar?
+[01:48] It might be better to give them something like cereal with it.
+[01:53] Hmm. Then you'd need to weigh the mice, I should think, once a week.
 [01:57] And you'd need an electronic balance.
 [02:00] But we can't hold them on the balance, or it'd affect the reading.
 [02:04] Exactly. So you need something called a weighing chamber to stop the mice from running away.
 [02:11] It sounds complicated, but actually you can just use a plastic box with holes in the top.
-[02:17] OK, so once we've measured the weight gain of each mouse, we can work out the average for each group,
-[02:24] as well as the standard deviation, and then see where we go from there.
-[02:28] That sounds cool! I think the students will enjoy it.
+[02:16] OK, so once we've measured the weight gain of each mouse, we can work out the average
+[02:23] for each group, as well as the standard deviation, and then see where we go from there.
+[02:29] That sounds cool! I think the students will enjoy it.
 [02:33] Yes, one thing you must remember...
-[02:39] You now have 30 seconds to check your answers.
+[02:38] You now have 30 seconds to check your answers.

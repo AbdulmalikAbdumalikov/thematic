@@ -1,47 +1,37 @@
 [00:00] Listening.
-[00:01] OK, so let's have a closer look at the section on the process of desalination.
-[00:07] Well, I just need to outline the principle of the process, don't I?
-[00:12] Uh-huh, yes, yes.
-[00:15] You need to explain first what desalination means.
-[00:19] Well, I want to start by referring to a natural form of desalination.
-[00:25] and to say that a seabird
-[00:29] filters salt out of seawater in its throat.
-[00:32] Okay, that's interesting. So they
-[00:36] just spit the salt out, do they? Yes. Right.
-[00:39] That's a good introduction. Then you can go on to describe
-[00:43] the mechanical process. Yes, well the first stage
-[00:47] is the collection. It involves a large plant
-[00:51] that collects the water.
-[00:53] Actually, it goes through a canal,
-[00:55] and that passes the water into the plant,
-[00:58] which treats it, you know?
+[00:02] OK, so let's have a closer look at the section on the process of desalination.
+[00:08] Well, I just need to outline the principle of the process, don't I?
+[00:13] Uh-huh, yes, yes.
+[00:16] You need to explain first what desalination means.
+[00:20] Well, I want to start by referring to a natural form of desalination.
+[00:25] and to say that a seabird filters salt out of seawater in its throat.
+[00:33] Okay, that's interesting. So they just spit the salt out, do they?
+[00:38] Yes.
+[00:39] Right, that's a good introduction. Then you can go on to describe the mechanical process.
+[00:45] Yes, well the first stage is the collection. It involves a large plant that collects the water.
+[00:52] Actually, it goes through a canal and that passes the water into the plant, which treats it, you know.
 [01:00] Removes all the rubbish?
 [01:02] Yes.
-[01:02] So the treatment's the second stage.
-[01:05] What happens next?
-[01:07] Well, the next stage is that it goes through a lot of pipes
-[01:11] until it reaches the point where the salt is removed.
-[01:14] Okay.
-[01:15] So that's the next point on your chart.
-[01:19] Yes.
-[01:20] I can talk about this quite a lot, the salts separated from fresh water.
-[01:26] Right, the water passes through a membrane.
-[01:29] Not exactly, that's the whole thing.
-[01:33] The sea water has to be forced, pumped and a lot of pressure is involved.
+[01:02] So the treatment's the second stage. What happens next?
+[01:07] Well, the next stage is that it goes through a lot of pipes until it reaches the point where the salt is removed.
+[01:14] Okay, so that's the next point on your chart.
+[01:18] Yes. I can talk about this quite a lot.
+[01:23] The salt's separated from fresh water.
+[01:26] Right. The water passes through a membrane.
+[01:29] Not exactly. That's the whole thing.
+[01:33] The seawater has to be forced, pumped, and a lot of pressure is involved.
 [01:40] You need to make that point. Explain that the water doesn't go freely.
-[01:46] No, because the salt is heavy.
-[01:48] This is the really expensive part of the process.
+[01:45] No, because the salt is heavy. This is the really expensive part of the process.
 [01:52] OK. So after that, what happens?
-[01:55] Well, there's some more treatment after the high-pressure filtering process,
-[02:00] but eventually the system produces fresh water.
+[01:55] Well, there's some more treatment after the high pressure filtering process, but eventually the system produces fresh water.
 [02:04] OK. It might be good to mention what's left over.
-[02:07] Salt. And that's a really big problem.
+[02:08] Salt. And that's a really big problem.
 [02:11] Where does it go?
-[02:12] After the desalination process, the substance that remains,
-[02:16] It's called brine. It's a very salty substance, and it goes back, usually into the sea.
-[02:23] It's not good for fish, though. It damages marine life.
-[02:28] Well, you can discuss that in the next section of your presentation.
-[02:32] Yeah. So, anyway, a lot of the fresh water that's produced is used for human consumption.
+[02:12] After the desalination process, the substance that remains, it's called brine,
+[02:18] it's a very salty substance and it goes back, usually into the sea.
+[02:25] It's not good for fish, though. It damages marine life.
+[02:29] Well, you can discuss that in the next section of your presentation.
+[02:33] Yeah. So, anyway, a lot of the fresh water that's produced is used for human consumption.
 [02:39] Uh-huh, yes, and?
-[02:41] It's also used for irrigation, for watering farmland.
-[02:46] Great. Well, you've mentioned some of the disadvantages there.
+[02:42] It's also used for irrigation, for watering farmland.
+[02:47] Great. Well, you've mentioned some of the disadvantages there.

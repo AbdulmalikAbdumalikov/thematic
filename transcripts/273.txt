@@ -2,38 +2,36 @@
 [00:03] you have some time to look at questions one to nine.
 [00:10] Okay everyone, let's start. Today I am going to be talking to you about the European Space
 [00:16] Agency mission Rosetta, more popularly known as the Comet Chaser. The aim of the mission is to
-[00:22] orbit and eventually land on a small comet in our solar system. This is something that clearly has
-[00:29] has never been done before.
+[00:23] orbit and eventually land on a small comet in our solar system. This is something that clearly has
+[00:29] never been done before.
 [00:31] Actually, the ESA had a bit of bad luck.
-[00:34] Rosetta was originally going to be launched in 2003,
-[00:38] but the mission had to be postponed due to a malfunction of the launch rocket.
-[00:43] This, in turn, meant that the ESA had to find another comet,
-[00:47] because the one they first chose, called 46P Wirtanen,
-[00:52] will have travelled far beyond Rosetta's flight path by now.
-[00:56] Rosetta was launched on 2nd March 2004 and will be tracking a comet known as Churyumov-Gerasimenko
-[01:04] – let's call it CG for short during this lecture.
-[01:08] Under the revised flight plan, Rosetta will make one flyby of Mars and three of the Earth
-[01:14] before heading for CG.
-[01:17] This circuitous route will enable Rosetta to make two excursions into the main asteroid
-[01:22] belt before its rendezvous with our fast-moving cosmic iceberg in August 2014.
-[01:30] Rosetta will slow down and go into orbit around CG and from an altitude of just a few kilometres,
+[00:34] Rosetta was originally going to be launched in 2003, but the mission had to be postponed
+[00:40] due to a malfunction of the launch rocket.
+[00:43] This in turn meant that the ESA had to find another comet, because the one they first
+[00:49] chose, called 46P Wirtanen, will have travelled far beyond Rosetta's flight path by now.
+[00:56] Rosetta was launched on 2nd March 2004 and will be tracking a comet known as Churyumov-Gerasimenko,
+[01:05] let's call it CG for short, during this lecture.
+[01:08] Under the revised flight plan, Rosetta will make one flyby of Mars and three of the Earth before heading for CG.
+[01:17] This circuitous route will enable Rosetta to make two excursions into the main asteroid belt
+[01:23] before its rendezvous with our fast-moving cosmic iceberg in August 2014.
+[01:30] Rosetta will slow down and go into orbit around CG
+[01:33] and from an altitude of just a few kilometres,
 [01:37] its cameras will be able to map the entire surface of the comet at high resolution.
-[01:43] This mapping exercise will enable a safe landing site to be selected and once this has been
-[01:49] When done, the Rosetta lander will separate from the orbiter and slowly descend to the
-[01:54] icy surface.
+[01:43] This mapping exercise will enable a safe landing site to be selected
+[01:47] and once this has been done,
+[01:49] the Rosetta lander will separate from the orbiter and slowly descend to the icy surface.
 [01:56] If everything goes according to plan, the lander will anchor itself to CG's crust
 [02:02] and begin a detailed survey of its surroundings.
-[02:06] Over a period of several weeks, data from the nine instruments on the lander will be
-[02:11] sent back to Earth via the Rosetta orbiter.
-[02:15] The lander will dispatch close-up pictures of the comet's nucleus, drill into the dark
-[02:20] organic crust and sample the primordial ices and gases.
-[02:25] Meanwhile, the orbiter will have been transmitting radio signals through the nucleus to the lander
-[02:30] in order to analyse the internal structure of the comet.
-[02:35] The orbiter will monitor the changes that take place in the comet as it hurtles on its
-[02:40] way towards our Sun.
-[02:43] As the comet is increasingly warmed, bright jets will appear creating distinctive tails
-[02:48] as gas and dust are ejected into space.
-[02:52] In fact, CG is probably a much better choice of comet than the original one in that it
+[02:06] Over a period of several weeks, data from the nine instruments on the lander
+[02:11] will be sent back to Earth via the Rosetta orbiter.
+[02:15] The lander will dispatch close-up pictures of the comet's nucleus,
+[02:18] drill into the dark organic crust and sample the primordial ices and gases.
+[02:25] Meanwhile the orbiter will have been transmitting radio signals through the
+[02:29] nucleus to the lander in order to analyze the internal structure of the
+[02:33] comet. The orbiter will monitor the changes that take place in the comet as
+[02:39] it hurtles on its way towards our Sun. As the comet is increasingly warmed bright
+[02:45] Comet jets will appear, creating distinctive tails as gas and dust are ejected into space.
+[02:52] In fact, CG is probably a much better choice of comet than the original one, in that it
 [02:58] typically becomes much more active than Wirtanen does as it approaches the Sun.
 [03:04] Scientists certainly won't get bored studying this comet.
 [03:08] The enormous amount of data that will be returned during Rosetta's voyage is likely to change

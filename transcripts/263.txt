@@ -1,69 +1,67 @@
 [00:00] Section 4. You will hear part of a lecture about noise in cities.
 [00:09] First, you have some time to look at questions 31 to 40.
-[00:14] Now listen carefully and answer questions 31 to 40.
-[01:09] This lecture will be about the science of acoustics, the study of sound,
+[01:04] Now listen carefully and answer questions 31 to 40.
+[01:12] This lecture will be about the science of acoustics, the study of sound,
 [01:17] in relation to urban environments such as cities.
-[01:21] As an acoustic engineer myself, I think this is an area where we're likely to see great
-[01:28] changes.
+[01:20] As an acoustic engineer myself, I think this is an area where we're likely to see great changes.
 [01:29] In the past, researching urban soundscapes was simple.
-[01:33] We measured levels of sound in decibels, so I used to take my sound meter and I measured
-[01:40] the noise somewhere, and then I might ask a sample of people to say at what level the
-[01:46] sound became annoying.
-[01:49] With data like this, acoustic engineers have been able to build up what we call noise maps
-[01:55] – maps of the sound environment. But actually, these aren't a lot of use. What they do
-[02:02] show is that the highest noise levels are generally on roads. Well, that's not really
-[02:10] very surprising. But there's quite a lot going on that these maps don't show, because
-[02:15] they can't capture the complex way that sound varies over time. So they ignore important
-[02:22] issues such as the noise someone might hear from the open windows or gardens of their
-[02:28] neighbours. And this sort of noise can be quite significant in summer. We don't have
-[02:34] any databases on this sort of information. As well as that, these records of sound levels
-[02:41] take no account of the fact that people vary in their perceptions of noise. So someone
-[02:47] like me with years of working in acoustics might be very different from you in that regard.
-[02:53] But anyway, even though these noise maps are fairly crude, they've been useful in providing
-[03:00] information and raising awareness that noise matters. We need to deal with it, and so it's
-[03:06] a political matter. And that's important. We need rules and regulations because noise
-[03:14] can cause all sorts of problems. Those of you who are city dwellers know that
-[03:20] things go on 24 hours a day, so city dwellers often suffer from interrupted sleep. It's
-[03:27] also known that noise can lead to a rise in levels of stress, due to physical changes
-[03:32] in the body affecting the composition of the blood. And there are other problems as well.
-[03:39] For instance, if school children don't have a quiet place to study, their work will suffer.
+[01:33] We measured levels of sound in decibels.
+[01:36] So I used to take my sound meter and I measured the noise somewhere.
+[01:42] And then I might ask a sample of people to say at what level the sound became annoying.
+[01:48] With data like this acoustic engineers have been able to build up what we call
+[01:54] noise maps, maps of the sound environment. But actually these aren't a
+[02:00] lot of use. What they do show is that the highest noise levels are generally on
+[02:06] roads. Well that's not really very surprising but there's quite a lot going
+[02:13] on that these maps don't show because they can't capture the complex way that
+[02:18] sound varies over time. So they ignore important issues such as the noise someone might hear
+[02:25] from the open windows or gardens of their neighbours. And this sort of noise can be
+[02:31] quite significant in summer. We don't have any databases on this sort of information.
+[02:38] As well as that, these records of sound levels take no account of the fact that people vary
+[02:44] in their perceptions of noise. So someone like me with years of working in acoustics
+[02:50] might be very different from you in that regard. But anyway, even though these noise maps are
+[02:57] fairly crude, they've been useful in providing information and raising awareness that noise
+[03:03] matters. We need to deal with it, and so it's a political matter. And that's important.
+[03:10] We need rules and regulations because noise can cause all sorts of problems.
+[03:17] Those of you who are city dwellers know that things go on 24 hours a day,
+[03:22] so city dwellers often suffer from interrupted sleep.
+[03:26] It's also known that noise can lead to a rise in levels of stress,
+[03:31] due to physical changes in the body affecting the composition of the blood.
+[03:36] And there are other problems as well. For instance,
+[03:39] if school children don't have a quiet place to study, their work will suffer.
 [03:46] Now one problem with decibel measurement is that it doesn't differentiate between different
 [03:51] types of noise. Some types of sounds that most people would probably think of as nice
 [03:56] and relaxing might well score quite highly in decibel levels. Think of the sound made
 [04:03] by a fountain in a town square, for example. That's not necessarily something that we'd
-[04:08] want to control or reduce. So maybe researchers should consider these
-[04:13] sorts of sounds in urban design. This is going to be tricky, because just measuring decibel
-[04:20] levels isn't going to help us here. Instead, many researchers are using social
-[04:26] science techniques, studying people's emotional response to sound by using questionnaires
-[04:32] and so on. So what exactly do people want to hear in
-[04:40] an urban environment? Some recent interdisciplinary research has
-[04:45] come out with results that at first sight seem contradictory. A city needs to have a
-[04:51] sense of activity, so it needs to be lively, with sounds like the clack of high heels on
-[04:56] a pavement or the hiss of a coffee machine. But these mustn't be too intrusive, because
-[05:03] at the same time we need to be able to relax. One of the major problems in achieving this
-[05:10] will be getting architects and town planners to use the research. Apart from studying the
-[05:16] basics of acoustics, these people receive very little training in this area. But in
-[05:21] fact they should be regarding sound as an opportunity to add to the experience of urban
-[05:27] living whereas at present they tend to see it as something to be avoided or reduced as
-[05:33] far as possible, or something that's just a job for engineers, like the street drainage
-[05:38] system.
+[04:08] want to control or reduce. So maybe researchers should consider these sorts of sounds in urban
+[04:15] design. This is going to be tricky, because just measuring decibel levels isn't going
+[04:21] to help us hear. Instead, many researchers are using social science techniques, studying
+[04:28] people's emotional response to sound by using questionnaires and so on.
+[04:37] So what exactly do people want to hear in an urban environment?
+[04:42] Some recent interdisciplinary research has come out with results that at first sight seem contradictory.
+[04:50] A city needs to have a sense of activity, so it needs to be lively,
+[04:54] with sounds like the clack of high heels on a pavement or the hiss of a coffee machine.
+[05:00] But these mustn't be too intrusive, because at the same time we need to be able to relax.
+[05:06] One of the major problems in achieving this will be getting architects and town planners
+[05:12] to use the research. Apart from studying the basics of acoustics, these people receive
+[05:18] very little training in this area. But in fact, they should be regarding sound as an
+[05:24] opportunity to add to the experience of urban living, whereas at present they tend to see
+[05:30] it as something to be avoided or reduced as far as possible, or something that's just
+[05:35] a job for engineers like the street drainage system.
 [05:39] What's needed is for noise in cities to be regarded as an aesthetic quality, as something
 [05:45] that has the qualities of an art form.
 [05:48] If we acknowledge this, then we urgently need to know what governs it and how designers
 [05:53] can work with it.
-[05:56] We need to develop a complex understanding of many factors.
+[05:55] We need to develop a complex understanding of many factors.
 [06:00] What is the relationship between sound and culture?
-[06:05] What can we learn from disciplines such as psychology about the way that sound interacts
-[06:10] with human development and social relationships, and the way that sound affects our thoughts
-[06:15] and feelings?
-[06:17] Can we learn anything from physics about the nature of sound itself?
-[06:23] Today's powerful technologies can also help us.
-[06:26] To show us their ideas and help us to imagine the effect their buildings will have, architects
-[06:32] and town planners already use virtual reality, but these programmes are silent.
-[06:38] In the future, such programmes could use realistic sounds, meaning that soundscapes could be
-[06:44] explored before being built.
-[06:47] So hopefully, using the best technology we can lay our hands on, the city of the future
-[06:53] will be a pleasure to the ears as well as the eyes.
-[06:56] That is the end of section 4. You now have half a minute to check your answers.
-[07:38] That is the end of the listening test. In the IELTS test, you would now have ten
-[07:45] minutes to transfer your answers to the answer sheet.
+[06:04] What can we learn from disciplines such as psychology about the way that sound
+[06:09] interacts with human development and social relationships and the way that
+[06:14] sound affects our thoughts and feelings? Can we learn anything from physics about
+[06:19] the nature of sound itself? Today's powerful technologies can also help us.
+[06:26] To show us their ideas and help us to imagine the effect their buildings will
+[06:30] have, architects and town planners already use virtual reality but these programs are silent.
+[06:38] In the future, such programs could use realistic sounds, meaning that soundscapes could be explored
+[06:45] before being built. So hopefully, using the best technology we can lay our hands on,
+[06:51] the city of the future will be a pleasure to the ears as well as the eyes.
+[06:59] That is the end of Section 4. You now have half a minute to check your answers.
+[07:38] That is the end of the listening test.
+[07:42] In the IELTS test, you would now have 10 minutes to transfer your answers to the answer sheet.

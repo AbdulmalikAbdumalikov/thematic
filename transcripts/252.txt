@@ -1,73 +1,59 @@
 [00:00] You will hear part of a lecture on renewable energy that uses the power of the sea.
-[00:06] First, you have some time to look at questions 31 to 40.
-[00:13] Now listen carefully and answer questions 31 to 40.
-[01:08] Producing enough energy to meet our needs has become a serious problem.
+[00:08] First, you have some time to look at questions 31 to 40.
+[01:03] Now listen carefully and answer questions 31 to 40.
+[01:11] Producing enough energy to meet our needs has become a serious problem.
 [01:16] Demand is rising rapidly because of the world's increasing population
-[01:21] and expanding industry.
-[01:24] Burning fossil fuels, like gas, coal and oil, seriously damages the environment,
-[01:30] and they'll eventually run out.
-[01:34] For a number of years now, scientists have been working out how we can derive energy
-[01:39] from renewable sources, such as the sun and wind, without causing pollution.
-[01:46] Today, I'll outline marine renewable energy, also called ocean energy, which harnesses
-[01:54] the movement of the oceans.
-[01:58] Marine renewable energy can be divided into three main categories.
-[02:03] Wave energy, tidal energy, and ocean thermal energy conversion.
-[02:10] And I'll say a few words about each one.
-[02:14] First, wave energy.
-[02:17] Numerous devices have been invented to harvest wave energy, with names such as Wave Dragon,
-[02:24] The Penguin, and Mighty Whale, and research is going on to try and come up with a really
-[02:31] efficient method.
-[02:33] This form of energy has plenty of potential, as the source is constant, and there's no
-[02:39] danger of waves coming to a standstill.
-[02:44] Technology can be generated using onshore systems, using a reservoir or offshore systems.
-[02:53] But the problem with ocean waves is that they're erratic, with the wind making them travel
-[02:59] in every direction.
-[03:02] This adds to the difficulty of creating efficient technology.
-[03:07] Ideally, all the waves would travel smoothly and regularly along the same straight line.
-[03:15] drawback is that sand and other sediment on the ocean floor might be stopped from flowing
-[03:22] normally which can lead to environmental problems.
+[01:21] and expanding industry. Burning fossil fuels like gas, coal and oil seriously
+[01:29] damages the environment and they'll eventually run out. For a number of years
+[01:35] now scientists have been working out how we can derive energy from renewable
+[01:40] sources such as the Sun and wind without causing pollution. Today I'll outline
+[01:48] marine renewable energy also called ocean energy which harnesses the
+[01:54] movement of the oceans. Marine renewable energy can be divided into three main
+[02:01] categories. Wave energy, tidal energy and ocean thermal energy conversion and I'll
+[02:10] say a few words about each one. First wave energy. Numerous devices have been
+[02:18] invented to harvest wave energy with names such as Wave Dragon, The Penguin and
+[02:25] Mighty Whale and research is going on to try and come up with a really efficient method.
+[02:33] This form of energy has plenty of potential as the source is constant and there's
+[02:39] no danger of waves coming to a standstill. Electricity can be generated using onshore
+[02:47] systems using a reservoir or offshore systems. But the problem with ocean waves
+[02:55] is that they're erratic with the wind making them travel in every direction.
+[03:02] This adds to the difficulty of creating efficient technology. Ideally all the
+[03:09] waves would travel smoothly and regularly along the same straight line.
+[03:14] Another drawback is that sand and other sediment on the ocean floor might be stopped from flowing normally,
+[03:23] which can lead to environmental problems.
 [03:31] The second category of marine energy that I'll mention is tidal energy.
-[03:37] One major advantage of using the tide rather than waves as a source of energy is that it's
-[03:43] predictable.
-[03:45] We know the exact times of high and low tides for years to come.
-[03:52] For tidal energy to be effective, the difference between high and low tides needs to be at
-[03:59] least 5 meters, and this occurs naturally in only about 40 places on Earth.
-[04:08] But the right conditions can be created by constructing a tidal lagoon, an area of sea
-[04:14] water separated from the sea. One current plan is to create a tidal lagoon on the coast
-[04:23] of Wales. This will be an area of water within a bay at Swansea, sheltered by a U-shaped
-[04:30] breakwater or dam built out from the coast. The breakwater will contain 16 hydro turbines
-[04:41] and as the tide rises, water rushes through the breakwater,
+[03:37] One major advantage of using the tide rather than waves as a source of energy is that it's predictable.
+[03:44] We know the exact times of high and low tides for years to come.
+[03:52] For tidal energy to be effective, the difference between high and low tides needs to be at least 5 meters.
+[04:01] And this occurs naturally in only about 40 places on Earth.
+[04:07] But the right conditions can be created by constructing a tidal lagoon,
+[04:13] an area of seawater separated from the sea.
+[04:19] One current plan is to create a tidal lagoon on the coast of Wales.
+[04:24] This will be an area of water within a bay at Swansea, sheltered by a U-shaped breakwater, or dam, built out from the coast.
+[04:34] The breakwater will contain 16 hydro turbines, and as the tide rises, water rushes through the breakwater,
 [04:45] activating the turbines, which turn a generator to produce electricity.
-[04:51] Then, for three hours as the tide goes out,
-[04:55] the water is held back within the breakwater,
-[04:58] increasing the difference in water level
-[05:01] until it's several meters higher within the lagoon than in the open sea.
-[05:06] Then, in order to release the stored water,
-[05:10] Gates in the breakwater are opened.
-[05:13] It pours powerfully out of the lagoon,
-[05:16] driving the turbines in the breakwater in the opposite direction,
-[05:20] and again generating thousands of megawatts of electricity.
-[05:26] As there are two high tides a day,
-[05:29] this lagoon scheme would generate electricity four times a day,
-[05:34] every day, for a total of around 14 hours in every 24.
-[05:40] and enough electricity for over 150,000 homes.
-[05:46] This system has quite a lot in its favor.
-[05:49] Unlike solar and wind energy, it doesn't depend on the weather.
-[05:54] The turbines are operated without the need for fuel,
-[05:57] so it doesn't create any greenhouse gas emissions,
-[06:00] and very little maintenance is needed.
-[06:04] It's estimated that electricity generated in this way
-[06:07] will be relatively cheap, and that manufacturing the components would create more than two
-[06:12] thousand jobs, a big boost to the local economy.
+[04:51] Then, for three hours as the tide goes out, the water is held back within the breakwater,
+[04:57] increasing the difference in water level until it's several meters higher within
+[05:03] the lagoon than in the open sea. Then in order to release the stored water, gates
+[05:10] in the breakwater are opened. It pours powerfully out of the lagoon driving the
+[05:17] turbines in the breakwater in the opposite direction and again generating
+[05:22] thousands of megawatts of electricity. As there are two high tides a day this
+[05:29] lagoon scheme would generate electricity four times a day every day for a total
+[05:36] of around 14 hours in every 24 and enough electricity for over a hundred
+[05:42] and fifty thousand homes. This system has quite a lot in its favor unlike solar
+[05:50] and wind energy, it doesn't depend on the weather. The turbines are operated without
+[05:56] the need for fuel, so it doesn't create any greenhouse gas emissions, and very little
+[06:01] maintenance is needed. It's estimated that electricity generated in this way will be
+[06:08] relatively cheap, and that manufacturing the components would create more than 2,000 jobs
+[06:14] – a big boost to the local economy.
 [06:18] On the other hand, there are fears that lagoons might harm both fish and birds, for example
 [06:25] by disturbing migration patterns and causing a buildup of silt, affecting local ecosystems.
 [06:33] There are other forms of tidal energy, but I'll go on to the third category of marine
-[06:39] energy, ocean thermal energy conversion.
-[06:44] This depends on there being a big difference in temperature between surface water and the
-[06:50] water a couple of kilometers below the surface, and this occurs in tropical coastal areas.
-[06:58] The idea is to bring cold water up to the surface using a submerged pipe.
-[07:04] The concept dates back to 1881.
-[07:12] That is the end of section 4.
-[07:15] You now have half a minute to check your answers.
-[07:49] That is the end of the listening test.
-[07:53] In the IELTS test you would now have 10 minutes to transfer your answers to the answer sheet.
+[06:39] energy – ocean thermal energy conversion.
+[06:43] This depends on there being a big difference in temperature between surface
+[06:49] water and the water a couple of kilometers below the surface and this
+[06:54] occurs in tropical coastal areas. The idea is to bring cold water up to the
+[07:01] surface using a submerged pipe. The concept dates back to 1881.
+[07:11] That is the end of section four. You now have half a minute to check your answers.
+[07:49] That is the end of the listening test. In the IELTS test you would now have 10
+[07:56] minutes to transfer your answers to the answer sheet.

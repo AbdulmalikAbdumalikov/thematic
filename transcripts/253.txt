@@ -1,161 +1,147 @@
 [00:00] Section 4. You will hear a lecture about the history of weather forecasting.
-[00:07] First, you have some time to look at questions 31 to 40.
-[00:14] Now listen carefully and answer questions 31 to 40.
+[00:09] First, you have some time to look at questions 31 to 40.
+[01:04] Now listen carefully and answer questions 31 to 40.
 [01:13] This series of lectures about the history of weather forecasting,
-[01:17] I'll start by examining its early history.
-[01:21] That'll be the subject of today's talk.
-[01:24] Ok, so we'll start by going back thousands of years. Most ancient cultures had weather
-[01:33] gods, and weather catastrophes, such as floods, played an important role in many creation
-[01:42] myths. Generally, weather was attributed to the whims of the gods, as the wide range of
-[01:50] weather gods in various cultures shows. For instance, there's the Egyptian sun god Ra
-[01:58] and Thor, the Norse god of thunder and lightning. Many ancient civilizations developed rites
-[02:06] such as dances in order to make the weather gods look kindly on them. But the weather
-[02:14] was of daily importance. Observing the skies and drawing the correct conclusions from these
-[02:21] observations was really important. In fact, their survival depended on it. It isn't
-[02:30] known when people first started to observe the skies, but at around 650 BC, the Babylonians
-[02:39] produce the first short-range weather forecasts, based on their observations of clouds and
-[02:47] other phenomena.
-[02:49] The Chinese also recognized weather patterns, and by 300 BC, astronomers had developed a
-[02:57] calendar which divided the year into 24 festivals, each associated with a different weather phenomenon.
-[03:07] The ancient Greeks were the first to develop a more scientific approach to explaining the
-[03:13] weather.
-[03:15] The work of the philosopher and scientist Aristotle in the fourth century BC is especially
-[03:21] noteworthy as his ideas held sway for nearly two thousand years.
+[01:18] I'll start by examining its early history.
+[01:22] That'll be the subject of today's talk.
+[01:24] Okay, so we'll start by going back thousands of years.
+[01:31] Most ancient cultures had weather gods, and weather catastrophes, such as floods, played
+[01:39] an important role in many creation myths.
+[01:43] Generally, weather was attributed to the whims of the gods, as the wide range of weather
+[01:50] gods in various cultures shows.
+[01:53] For instance, there's the Egyptian sun god Ra and Thor, the Norse god of thunder and
+[02:01] lightning.
+[02:03] Many ancient civilizations developed rites such as dances in order to make the weather
+[02:10] gods look kindly on them.
+[02:13] But the weather was of daily importance.
+[02:16] Observing the skies and drawing the correct conclusions from these observations was really important.
+[02:25] In fact, their survival depended on it.
+[02:29] It isn't known when people first started to observe the skies,
+[02:33] but at around 650 BC, the Babylonians produced the first short-range weather forecasts
+[02:43] based on their observations of clouds and other phenomena.
+[02:49] The Chinese also recognized weather patterns, and by 300 BC,
+[02:56] astronomers had developed a calendar which divided the year into 24 festivals,
+[03:02] each associated with a different weather phenomenon.
+[03:07] The ancient Greeks were the first to develop a more scientific approach
+[03:12] to explaining the weather.
+[03:14] The work of the philosopher and scientist Aristotle in the 4th century BC is especially
+[03:21] noteworthy as his ideas held sway for nearly 2000 years.
 [03:29] In 340 BC he wrote a book in which he attempted to account for the formation of rain, clouds,
-[03:38] wind and storms. He also described celestial phenomena such as halos, that is, bright circles
-[03:47] of light around the sun, the moon and bright stars, and comets. Many of his observations were
-[03:56] surprisingly accurate. For example, he believed that heat could cause water to evaporate,
-[04:03] But he also jumped to quite a few wrong conclusions such as that winds are
-[04:10] breathed out by the earth. Errors like this were rectified from the Renaissance
-[04:17] onwards. For nearly 2,000 years Aristotle's work was accepted as the
-[04:28] chief authority on weather theory. Alongside this though in the Middle Ages
-[04:34] stages, weather observations were passed on in the form of proverbs, such as red sky at
-[04:41] night, shepherd's delight, red sky in the morning, shepherd's warning.
-[04:49] Many of these are based on very good observations and are accurate, as contemporary meteorologists
+[03:38] wind and storms.
+[03:40] He also described celestial phenomena such as halos, that is, bright circles of light
+[03:48] around the sun, the moon, and bright stars, and comets.
+[03:54] Many of his observations were surprisingly accurate.
+[03:58] For example, he believed that heat could cause water to evaporate, but he also jumped to
+[04:06] quite a few wrong conclusions, such as that winds are breathed out by the Earth, errors
+[04:14] like this were rectified from the Renaissance onwards.
+[04:23] For nearly 2,000 years, Aristotle's work was accepted as the chief authority on weather
+[04:30] theory.
+[04:31] Alongside this, though, in the Middle Ages, weather observations were passed on in the
+[04:41] light, shepherd's delight, red sky in the morning, shepherd's warning.
+[04:48] Many of these are based on very good observations and are accurate, as contemporary meteorologists
 [04:56] have discovered.
-[04:59] For centuries, any attempt to forecast the weather could only be based on personal observations.
-[05:06] But in the 15th century, scientists began to see the need for instruments.
-[05:13] Until then, the only ones available were weather vanes to determine the wind direction and early versions of rain gauges.
-[05:23] One of the first, invented in the 15th century, was a hygrometer which measured humidity.
-[05:32] This was one of many inventions that contributed to the development of weather forecasting.
+[04:58] For centuries, any attempt to forecast the weather could only be based on personal observations.
+[05:05] But in the 15th century, scientists began to see the need for instruments.
+[05:13] Until then, the only ones available were weathervanes to determine the wind direction and early versions of rain gauges.
+[05:24] One of the first, invented in the 15th century, was a hygrometer which measured humidity.
+[05:31] This was one of many inventions that contributed to the development of weather forecasting.
 [05:40] In 1592, the Italian scientist and inventor Galileo developed the world's first thermometer.
-[05:49] His student Torricelli later invented the barometer, which allowed people to measure
-[05:55] atmospheric pressure.
-[05:58] In 1648, the French philosopher Pascal proved that pressure decreases with altitude.
-[06:07] This discovery was verified by English astronomer Halley in 1686, and Halley was also the first
+[05:49] His student Torricelli later invented the barometer, which allowed people to measure atmospheric pressure.
+[05:56] In 1648, the French philosopher Pascal proved that pressure decreases with altitude.
+[06:06] This discovery was verified by English astronomer Halley in 1686, and Halley was also the first
 [06:15] person to map trade winds.
 [06:19] This increasing ability to measure factors related to weather helped scientists to understand
-[06:26] the atmosphere and its processes better, and they started collecting weather observation
-[06:32] data systematically.
-[06:35] In the 18th century, the scientist and politician Benjamin Franklin carried out work on electricity
-[06:42] and lightning in particular, but he was also very interested in weather and studied it
-[06:48] throughout most of his life.
-[06:51] It was Franklin who discovered that storms generally travel from west to east.
-[06:59] In addition to new meteorological instruments, other developments contributed to our understanding
-[07:05] of the atmosphere.
-[07:07] People in different locations began to keep records and in the mid-nineteenth century
-[07:13] the invention of the telegraph made it possible for these records to be collated.
-[07:20] This led, by the end of the 19th century, to the first weather services.
-[07:26] It was not until the early 20th century that mathematics and physics became part of meteorology,
-[07:35] and we'll continue from that point next week.
+[06:25] the atmosphere and its processes better and they started collecting weather
+[06:31] observation data systematically. In the 18th century the scientist and
+[06:37] politician Benjamin Franklin carried out work on electricity and lightning in
+[06:43] particular but he was also very interested in weather and studied it
+[06:48] throughout most of his life. It was Franklin who discovered that storms
+[06:54] generally travel from west to east. In addition to new meteorological instruments other developments
+[07:03] contributed to our understanding of the atmosphere. People in different locations began to keep
+[07:10] records and in the mid 19th century the invention of the telegraph made it possible for these
+[07:17] records to be collated. This led by the end of the 19th century to the first weather services.
+[07:25] It was not until the early 20th century that mathematics and physics became part of meteorology,
+[07:34] and we'll continue from that point next week.
 [07:41] That is the end of section four.
 [07:45] You now have half a minute to check your answers.
 [08:19] That is the end of the listening test.
-[08:23] In the IELTS test, you would now have ten minutes to transfer your answers to the answer
-[08:28] sheet.
-[08:35] IELTS 14, Tests 1 to 4, published by Cambridge University Press and UCLS 2019.
-[08:47] This recording is copyright.
-[08:51] Test 3.
-[08:53] You will hear a number of different recordings and you will have to answer questions on what
-[08:59] you hear.
-[09:01] There will be time for you to read the instructions and questions, and you will have a chance
-[09:07] to check your work.
-[09:10] All the recordings will be played once only.
-[09:15] The test is in four sections.
-[09:19] At the end of the test, you will be given ten minutes to transfer your answers to an
-[09:25] answer sheet.
-[09:28] Now turn to section one.
-[09:36] Question 1.
-[09:38] You will hear a man phoning the customer services manager of a hotel to get information about
-[09:44] holding a conference there.
-[09:48] First, you have some time to look at questions 1 to 5.
-[10:18] You will see that there is an example that has been done for you.
-[10:23] On this occasion only, the conversation relating to this will be played first.
-[10:29] Hello, Flanders Conference Hotel.
-[10:35] Oh, hi.
-[10:36] wanted to ask about conference facilities at the hotel have I come
-[10:40] through to the right person mm-hmm you have I'm the customer services manager
-[10:45] my name is Angela the name of the customer services manager is Angela so
-[10:54] Angela has been written in the space now we shall begin you should answer the
-[11:03] questions as you listen because you will not hear the recording a second time
-[11:09] Listen carefully and answer questions one to five.
-[11:15] Hello, Flanders Conference Hotel.
-[11:20] Oh, hi. I wanted to ask about conference facilities at the hotel.
-[11:24] Have I come through to the right person?
+[08:22] In the IELTS test, you would now have ten minutes to transfer your answers to the answer
+[08:29] sheet what's 14 tests one to four published by Cambridge University Press
+[08:43] and ockels 2019 this recording is copyright test three you will hear a
+[08:54] number of different recordings and you will have to answer questions on what
+[08:59] you hear there will be time for you to read the instructions and questions and
+[09:05] you will have a chance to check your work. All the recordings will be played
+[09:12] once only. The test is in four sections. At the end of the test you will be given
+[09:22] 10 minutes to transfer your answers to an answer sheet. Now turn to section 1.
+[09:36] Section 1. You will hear a man phoning the customer services manager of a hotel
+[09:42] to get information about holding a conference there. First you have some
+[09:49] time to look at questions one to five. You will see that there is an example
+[10:20] that has been done for you. On this occasion only, the conversation relating
+[10:26] to this will be played first. Hello, Flanders Conference Hotel. Oh hi, I wanted
+[10:36] to ask about conference facilities at the hotel. Have I come through to the
+[10:41] You have. I'm the Customer Services Manager. My name's Angela.
+[10:50] The name of the Customer Services Manager is Angela. So Angela has been written in the space.
+[10:59] Now we shall begin. You should answer the questions as you listen because you will not hear the recording a second time.
+[11:10] Listen carefully and answer questions one to five.
+[11:18] Hello, Flanders Conference Hotel.
+[11:21] Oh, hi. I wanted to ask about conference facilities at the hotel.
+[11:25] Have I come through to the right person?
 [11:27] You have. I'm the Customer Services Manager.
-[11:30] My name's Angela. So, how can I help you?
-[11:34] Well, I'm calling from Barrett and Stansons.
+[11:31] My name's Angela. So, how can I help you?
+[11:35] Well, I'm calling from Barrett and Stansons.
 [11:37] We're a medical company based in Perth.
-[11:39] Oh, yes.
-[11:40] And we're organising a conference for our clients to be held in Sydney.
+[11:40] Oh, yes.
+[11:41] And we're organising a conference for our clients to be held in Sydney.
 [11:45] It'll be held over two days and we're expecting about 50 or 60 people.
-[11:50] When were you thinking of having it?
-[11:52] Sometime early next year, like the end of January.
-[11:56] It'd have to be a weekend.
-[11:58] Ah, let me see.
+[11:51] When were you thinking of having it?
+[11:53] Sometime early next year, like the end of January.
+[11:57] It'd have to be a weekend.
+[11:59] Ah, let me see.
 [12:01] Our conference facilities are already booked for the weekend beginning January the 28th.
-[12:07] We could do the first weekend in February.
-[12:11] How about January the 21st?
-[12:15] I'm afraid that's Book 2.
+[12:08] We could do the first weekend in February.
+[12:12] How about January the 21st?
+[12:14] Ah, I'm afraid that's Book 2.
 [12:19] Well, let's go for the February date then.
-[12:23] So, that's the weekend beginning the 4th.
-[12:27] OK. Now, can you tell me a bit about what conference facilities you have?
-[12:31] Sure. So, for talks and presentations
-[12:35] We have the Tesla room.
+[12:22] So, that's the weekend beginning the 4th.
+[12:25] Okay. Now, can you tell me a bit about what conference facilities you have?
+[12:31] Sure. So, for talks and presentations, we have the Tesla Room.
 [12:37] Sorry?
-[12:38] Tesla.
-[12:39] That's spelled T-E-S-L-A.
-[12:44] It holds up to 100 people and it's fully equipped with a projector and so on.
-[12:51] How about a microphone?
-[12:52] Yes, that'll be all set up ready for you and there'll be one that members of the audience can use too for questions if necessary.
-[13:01] Fine.
-[13:02] And we'll also need some sort of open area where people can sit and have a cup of coffee.
-[13:08] And we'd like to have an exhibition of our products and services there as well.
-[13:13] So that'll need to be quite a big space.
-[13:16] That's fine. There's a central atrium with all those facilities.
-[13:23] And you can come before the conference starts if you want to set everything up.
-[13:27] Great. And I presume there's Wi-Fi?
-[13:30] Oh, yes. That's free and available throughout the hotel.
-[13:36] OK.
+[12:38] Tesla that's spelled T E S L A. It holds up to a hundred people and it's fully
+[12:48] equipped with a projector and so on. How about a microphone? Yes that'll be all
+[12:54] set up ready for you and there'll be one that members of the audience can use too
+[12:59] for questions if necessary. Fine and we'll also need some sort of open area
+[13:06] where people can sit and have a cup of coffee and we'd like to have an exhibition of our products
+[13:12] and services there as well so that'll need to be quite a big space. That's fine. There's a central
+[13:21] atrium with all those facilities and you can come before the conference starts if you want to set
+[13:27] everything up. Great and I presume there's wi-fi. Oh yes that's free and available throughout the
+[13:35] hotel.
+[13:37] Okay.
 [13:37] Would you also like us to provide a buffet lunch?
-[13:40] We can do a two-course meal with a number of different options.
-[13:44] What sort of price are we looking at for that?
-[13:47] Well, I can send you a copy of the standard menu.
-[13:51] That's $45 per person.
+[13:41] We can do a two course meal with a number of different options.
+[13:45] What sort of price are we looking at for that?
+[13:48] Well, I can send you a copy of the standard menu.
+[13:52] That's $45 per person.
 [13:55] Or you can have the special for $25 more.
 [13:59] I think the standard should be okay, but yes, send me the menu.
-[14:05] Before you hear the rest of the conversation, you have some time to look at questions 6 to 10.
-[14:14] Listen and answer questions 6 to 10.
-[14:43] Now, we're also going to need accommodation on the Saturday night for some of the participants.
-[14:52] I'm not sure how many, but probably about 25. So, what do you charge for a room?
-[14:59] Well, for conference attendees, we have a 25% reduction, so we can offer you rooms at $135.
-[15:09] Normally, a standard room's $180. And does that include breakfast?
+[14:07] Before you hear the rest of the conversation you have some time to look
+[14:12] at questions six to ten, a listen and answer questions six to ten. Now we're
+[14:47] also going to need accommodation on the Saturday night for some of the
+[14:51] participants. I'm not sure how many but probably about 25. So what do you charge
+[14:58] for a room? Well for conference attendees we have a 25% reduction so
+[15:05] we can offer you rooms at $135. Normally a standard room's $180.
+[15:13] And does that include breakfast?
 [15:15] Sure. And of course, guests can also make use of all the other facilities at the hotel.
-[15:21] So we've got a spa where you can get massages and facials and so on. And there's a pool
-[15:28] up on the roof for the use of guests.
-[15:31] Oh great. Now what about Transport Links?
-[15:36] The hotel's downtown isn't it?
-[15:38] Yes. It's about 12 kilometres from the airport
-[15:42] but there's a complimentary shuttle bus for guests
-[15:45] and it's only about 10 minutes walk from this central railway station.
-[15:50] Okay. Now I don't know Sydney very well,
-[15:53] can you just give me an idea of the location of the hotel?
-[15:57] Ah well, it's downtown on Wilby Street, that's quite a small street and it's not very far
-[16:05] from the sea.
-[16:07] And of course if the conference attendees want to go out on their Saturday evening there's
-[16:12] a huge choice of places to eat.
-[16:16] Then if they want to make a night of it they can go on to one of the clubs in the area.
-[16:21] There are a great many to choose from.
+[15:21] So we've got a spa where you can get massages and facials and so on.
+[15:27] And there's a pool up on the roof for the use of guests.
+[15:31] Oh, great. Now, what about Transport Links? The hotel's downtown, isn't it?
+[15:38] Yes. It's about 12 kilometres from the airport, but there's a complimentary shuttle bus for
+[15:44] guests and it's only about 10 minutes' walk from this central railway station.
+[15:50] Okay. Now, I don't know Sydney very well. Can you just give me an idea of the location
+[15:56] of the hotel?
+[15:57] Ah well, it's downtown on Wilby Street. That's quite a small street and it's not very far
+[16:05] from the sea. And of course if the conference attendees want to go out on the Saturday evening
+[16:11] there's a huge choice of places to eat. Then if they want to make a night of it they can
+[16:18] go on to one of the clubs in the area. There are a great many to choose from.
 [16:24] Okay, so if we go ahead with this, can you give me some information about how much we're
 [16:31] looking at?
 [16:35] That is the end of section one.

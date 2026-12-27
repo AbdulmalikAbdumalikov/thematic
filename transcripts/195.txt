@@ -1,28 +1,35 @@
 [00:00] You will hear someone giving a talk about writing for a newspaper
 [00:03] and the printing process. So now to move on to the second part of my talk
-[00:11] which is the process of putting together an edition
-[00:14] of a printed newspaper. The first stage is a continuous process
+[00:10] which is the process of putting together an edition
+[00:13] of a printed newspaper. The first stage is a continuous process
 [00:18] in which journalists are collecting and writing up stories
-[00:22] and the marketing people are positioning the advertisements
+[00:21] and the marketing people are positioning the advertisements
 [00:25] and this is known as the news gathering stage.
-[00:28] As soon as an article is finished, it's passed on to the second stage of the process, editing.
-[00:34] Both content and language have to be edited.
+[00:28] As soon as an article is finished, it's passed on to the second stage of the process – editing.
+[00:35] Both content and language have to be edited.
 [00:39] Facts may need to be checked and changes made to the language to ensure the tone of the piece
-[00:45] fits the style of the newspaper and the message the editor wants to convey.
+[00:44] fits the style of the newspaper and the message the editor wants to convey.
 [00:50] There may be a number of different editors depending on the size of the newspaper
 [00:54] and each editor needs to use a contrasting colour to edit
-[00:58] edit so that it's easy to see who has made the changes. For example, sub-editors use
-[01:04] red, the chief sub-editor uses blue, and the editor uses green.
-[01:12] Once all the editing is finished, we move on to the next stage, which is called pre-press.
-[01:18] This stage is concerned with layout. Each page of the newspaper is laid out and designed
-[01:25] with stories, pictures and adverts. A prototype or first version of each page is made. Nowadays
-[01:35] these are then transformed into digital form by graphic designers. The pre-press stage
-[01:42] is followed by the press or lithographic stage. Traditionally and in places where digital
-[01:49] printing isn't used, the stories and adverts are registered on a plate, an iron sheet,
-[01:56] the size and shape of the newspaper. Next comes the impression stage. The plates are
-[02:04] hung on the printing press and the final copies are printed out. For some of the national
-[02:10] newspapers this can run to thousands of copies that need to be collected and put in order
-[02:15] before the final stage, circulation, when the newspapers are sent out to be distributed
-[02:21] across the country. Although digital technology now plays a part in this whole process, it's
-[02:29] actually remarkably similar to the way it has always been done. The process, from beginning
-[02:35] to end, typically takes about 12 hours, as it's a very fast-moving business.
+[00:58] so that it's easy to see who has made the changes.
+[01:02] For example, sub-editors use red,
+[01:05] the chief sub-editor uses blue,
+[01:08] and the editor uses green.
+[01:11] Once all the editing is finished,
+[01:13] we move on to the next stage, which is called pre-press.
+[01:18] This stage is concerned with layout.
+[01:20] Each page of the newspaper is laid out and designed with stories, pictures and adverts.
+[01:28] A prototype, or first version, of each page is made.
+[01:34] Nowadays these are then transformed into digital form by graphic designers.
+[01:40] The pre-press stage is followed by the press or lithographic stage.
+[01:47] Traditionally, and in places where digital printing isn't used,
+[01:50] the stories and adverts are registered on a plate, an iron sheet, in the size and shape of the newspaper.
+[02:00] Next comes the impression stage.
+[02:03] The plates are hung on the printing press and the final copies are printed out.
+[02:09] For some of the national newspapers this can run to thousands of copies
+[02:13] that need to be collected and put in order before the final stage, circulation,
+[02:18] when the newspapers are sent out to be distributed across the country.
+[02:24] Although digital technology now plays a part in this whole process,
+[02:29] it's actually remarkably similar to the way it has always been done.
+[02:34] The process, from beginning to end, typically takes about 12 hours,
+[02:39] as it's a very fast-moving business.

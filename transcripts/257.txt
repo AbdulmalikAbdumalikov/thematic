@@ -9,50 +9,52 @@
 [01:50] information such as the location. To help understand this concept, try to remember
 [01:59] the last time you ate dinner at a restaurant. The ability to remember where
 [02:05] you ate, who you were with and the items you ordered are all features of an
-[02:12] episodic memory. Episodic memory is distinct from another type of memory
-[02:19] called semantic memory. This is the type of factual memory that we have in common
-[02:27] with everyone else. That is your general knowledge of the world. To build upon a
-[02:36] previous example, remembering where you parked your car is an example of
-[02:42] episodic memory, but your understanding of what a car is and how an engine works
-[02:51] are examples of semantic memory. Unlike episodic memory, semantic memory isn't
-[03:00] dependent on recalling personal experiences. Episodic memory can be
-[03:08] thought of as a process with several different steps of memory processing, encoding, consolidation
-[03:19] and retrieval. The initial step is called encoding. This involves the process of receiving
-[03:29] and registering information which is necessary for creating memories of information or events
-[03:37] that you experience. The degree to which you can successfully encode information depends
-[03:45] on the level of attention you give to an event while it's actually happening. Being distracted
-[03:54] can make effective encoding very difficult. Encoding of episodic memories is also influenced
-[04:04] by how you process the event. For example, if you were introduced to someone called Charlie,
-[04:14] you might make the connection that your uncle has the same name. Future recollection of
-[04:21] Charlie's name is much easier if you have a strategy to help you encode it.
-[04:30] Memory consolidation, the next step in forming an episodic memory, is the process by which
+[02:12] episodic memory. Episodic memory is distinct from another type of memory called semantic
+[02:21] memory. This is the type of factual memory that we have in common with everyone else.
+[02:30] That is your general knowledge of the world. To build upon a previous example, remembering
+[02:38] where you parked your car is an example of episodic memory. But your understanding of
+[02:47] what a car is and how an engine works are examples of semantic memory.
+[02:55] Unlike episodic memory, semantic memory isn't dependent on recalling personal experiences.
+[03:05] Episodic memory can be thought of as a process with several different steps of memory processing
+[03:14] – encoding, consolidation and retrieval. The initial step is called encoding. This
+[03:26] involves the process of receiving and registering information which is necessary for creating
+[03:34] memories of information or events that you experience. The degree to which you can successfully
+[03:42] encode information depends on the level of attention you give to an event while it's
+[03:50] actually happening. Being distracted can make effective encoding very difficult. Encoding
+[04:00] of episodic memories is also influenced by how you process the event.
+[04:08] For example, if you were introduced to someone called Charlie, you might make the connection
+[04:15] that your uncle has the same name.
+[04:19] Future recollection of Charlie's name is much easier if you have a strategy to help you
+[04:27] encode it.
+[04:29] Memory consolidation, the next step in forming an episodic memory, is the process by which
 [04:37] memories of encoded information are strengthened, stabilized, and stored to facilitate later
 [04:46] retrieval.
-[04:50] Consolidation is most effective when the information being stored can be linked to an existing
-[04:57] network of information. Consolidation makes it possible for you to store memories for
-[05:06] later retrieval indefinitely. Forming strong memories depends on the frequency with which
-[05:16] you try to retrieve them. Memories can fade or become harder to retrieve if they aren't
-[05:23] used very often. The last step in forming episodic memories is called retrieval, which
-[05:33] is the conscious recollection of encoded information. Retrieving information from episodic memory
-[05:43] depends upon semantic, olfactory, auditory and visual factors. These help episodic memory
-[05:54] retrieval by acting as a prompt. For example, when recalling where you parked your car,
-[06:04] you may use the colour of a sign close to where you parked. You actually have to mentally
-[06:11] travel back to the moment you parked. A wide range of neurological diseases and conditions
-[06:26] that can affect episodic memory. These range from Alzheimer's to schizophrenia to autism.
-[06:38] An impairment of episodic memory can have a profound effect on individuals' lives.
-[06:46] For example, the symptoms of schizophrenia can be reasonably well controlled by medication,
-[06:56] However, patients' episodic memory may still be impaired and so they are often unable to
+[04:49] Consolidation is most effective when the information being stored can be linked to an existing
+[04:57] network of information. Consolidation makes it possible for you to store
+[05:05] memories for later retrieval indefinitely. Forming strong memories
+[05:11] depends on the frequency with which you try to retrieve them. Memories can fade
+[05:20] or become harder to retrieve if they aren't used very often. The last step in
+[05:28] Performing episodic memories is called retrieval, which is the conscious recollection of encoded
+[05:37] information.
+[05:39] Retrieving information from episodic memory depends upon semantic, olfactory, auditory,
+[05:48] and visual factors.
+[05:50] These help episodic memory retrieval by acting as a prompt.
+[05:58] For example, when recalling where you parked your car, you may use the color of a sign
+[06:07] close to where you parked.
+[06:09] You actually have to mentally travel back to the moment you parked.
+[06:15] There are a wide range of neurological diseases and conditions that can affect episodic memory.
+[06:30] These range from Alzheimer's to schizophrenia to autism.
+[06:37] An impairment of episodic memory can have a profound effect on individuals' lives.
+[06:45] For example, the symptoms of schizophrenia can be reasonably well controlled by medication,
+[06:56] however patients' episodic memory may still be impaired and so they are often unable to
 [07:04] return to university or work.
 [07:08] Recent studies have shown that computer-assisted games designed to keep the brain active can
-[07:16] help improve their episodic memory.
-[07:22] Episodic memories can help people connect with others, for instance by sharing intimate
-[07:29] details about their past, something individuals with autism often have problems with.
-[07:38] This may be caused by an absence of a sense of self.
-[07:45] This is essential for the storage of episodic memory and has been found to be impaired in
-[07:53] children with autism.
-[07:57] Research has shown that treatments that improve memory may also have a positive impact on
-[08:04] children's social development.
-[08:14] That is the end of section four.
-[08:17] You now have half a minute to check your answers.
-[08:51] That is the end of the listening test.
-[08:55] In the IELTS test, you would now have 10 minutes to transfer your answers to the answer sheet.
+[07:16] can help improve their episodic memory. Episodic memories can help people connect with others,
+[07:26] for instance by sharing intimate details about their past, something individuals with autism
+[07:35] often have problems with. This may be caused by an absence of a sense of self. This is
+[07:46] essential for the storage of episodic memory, and has been found to be impaired in children
+[07:53] with autism. Research has shown that treatments that improve memory may also have a positive
+[08:03] impact on children's social development.
+[08:08] That is the end of section four. You now have half a minute to check your answers.
+[08:20] That is the end of the listening test. In the IELTS test, you would now have 10 minutes
+[08:59] to transfer your answers to the answer sheet.

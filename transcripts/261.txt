@@ -1,61 +1,57 @@
 [00:00] Section 4. You will hear part of a lecture about conflict at work, given by a Business Studies lecturer.
 [00:11] First, you have some time to look at questions 31 to 40. Now listen carefully and answer questions 31 to 40.
-[01:11] Over the years, attitudes towards workers have changed considerably.
-[01:19] After all, there was a time when workers had no rights at all and laboured in appalling conditions.
-[01:28] Conditions have improved a lot, but conflict in the workplace is still common,
-[01:35] and human resources managers nowadays need to be able to deal with it when necessary.
-[01:43] What is conflict in the workplace?
-[01:47] Definitions vary, but I'm taking it to refer to a whole range of behaviours that the victim finds unacceptable,
-[01:58] from minor, harmless arguments to, at the opposite extreme, physical violence.
+[01:14] Over the years, attitudes towards workers have changed considerably.
+[01:19] After all, there was a time when workers had no rights at all, and laboured in appalling conditions.
+[01:29] Conditions have improved a lot, but conflict in the workplace is still common,
+[01:36] and human resources managers nowadays need to be able to deal with it when necessary.
+[01:44] What is conflict in the workplace?
+[01:47] Definitions vary, but I'm taking it to refer to a whole range of behaviours that the victim
+[01:56] finds unacceptable, from minor, harmless arguments to, at the opposite extreme, physical violence.
 [02:06] Much of this is covered by the term bullying, by which I mean one or more people behaving
 [02:14] abusively or aggressively against another who is in a weaker position.
 [02:22] Although all behaviour like this is a form of conflict, not all conflict can be described in these terms.
-[02:31] As with all human behaviour, there are numerous reasons for it,
-[02:37] but often it's caused by someone who feels the need to show their superiority over someone else
-[02:46] in order to feel that they aren't at the lowest level in a hierarchy or a group of people.
-[02:54] In some cases one person simply dislikes the other on the basis that the personality of one
-[03:03] is in some way incompatible with that of the other person.
-[03:08] A general habit of optimism in one person
-[03:12] could make them intolerant of a colleague who's constantly pessimistic.
-[03:18] Not that that justifies treating them badly, of course.
-[03:24] Some conflicts arise when people are more interested
-[03:28] in promoting themselves and their team
-[03:32] than in the company as a whole. These conflicts are called structural and could come about,
-[03:41] for example, when a sales team believe they are the only people in the business who do
-[03:47] any useful work and look down on behind-the-scenes administrators. Conflict obviously affects
-[03:57] the individuals concerned. The situation is likely to be very stressful for victims, resulting
-[04:05] in their absence from work, possibly for months. For the company, if no effort is made to deal
-[04:14] with conflict, it can spiral out of control and even lead to the breakdown of the business.
-[04:27] Some interesting work with chief executives, CEOs, has uncovered some of the reasons why
-[04:35] they may treat colleagues badly.
-[04:39] Many CEOs combine two opposing characteristics.
-[04:45] Confidence, that is the belief that they're capable of great achievements with a high
-[04:52] level of anxiety, a fear of missing targets, whether set by themselves or by the directors
-[05:01] of the company. This combination can make them respond badly to anyone who questions
-[05:09] their decisions. In a high-pressure work environment, such characteristics become problematic and
-[05:18] But it's particularly difficult to tackle the situation where colleagues, managers and
-[05:25] board members are all trying to achieve their own visions.
+[02:32] As with all human behaviour, there are numerous reasons for it,
+[02:37] But often it's caused by someone who feels the need to show their superiority over someone
+[02:45] else in order to feel that they aren't at the lowest level in a hierarchy or a group
+[02:52] of people.
+[02:54] In some cases one person simply dislikes the other on the basis that the personality of
+[03:02] one is in some way incompatible with that of the other person.
+[03:09] A general habit of optimism in one person could make them intolerant of a colleague
+[03:16] who's constantly pessimistic.
+[03:19] Not that that justifies treating them badly, of course.
+[03:24] Some conflicts arise when people are more interested in promoting themselves and their
+[03:31] team than in the company as a whole. These conflicts are called structural and could
+[03:40] come about, for example, when a sales team believe they are the only people in the business
+[03:46] who do any useful work and look down on behind-the-scenes administrators.
+[03:54] Conflict obviously affects the individuals concerned.
+[04:00] The situation is likely to be very stressful for victims, resulting in their absence from work, possibly for months.
+[04:11] For the company, if no effort is made to deal with conflict, it can spiral out of control and even lead to the breakdown of the business.
+[04:22] Some interesting work with chief executives – CEOs – has uncovered some of the reasons
+[04:35] why they may treat colleagues badly.
+[04:39] Many CEOs combine two opposing characteristics – confidence – that is, the belief that
+[04:48] they're capable of great achievements, with a high level of anxiety – a fear of missing
+[04:56] targets, whether set by themselves or by the directors of the company.
+[05:03] This combination can make them respond badly to anyone who questions their decisions.
+[05:11] In a high-pressure work environment, such characteristics become problematic, and it's
+[05:19] It's particularly difficult to tackle the situation where colleagues, managers and board
+[05:26] members are all trying to achieve their own visions.
 [05:32] When they can't agree on strategic issues, and on where they see the business going,
 [05:38] there are real problems.
 [05:41] For managers at lower levels within the organisation, it might seem that an autocratic form of management
-[05:49] government, where the chief executive gives orders and everyone else has to obey, would
-[05:56] see more conflict than others. Interestingly though, a company with a more democratic business
-[06:05] model can suffer more when uncertainty about who to report to leads to conflicting demands.
-[06:17] Now I'll say a little about dealing with the type of conflict that has harmful effects.
-[06:25] Of course, the ideal is to prevent it arising in the first place.
+[05:49] where the chief executive gives orders and everyone else has to obey, would see
+[05:56] more conflict than others. Interestingly though, a company with a more democratic
+[06:04] business model can suffer more when uncertainty about who to report to leads
+[06:13] to conflicting demands. Now I'll say a little about dealing with the type of conflict that
+[06:22] has harmful effects. Of course, the ideal is to prevent it arising in the first place.
 [06:30] A good manager at any level will make efforts to earn the respect of the people they work
-[06:38] with, particularly those who report to them.
-[06:43] That will involve politeness in all communications and treating them as equals who happen to
-[06:50] have a different role within the organisation.
-[06:55] Sometimes of course conflict does occur and can get out of hand.
-[07:02] In such cases the Human Resources Department often gets involved.
-[07:08] However, if one of the parties in a conflict sees human resources as simply a mouthpiece
-[07:15] for the chief executive, then an external mediator might be able to help.
-[07:23] By talking to both sides and trying to find the truth of what's been happening, they can
-[07:30] Then build a clear picture of the situation and give feedback that both sides will accept,
-[07:38] precisely because they're independent.
-[07:46] That is the end of Section 4.
-[07:49] You now have half a minute to check your answers.
-[08:23] That is the end of the listening test.
-[08:27] In the IELTS test, you would now have ten minutes to transfer your answers to the answer
-[08:33] the sheet.
+[06:38] with, particularly those who report to them. That will involve politeness in all communications
+[06:47] and treating them as equals who happen to have a different role within the organisation.
+[06:55] Sometimes of course conflict does occur and can get out of hand. In such cases the Human
+[07:03] resources department often gets involved. However, if one of the parties in a conflict
+[07:11] sees human resources as simply a mouthpiece for the chief executive, then an external
+[07:19] mediator might be able to help. By talking to both sides and trying to find the truth
+[07:27] of what's been happening, they can build a clear picture of the situation and give feedback
+[07:35] that both sides will accept, precisely because they're independent.
+[07:46] That is the end of section four. You now have half a minute to check your answers.
+[08:23] That is the end of the listening test. In the IELTS test, you would now have ten minutes
+[08:31] to transfer your answers to the answer sheet.

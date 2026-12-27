@@ -3,68 +3,62 @@
 [01:00] Now listen carefully and answer questions 31 to 40.
 [01:08] Tree planting now dominates political and popular agendas
 [01:13] and is often presented as an easy answer to the climate crisis
-[01:17] as well as a way for business corporations to offset their carbon emissions.
-[01:23] But unfortunately, tree planting isn't as straightforward as some people think.
-[01:29] When the wrong trees are planted in the wrong place,
-[01:32] it can do considerably more damage than good,
-[01:35] failing to help either people or the environment.
-[01:40] Reforestation projects are currently being undertaken on a huge scale in many countries,
-[01:47] and it's crucial that the right trees are selected.
-[01:51] A mix of species should always be planted,
-[01:54] typical of the local natural forest ecosystem
-[01:58] and including rare and endangered species
-[02:01] in order to create a rich ecosystem.
-[02:05] It's important to avoid non-native species that could become invasive.
-[02:11] Invasive species are a significant contributor to the current global biodiversity crisis
-[02:18] and are often in competition with native species and may threaten their long-term survival.
-[02:26] Restoring biodiversity that will maximise carbon capture is key when reforesting an area,
-[02:34] but ideally any reforestation project should have several goals.
-[02:41] These could include selecting trees that can contribute to wildlife conservation,
-[02:46] improve the availability of food for the local community,
-[02:51] and maintain the stability of soil systems.
-[02:55] Meeting as many of these goals as possible, whilst doing no harm to local communities,
-[03:02] native ecosystems and vulnerable species, is the sign of a highly successful tree planting scheme.
-[03:11] To ensure the survival and resilience of a planted forest,
-[03:15] it's vital to use tree seeds with appropriate levels of genetic diversity
-[03:22] – the amount of genetic variation found within a species essential for their survival.
+[01:17] as well as a way for business corporations to offset their carbon
+[01:21] emissions. But unfortunately, tree planting isn't as straightforward as
+[01:27] some people think. When the wrong trees are planted in the wrong place, it can do
+[01:32] considerably more damage than good, failing to help either people or the
+[01:38] environment. Reforestation projects are currently being undertaken on a huge
+[01:45] scale in many countries and it's crucial that the right trees are selected. A mix of species
+[01:52] should always be planted, typical of the local natural forest ecosystem and including rare
+[01:59] and endangered species in order to create a rich ecosystem. It's important to avoid non-native
+[02:07] species that could become invasive. Invasive species are a significant contributor to the
+[02:15] current global biodiversity crisis and are often in competition with native species and
+[02:22] may threaten their long-term survival. Restoring biodiversity that will maximise carbon capture
+[02:31] is key when reforesting an area, but ideally any reforestation project should have several
+[02:39] goals. These could include selecting trees that can contribute to wildlife conservation,
+[02:47] improve the availability of food for the local community, and maintain the stability of soil
+[02:53] systems. Meeting as many of these goals as possible, whilst doing no harm to local communities,
+[03:02] native ecosystems, and vulnerable species, is the sign of a highly successful tree planting scheme.
+[03:10] To ensure the survival and resilience of a planted forest, it's vital to use tree seeds with appropriate levels of genetic diversity
+[03:21] – the amount of genetic variation found within a species essential for their survival.
 [03:29] Using seeds with low genetic diversity generally lowers the resilience of restored forests,
-[03:36] forests, which can make them vulnerable to disease and unable to adapt to climate change.
-[03:45] Choosing the right location for reforestation projects is as important as choosing the right
-[03:51] trees. Ultimately, the best area for planting trees would be in formerly forested areas
-[03:59] that are in poor condition. It's better to avoid non-forested landscapes, such as
-[04:06] natural grasslands, savannas or wetlands, as these ecosystems already contribute greatly
-[04:14] to capturing carbon. It would also be advantageous to choose an area where trees could provide
-[04:21] other benefits, such as recreational spaces. Reforesting areas which are currently exploited
-[04:30] for agriculture should be avoided, as this often leads to other areas being deforested.
-[04:42] Large-scale reforestation projects require careful planning. Making the right decisions
-[04:49] about where to plant trees depends on having the right information. Having detailed and
-[04:57] up-to-date maps identifying high priority areas for intervention is essential. Drone
-[05:05] technology is a useful tool in helping to prioritise and monitor areas of degraded forest
-[05:13] for restoration. In Brazil, it's being used to identify and quantify how parts of the
-[05:21] Amazon are being devastated by human activities, such as rearing cattle and illegal logging.
-[05:30] A good example of where the right trees were picked to achieve a restored forest is in
-[05:36] Lampang province in northern Thailand. A previously forested site which had been degraded through
-[05:44] mining, was reforested by a cement company, together with Chiang Mai University. After
-[05:53] spreading 60 cm of topsoil, they planted 14 different native tree species, which included
-[06:01] several species of fig. Figs are a keystone species because of the critical role they
-[06:09] play in maintaining wildlife populations. They are central to tropical reforestation
-[06:16] projects as they accelerate the speed of the recovery process by attracting animals and
-[06:23] birds which act as natural seed dispersers. This helps to promote diversity through the
-[06:31] healthy regrowth of a wide range of plant species. Unlike the majority of fruit trees,
-[06:39] Figs bear fruit all year round, providing a reliable food source for many species.
-[06:47] At this site, for example, after only three rainy seasons, monkeys started visiting to
-[06:53] eat the fig fruits, naturally dispersing seeds through defecation.
-[07:00] Reforestation projects should always aim to make sure that local communities are consulted
-[07:06] and involved in the decision-making process.
+[03:36] which can make them vulnerable to disease and unable to adapt to climate change.
+[03:44] Choosing the right location for reforestation projects is as important as choosing the right trees.
+[03:53] Ultimately, the best area for planting trees would be informally forested areas that are in poor condition.
+[04:01] It's better to avoid non-forested landscapes, such as natural grasslands, savannas or wetlands,
+[04:10] as these ecosystems already contribute greatly to capturing carbon. It would also be advantageous
+[04:18] to choose an area where trees could provide other benefits, such as recreational spaces.
+[04:25] Reforesting areas which are currently exploited for agriculture should be avoided, as this often leads to other areas being deforested.
+[04:42] Large-scale reforestation projects require careful planning.
+[04:48] Making the right decisions about where to plant trees depends on having the right information.
+[04:54] Having detailed and up-to-date maps identifying high priority areas for
+[05:02] intervention is essential. Drone technology is a useful tool in helping
+[05:08] to prioritize and monitor areas of degraded forest for restoration. In
+[05:15] Brazil it's being used to identify and quantify how parts of the Amazon are
+[05:22] being devastated by human activities, such as rearing cattle and illegal logging. A good
+[05:31] example of where the right trees were picked to achieve a restored forest is in Lampang
+[05:37] Province in northern Thailand. A previously forested site which had been degraded through
+[05:44] mining, was reforested by a cement company together with Chiang Mai University. After
+[05:53] After spreading 60 centimetres of topsoil, they planted 14 different native tree species,
+[06:01] which included several species of fig.
+[06:05] Figs are a keystone species because of the critical role they play in maintaining wildlife
+[06:11] populations.
+[06:13] They are central to tropical reforestation projects, as they accelerate the speed of
+[06:20] recovery process by attracting animals and birds which act as natural seed dispersers.
+[06:29] This helps to promote diversity through the healthy regrowth of a wide range of plant
+[06:35] species. Unlike the majority of fruit trees, figs bear fruit all year round, providing
+[06:43] a reliable food source for many species. At this site, for example, after only three rainy
+[06:50] seasons, monkeys started visiting to eat the fig fruits, naturally dispersing seeds through
+[06:58] defecation. Reforestation projects should always aim to make sure that local communities
+[07:05] are consulted and involved in the decision-making process.
 [07:11] The restoration of mangrove forests in Madagascar is an example of a project which has succeeded
-[07:18] in creating real benefits for the community.
-[07:23] Destruction of the mangrove forests had a terrible impact on plant and animal life,
-[07:29] and also badly affected the fishing industry, which was a major source of employment for
-[07:35] local people living in coastal areas. The reforestation project involved hiring local
-[07:42] people to plant and care for the new mangrove trees. Millions of mangrove trees have now
-[07:50] been planted, which has resulted in the return of a healthy aquatic ecosystem. The mangroves
-[07:58] also act as a defence against the increased threat of flooding caused by climate change.
-[08:06] What's more, the local economy is more stable and thousands more Madagascans are now able
-[08:13] to send their children to school.
-[08:16] One other important point to consider...
+[07:18] in creating real benefits for the community. Destruction of the mangrove forests had a
+[07:25] terrible impact on plant and animal life, and also badly affected the fishing industry,
+[07:32] which was a major source of employment for local people living in coastal areas. The
+[07:39] reforestation project involved hiring local people to plant and care for the new mangrove
+[07:47] trees. Millions of mangrove trees have now been planted, which has resulted in the return
+[07:54] of a healthy aquatic ecosystem. The mangroves also act as a defence against the increased
+[08:01] threat of flooding caused by climate change. What's more, the local economy is more stable,
+[08:09] and thousands more Madagascans are now able to send their children to school.
+[08:15] One other important point to consider...
 [08:22] You now have one minute to check your answers.
