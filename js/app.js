@@ -25,7 +25,8 @@
     sheetClose: $('btn-sheet-close'), scrim: $('scrim'), player: $('player'),
     help: $('help'), helpOpen: $('btn-help'), helpClose: $('btn-help-close'),
     theme: $('btn-theme'), toast: $('toast'),
-    top: document.querySelector('.top'), searchBtn: $('btn-search')
+    top: document.querySelector('.top'), searchBtn: $('btn-search'),
+    visitors: $('visitors'), vPeople: $('v-people'), vViews: $('v-views')
   };
 
   var tracks = [];      // barcha audiolar
@@ -373,6 +374,38 @@
       el.audio.volume = old;
       return ok;
     } catch (e) { return false; }
+  }
+
+  /* ---------------- tashrif sanagichi ---------------- */
+
+  function groupNum(n) {
+    // 12345 -> "12 345" (ingichka bo'shliq bilan)
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
+  }
+
+  /* Har bir brauzer bir marta "odam" sifatida sanaladi, ko'rish esa
+     har safar oshadi. Server javob bermasa - raqam umuman ko'rsatilmaydi. */
+  function loadVisitors() {
+    if (!window.fetch) return;
+    var fresh = !store('seen');
+    if (fresh) store('seen', '1');
+
+    fetch('/api/visits?new=' + (fresh ? '1' : '0'), {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' }
+    })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || typeof d.people !== 'number' || d.people < 1) return;
+        el.vPeople.textContent = groupNum(d.people);
+        el.vViews.textContent = groupNum(d.views);
+        el.visitors.hidden = false;
+        // tor ekranda matn qisqaradi - to'lig'i ustiga borganda ko'rinsin
+        el.visitors.title = groupNum(d.people) + ' odam kirgan \u00b7 '
+                          + groupNum(d.views) + ' ko\'rish';
+        syncTopHeight();
+      })
+      .catch(function () { /* sanagich ishlamasa sayt baribir ishlayveradi */ });
   }
 
   /* ---------------- yig'iluvchi sarlavha ---------------- */
@@ -910,6 +943,7 @@
     paintVolume();
 
     onScroll();
+    loadVisitors();
 
     syncPlayerHeight();
     syncTopHeight();

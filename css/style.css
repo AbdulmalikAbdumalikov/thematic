@@ -94,7 +94,30 @@ html { scroll-padding-top: calc(var(--top-h, 154px) + 8px); }
   gap: 12px;
 }
 
-.brand { display: flex; align-items: center; gap: 10px; }
+/* flex: none + nowrap - sanagich qo'shilganda sarlavha ikki qatorga bo'linmasin */
+.brand { display: flex; align-items: center; gap: 10px; flex: none; }
+.brand h1 { white-space: nowrap; }
+
+/* Tashrif sanagichi: brend yonida, tugmalargacha bo'sh joyni egallaydi */
+.visitors {
+  margin: 0 auto 0 14px;
+  font-size: 12.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* tor ekranda faqat odamlar soni qoladi */
+/* tor ekranda qisqaradi: "1 284 odam" */
+@media (max-width: 560px) {
+  .visitors { margin-left: 10px; font-size: 11.5px; }
+  .v-views { display: none; }
+}
+@media (max-width: 430px) {
+  .v-word { display: none; }
+}
 
 .brand h1 { font-size: 17px; }
 
