@@ -26,7 +26,6 @@
     help: $('help'), helpOpen: $('btn-help'), helpClose: $('btn-help-close'),
     theme: $('btn-theme'), toast: $('toast'),
     top: document.querySelector('.top'), searchBtn: $('btn-search'),
-    visitors: $('visitors'), vPeople: $('v-people'), vViews: $('v-views'),
     about: $('about'), aboutOpen: $('btn-about'), aboutClose: $('btn-about-close'),
     stViews: $('st-views'), stPeople: $('st-people'), stAudios: $('st-audios')
   };
@@ -401,14 +400,8 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (!d || typeof d.people !== 'number' || d.people < 1) return;
+        // raqamlar navbarda turmaydi - faqat "Sayt haqida" oynasida
         visitStats = d;
-        el.vPeople.textContent = groupNum(d.people);
-        el.vViews.textContent = groupNum(d.views);
-        el.visitors.hidden = false;
-        // tor ekranda matn qisqaradi - to'lig'i ustiga borganda ko'rinsin
-        el.visitors.title = groupNum(d.people) + ' odam kirgan \u00b7 '
-                          + groupNum(d.views) + ' ko\'rish';
-        syncTopHeight();
       })
       .catch(function () { /* sanagich ishlamasa sayt baribir ishlayveradi */ });
   }
