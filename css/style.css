@@ -67,14 +67,23 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---------- Yuqori qism ---------- */
 
 .top {
-  position: sticky;
+  /* fixed + o'lchamdosh .top-spacer: sticky qidiruv ochilib-yopilganda
+     balandlik o'zgarsa joyidan siljib ketardi */
+  position: fixed;
   top: 0;
+  left: 0;
+  right: 0;
   z-index: 20;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
   padding: 14px 16px 12px;
   padding-top: calc(14px + env(safe-area-inset-top));
 }
+
+.top-spacer { height: var(--top-h, 154px); }
+
+/* scrollIntoView sarlavha ostiga yashirib qo'ymasin */
+html { scroll-padding-top: calc(var(--top-h, 154px) + 8px); }
 
 .top-inner {
   max-width: 760px;
@@ -117,7 +126,31 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- Qidiruv ---------- */
 
-.search-wrap { max-width: 760px; margin: 0 auto; }
+.search-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  /* pastga sirg'alganda yig'iladi - balandlik bo'yicha animatsiya */
+  overflow: hidden;
+  max-height: 120px;
+  opacity: 1;
+  transition: max-height .22s ease, opacity .16s ease;
+}
+
+/* Yig'ilgan holat: qidiruv maydoni yopiladi, yuqorida faqat belgi qoladi.
+   Qidiruvda matn turgan bo'lsa (.has-query) yopmaymiz - aks holda
+   ro'yxat filtrlangan, lekin nima qidirilgani ko'rinmay qolardi. */
+.top.is-compact:not(.is-search-open):not(.has-query) .search-wrap {
+  max-height: 0;
+  opacity: 0;
+}
+.top.is-compact:not(.is-search-open):not(.has-query) .top-inner { margin-bottom: 0; }
+
+.top.is-compact { padding-bottom: 10px; }
+.top-inner { transition: margin-bottom .22s ease; }
+
+#btn-search .search-ico { width: 17px; height: 17px; stroke: var(--fg); }
+#btn-search[aria-expanded="true"] { background: var(--inv-bg); border-color: var(--inv-bg); }
+#btn-search[aria-expanded="true"] .search-ico { stroke: var(--inv-fg); }
 
 .search {
   display: flex;

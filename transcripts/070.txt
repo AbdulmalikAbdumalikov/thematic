@@ -1,88 +1,77 @@
 [00:00] Section 4. You will hear a lecturer talking about the history of the electric guitar.
 [00:07] First, you have some time to look at questions 31 to 40.
-[00:12] Pause the recording for one minute.
-[00:16] Now listen carefully and answer questions 31 to 40.
-[00:27] During today's lecture in this series about the history of popular music,
-[00:34] I'm going to look at the different stages the electric guitar went through before we ended up
-[00:39] with the instrument we know so well today. The driving force behind the invention of the
-[00:45] electric guitar was simply the search for a louder sound. In the late 1890s, Orville Gibson, founder
-[00:54] of the Gibson-Mandalin Guitar Manufacturing Company, designed a guitar with an arched or
-[01:00] curved top as is found on a violin. This made it both stronger and louder than earlier designs,
-[01:08] but it was still hard to hear amongst other, louder instruments. During the 1920s,
-[01:15] with the beginnings of big band music, commercial radio, and the rise of the recording industry,
-[01:21] the need to increase the volume of the guitar became even more important. Around 1925,
-[01:29] John Dapiera came up with a solution.
-[01:32] He designed a guitar, known as the National Guitar, with a metal body which had metal
-[01:39] resonating cones built into the top.
-[01:42] It produced a brash tone, which became popular with guitarists who played blues, but was
-[01:49] unsuitable for many other types of music.
-[01:53] Another way of increasing the volume was thought of in the 1930s.
-[01:57] The C.F. Martin Company became known for its dreadnought, a large, flat-top acoustic guitar
-[02:05] that used steel strings instead of the traditional gut ones.
+[00:14] Pause the recording for one minute.
+[00:22] Now listen carefully and answer questions 31 to 40.
+[00:29] During today's lecture in this series about the history of popular music,
+[00:33] I'm going to look at the different stages the electric guitar went through before we
+[00:38] ended up with the instrument we know so well today.
+[00:42] The driving force behind the invention of the electric guitar was simply the search
+[00:48] for a louder sound.
+[00:50] In the late 1890s, Orville Gibson, founder of the Gibson Mandolin Guitar Manufacturing
+[00:57] company designed a guitar with an arched or curved top as is found on a violin.
+[01:03] This made it both stronger and louder than earlier designs,
+[01:08] but it was still hard to hear amongst other, louder instruments.
+[01:13] During the 1920s, with the beginnings of big band music, commercial radio, and the rise of
+[01:19] the recording industry, the need to increase the volume of the guitar became even more important.
+[01:25] Around 1925, John Dapiero came up with a solution.
+[01:32] He designed a guitar, known as the National Guitar,
+[01:36] with a metal body which had metal resonating cones built into the top.
+[01:42] It produced a brash tone, which became popular with the guitarists who played blues,
+[01:48] but was unsuitable for many other types of music.
+[01:52] Another way of increasing the volume was thought of in the 1930s.
+[01:57] The C.F. Martin Company became known for its Dreadnought,
+[02:02] a large flat-top acoustic guitar that used steel strings instead of the traditional gut ones.
 [02:09] It was widely imitated by other makers.
 [02:13] These mechanical fixes helped, but only up to a point.
-[02:17] So, guitarists began to look at the possibilities offered by the new field of electronic amplification.
+[02:16] So, guitarists began to look at the possibilities offered by the new field of electronic amplification.
 [02:25] What guitar players needed was a way to separate the guitar's sound and boost it in isolation
-[02:31] from the rest of a band or the surroundings.
-[02:35] Guitar makers and players began experimenting with electrical pickups which are the main
+[02:31] from the rest of a band, or the surroundings.
+[02:35] Guitar makers and players began experimenting with electrical pickups, which are the main
 [02:40] means of amplification used today.
-[02:44] The first successful one was invented in 1931 by George Beecham.
-[02:51] He introduced to the market a guitar known as the Frying Pan, because the playing area
-[02:57] consisted of a small, round disc.
-[03:01] The guitar was hollow and was made of aluminum and steel.
-[03:06] He amplified the sound by using a pair of horseshoe-shaped magnets.
-[03:11] It was the first commercially successful electric guitar.
+[02:43] The first successful one was invented in 1931 by George Beecham.
+[02:51] He introduced to the market a guitar known as the frying pan because the playing area
+[02:57] consisted of a small round disc.
+[03:00] The guitar was hollow and was made of aluminum and steel.
+[03:05] He amplified the sound by using a pair of horseshoe-shaped magnets.
+[03:10] It was the first commercially successful electric guitar.
 [03:16] So by the mid-1930s, an entirely new kind of sound was born.
-[03:21] Yet along with its benefits,
-[03:23] the new technology brought problems.
-[03:27] The traditional hollow body of a guitar
-[03:30] caused distortion and feedback
-[03:32] when combined with electromagnetic pickups.
-[03:36] Musicians and manufacturers realized
-[03:38] that a new kind of guitar should be designed from scratch
-[03:42] with amplification in mind.
-[03:45] In 1935, Adolf Rickenbacker produced a guitar
-[03:49] which took his name.
-[03:50] the Rickenbacker Electro Spanish.
-[03:53] It was the first guitar produced in plastic,
-[03:57] which because of its weight,
-[03:59] vibrated less readily than wood.
-[04:02] It eliminated the problems of earlier versions,
-[04:04] which were plagued by acoustic feedback.
-[04:08] The Electro Spanish had its own problems however,
-[04:11] because it was very heavy,
-[04:13] smaller than other guitars of the period,
-[04:16] and was quite awkward to play.
-[04:19] Developments continued, and in 1941,
-[04:23] Les Paul made a guitar which he called the Log,
-[04:27] and true to its name, it was totally solid.
-[04:31] All previous guitars had been hollow or partly hollow.
-[04:36] It looked slightly strange,
-[04:38] but the next step had been made
-[04:40] towards the modern electric guitar.
-[04:44] The first guitar successfully produced in large numbers
-[04:48] was made in 1950 by Leo Fender.
-[04:52] His Spanish style electric guitar
-[04:54] known as a Fender Broadcaster had a bolt-on neck
+[03:21] Yet along with its benefits, the new technology brought problems.
+[03:27] The traditional hollow body of a guitar caused distortion and feedback when combined with
+[03:33] electromagnetic pickups.
+[03:35] Musicians and manufacturers realized that a new kind of guitar should be designed from
+[03:41] scratch with amplification in mind.
+[03:45] In 1935, Adolph Rickenbacker produced a guitar which took his name, the Rickenbacker Electro-Spanish.
+[03:53] It was the first guitar produced in plastic, which because of its weight, vibrated less
+[04:00] readily than wood.
+[04:01] It eliminated the problems of earlier versions, which were plagued by acoustic feedback.
+[04:08] The Electro-Spanish had its own problems, however, because it was very heavy, smaller
+[04:14] than other guitars of the period, and was quite awkward to play.
+[04:19] Developments continued, and in 1941, Les Paul made a guitar which he called the Log, and
+[04:27] true to its name, it was totally solid.
+[04:30] All previous guitars had been hollow or partly hollow.
+[04:36] It looked slightly strange, but the next step had been made towards the modern electric guitar.
+[04:44] The first guitar successfully produced in large numbers was made in 1950 by Leo Fender.
+[04:52] His Spanish-style electric guitar, known as a Fender Broadcaster, had a bolt-on neck
 [04:58] and was initially criticized by competitors
 [05:01] as being very simple and lacking in craftsmanship.
 [05:04] Yet it was immediately successful
 [05:06] and was particularly suited to mass production,
 [05:09] spurring other guitar companies to follow Fender's lead.
-[05:13] In 1951, Leo Fender revolutionized the music world
-[05:18] yet again when he produced an electric bass guitar.
-[05:22] This was the first commercially successful bass model to be played like a guitar.
-[05:28] It was easier for players to hit an exact note, that's why it was called the precision.
-[05:34] Although there had already been electric stand-up basses, this was much more portable.
-[05:40] It is now standard in the lineup of any rock band, and some historians suggest that entire
-[05:46] Other genres of music, such as reggae and funk, could not exist without it.
-[05:52] In 1952, the Gibson Company became Fender's first major competitor when Ted McCarty created
-[05:59] the Gibson Les Paul guitar.
+[05:13] In 1951, Leo Fender revolutionized the music world yet again
+[05:18] when he produced an electric bass guitar.
+[05:22] This was the first commercially successful bass model
+[05:25] to be played like a guitar.
+[05:27] It was easier for players to hit an exact note, that's why it was called the precision.
+[05:34] Although there had already been electric stand-up bases, this was much more portable.
+[05:40] It is now standard in the line-up of any rock band, and some historians suggest that entire
+[05:46] genres of music such as reggae and funk could not exist without it.
+[05:51] In 1952, the Gibson Company became Fender's first major competitor when Ted McCarty created
+[05:58] the Gibson Les Paul guitar.
 [06:02] It was distinctive because it was colored gold.
 [06:05] The reason for this was to disguise the fact that it was made from two different kinds
 [06:10] of wood.
-[06:12] In 1954, Leo Fender responded to this successful instrument by introducing the Fender Stratocaster.
-[06:20] It is easily identified by its double cutaway design and three pickups.
+[06:11] In 1954, Leo Fender responded to this successful instrument by introducing the Fender Stratocaster.
+[06:19] It is easily identified by its double cutaway design and three pickups.
 [06:27] This model may be the most influential electric guitar ever produced.
 [06:31] The modern guitar as we know it was here to stay.
 [06:38] That is the end of section four.

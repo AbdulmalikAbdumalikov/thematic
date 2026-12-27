@@ -24,7 +24,8 @@
     sheet: $('sheet'), sheetTitle: $('sheet-title'), sheetBody: $('sheet-body'),
     sheetClose: $('btn-sheet-close'), scrim: $('scrim'), player: $('player'),
     help: $('help'), helpOpen: $('btn-help'), helpClose: $('btn-help-close'),
-    theme: $('btn-theme'), toast: $('toast')
+    theme: $('btn-theme'), toast: $('toast'),
+    top: document.querySelector('.top'), searchBtn: $('btn-search')
   };
 
   var tracks = [];      // barcha audiolar
@@ -69,6 +70,11 @@
 
   /* Pleyerning haqiqiy balandligini --player-h ga yozadi, shunda sahifa
      oxiri va transkript paneli hech qachon pleyer ostida qolmaydi. */
+  function syncTopHeight() {
+    var h = Math.round(document.querySelector('.top').getBoundingClientRect().height);
+    if (h > 0) document.documentElement.style.setProperty('--top-h', h + 'px');
+  }
+
   function syncPlayerHeight() {
     var h = Math.round(el.player.getBoundingClientRect().height);
     if (h > 0) document.documentElement.style.setProperty('--player-h', h + 'px');
@@ -152,6 +158,7 @@
 
   function applyFilter(q) {
     q = (q || '').trim().toLowerCase();
+    if (el.top) el.top.classList.toggle('has-query', !!q);
     var digits = q.replace(/\D/g, '');
 
     if (!q) {
@@ -366,6 +373,49 @@
       el.audio.volume = old;
       return ok;
     } catch (e) { return false; }
+  }
+
+  /* ---------------- yig'iluvchi sarlavha ---------------- */
+
+  var compact = false;
+
+  /* Ikki xil chegara (90 va 30) ataylab: yig'ilganda sahifa qisqaradi va
+     scroll biroz yuqoriga suriladi - bitta chegara bo'lsa ochilib-yopilib
+     titrab qolardi. */
+  function onScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+    if (!compact && y > 90) setCompact(true);
+    else if (compact && y < 30) setCompact(false);
+  }
+
+  function setCompact(on) {
+    compact = on;
+    el.top.classList.toggle('is-compact', on);
+    el.searchBtn.hidden = !on;
+    if (!on) closeSearch();
+  }
+
+  function openSearch() {
+    if (compact) {
+      el.top.classList.add('is-search-open');
+      el.searchBtn.setAttribute('aria-expanded', 'true');
+    }
+    el.search.focus();
+    el.search.select();
+  }
+
+  function closeSearch() {
+    el.top.classList.remove('is-search-open');
+    el.searchBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  function toggleSearch() {
+    if (el.top.classList.contains('is-search-open')) {
+      closeSearch();
+      el.search.blur();
+    } else {
+      openSearch();
+    }
   }
 
   /* ---------------- transkript ---------------- */
@@ -598,6 +648,7 @@
       el.search.value = '';
       applyFilter('');
       el.search.blur();
+      closeSearch();
     }
   });
 
@@ -606,6 +657,18 @@
     applyFilter('');
     el.search.focus();
   });
+
+  el.searchBtn.addEventListener('click', toggleSearch);
+
+  /* bo'sh qidiruvdan chiqilsa - o'zi yig'iladi.
+     kechikish kerak: tozalash tugmasi bosilganda blur undan oldin keladi */
+  el.search.addEventListener('blur', function () {
+    setTimeout(function () {
+      if (!el.search.value && document.activeElement !== el.search) closeSearch();
+    }, 140);
+  });
+
+  window.addEventListener('scroll', onScroll, { passive: true });
 
   el.list.addEventListener('click', function (e) {
     var row = e.target.closest ? e.target.closest('.row') : null;
@@ -774,7 +837,7 @@
 
     var k = e.key;
 
-    if (k === '/') { e.preventDefault(); el.search.focus(); el.search.select(); return; }
+    if (k === '/') { e.preventDefault(); openSearch(); return; }
     if (k === '?') { el.help.hidden = !el.help.hidden; return; }
 
     switch (k) {
@@ -846,9 +909,14 @@
     if (store('muted')) el.audio.muted = true;
     paintVolume();
 
+    onScroll();
+
     syncPlayerHeight();
+    syncTopHeight();
     window.addEventListener('resize', syncPlayerHeight);
+    window.addEventListener('resize', syncTopHeight);
     if (window.ResizeObserver) {
+      new ResizeObserver(syncTopHeight).observe(el.top);
       new ResizeObserver(syncPlayerHeight).observe(el.player);
     }
 
