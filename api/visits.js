@@ -11,17 +11,21 @@
  * Javob: { "people": 123, "views": 456 }
  */
 
-// Upstash'ni Vercel orqali ulaganda o'zgaruvchilar turlicha nomlanishi mumkin
-var URL_KEYS = ['KV_REST_API_URL', 'UPSTASH_REDIS_REST_URL', 'REDIS_REST_URL'];
-var TOKEN_KEYS = ['KV_REST_API_TOKEN', 'UPSTASH_REDIS_REST_TOKEN', 'REDIS_REST_TOKEN'];
+/* Upstash'ni Vercel orqali ulaganda o'zgaruvchi nomi ulanish nomiga qarab
+   prefiks olishi mumkin (masalan STORAGE_KV_REST_API_URL), shuning uchun
+   aniq nomni emas, oxiri mos keladigan har qanday nomni qidiramiz. */
+var URL_SUFFIX = /(^|_)(KV_REST_API_URL|UPSTASH_REDIS_REST_URL|REDIS_REST_URL)$/;
+var TOKEN_SUFFIX = /(^|_)(KV_REST_API_TOKEN|UPSTASH_REDIS_REST_TOKEN|REDIS_REST_TOKEN)$/;
 
 var KEY_PEOPLE = 'aa:people';
 var KEY_VIEWS = 'aa:views';
 
-function envOne(names) {
+function envOne(pattern) {
+  var names = Object.keys(process.env);
   for (var i = 0; i < names.length; i++) {
-    var v = process.env[names[i]];
-    if (v) return v.replace(/\/+$/, '');
+    if (pattern.test(names[i]) && process.env[names[i]]) {
+      return process.env[names[i]].replace(/\/+$/, '');
+    }
   }
   return null;
 }
@@ -34,8 +38,8 @@ function toNum(x) {
 module.exports = async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
 
-  var base = envOne(URL_KEYS);
-  var token = envOne(TOKEN_KEYS);
+  var base = envOne(URL_SUFFIX);
+  var token = envOne(TOKEN_SUFFIX);
   if (!base || !token) {
     // Ombor hali ulanmagan — sayt buni jim o'tkazib yuboradi
     res.status(503).json({ error: 'storage_not_configured' });

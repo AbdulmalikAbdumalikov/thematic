@@ -26,7 +26,9 @@
     help: $('help'), helpOpen: $('btn-help'), helpClose: $('btn-help-close'),
     theme: $('btn-theme'), toast: $('toast'),
     top: document.querySelector('.top'), searchBtn: $('btn-search'),
-    visitors: $('visitors'), vPeople: $('v-people'), vViews: $('v-views')
+    visitors: $('visitors'), vPeople: $('v-people'), vViews: $('v-views'),
+    about: $('about'), aboutOpen: $('btn-about'), aboutClose: $('btn-about-close'),
+    stViews: $('st-views'), stPeople: $('st-people'), stAudios: $('st-audios')
   };
 
   var tracks = [];      // barcha audiolar
@@ -385,6 +387,8 @@
 
   /* Har bir brauzer bir marta "odam" sifatida sanaladi, ko'rish esa
      har safar oshadi. Server javob bermasa - raqam umuman ko'rsatilmaydi. */
+  var visitStats = null;
+
   function loadVisitors() {
     if (!window.fetch) return;
     var fresh = !store('seen');
@@ -397,6 +401,7 @@
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) {
         if (!d || typeof d.people !== 'number' || d.people < 1) return;
+        visitStats = d;
         el.vPeople.textContent = groupNum(d.people);
         el.vViews.textContent = groupNum(d.views);
         el.visitors.hidden = false;
@@ -406,6 +411,13 @@
         syncTopHeight();
       })
       .catch(function () { /* sanagich ishlamasa sayt baribir ishlayveradi */ });
+  }
+
+  function openAbout() {
+    el.stAudios.textContent = tracks.length ? groupNum(tracks.length) + ' ta' : '\u2014';
+    el.stViews.textContent = visitStats ? groupNum(visitStats.views) : '\u2014';
+    el.stPeople.textContent = visitStats ? groupNum(visitStats.people) : '\u2014';
+    el.about.hidden = false;
   }
 
   /* ---------------- yig'iluvchi sarlavha ---------------- */
@@ -772,6 +784,12 @@
     if (el.audio.paused) play();
   });
 
+  el.aboutOpen.addEventListener('click', openAbout);
+  el.aboutClose.addEventListener('click', function () { el.about.hidden = true; });
+  el.about.addEventListener('click', function (e) {
+    if (e.target === el.about) el.about.hidden = true;
+  });
+
   el.helpOpen.addEventListener('click', function () { el.help.hidden = false; });
   el.helpClose.addEventListener('click', function () { el.help.hidden = true; });
   el.help.addEventListener('click', function (e) {
@@ -860,8 +878,10 @@
     var typing = tag === 'input' || tag === 'textarea' || e.target.isContentEditable;
 
     if (e.key === 'Escape') {
+      if (!el.about.hidden) { el.about.hidden = true; return; }
       if (!el.help.hidden) { el.help.hidden = true; return; }
       if (!el.sheet.hidden) { closeTranscript(); return; }
+      if (!el.volPanel.hidden) { closeVolume(); return; }
       if (!el.rates.hidden) { el.rates.hidden = true; return; }
     }
 

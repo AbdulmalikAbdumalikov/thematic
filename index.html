@@ -18,6 +18,7 @@
     </div>
     <p class="visitors" id="visitors" hidden><span id="v-people">—</span> odam<span class="v-word"> kirgan</span><span class="v-views"> · <span id="v-views">—</span> ko'rish</span></p>
     <div class="top-actions">
+      <button type="button" class="icon-btn icon-btn-info" id="btn-about" aria-label="Sayt haqida" title="Sayt haqida">!</button>
       <button type="button" class="icon-btn" id="btn-search" aria-label="Qidirish" title="Qidirish · /" aria-expanded="false" hidden><svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg></button>
       <button type="button" class="icon-btn" id="btn-help" aria-label="Klaviatura tugmalari" title="Klaviatura (?)">?</button>
       <button type="button" class="icon-btn" id="btn-theme" aria-label="Rejimni almashtirish" title="Qora / oq rejim">◐</button>
@@ -118,6 +119,22 @@
 </footer>
 
 <!-- KLAVIATURA -->
+<div class="modal" id="about" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="about-title">
+    <div class="sheet-head">
+      <h2 id="about-title">Sayt haqida</h2>
+      <button type="button" class="icon-btn" id="btn-about-close" aria-label="Yopish">✕</button>
+    </div>
+    <dl class="keys stats">
+      <div><dt>Kirishlar</dt><dd id="st-views">—</dd></div>
+      <div><dt>Unikal kirishlar</dt><dd id="st-people">—</dd></div>
+      <div><dt>Audiolar</dt><dd id="st-audios">—</dd></div>
+      <div><dt>Sayt yasalgan</dt><dd>27-dekabr, 2026</dd></div>
+      <div><dt>Dasturchi</dt><dd><a class="dev-link" href="https://abdulmalik.uz" target="_blank" rel="noopener noreferrer">abdulmalik.uz</a></dd></div>
+    </dl>
+  </div>
+</div>
+
 <div class="modal" id="help" hidden>
   <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="help-title">
     <div class="sheet-head">
