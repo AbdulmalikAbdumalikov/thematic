@@ -1,0 +1,11 @@
+# MP3 lar repoda saqlanmaydi - ular GitHub Releases orqali tarqatiladi.
+# Mahalliy ishlatish uchun audio/ papkasi o'z joyida qoladi.
+audio/
+
+# Mahalliy sozlamalar va vaqtinchalik fayllar
+.claude/
+__pycache__/
+*.pyc
+*.part
+.DS_Store
+Thumbs.db

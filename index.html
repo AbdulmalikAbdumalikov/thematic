@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Audio Arxiv</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><rect x='22' y='30' width='10' height='40' fill='white'/><rect x='45' y='18' width='10' height='64' fill='white'/><rect x='68' y='38' width='10' height='24' fill='white'/></svg>">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <h1>Audio Arxiv</h1>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="btn-help" aria-label="Klaviatura tugmalari" title="Klaviatura (?)">?</button>
+      <button type="button" class="icon-btn" id="btn-theme" aria-label="Rejimni almashtirish" title="Qora / oq rejim">◐</button>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <label class="search" for="search">
+      <svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+      <input id="search" type="text" inputmode="numeric" autocomplete="off" spellcheck="false"
+             placeholder="Raqam qidiring — 001, 075, 233…" aria-label="Raqam bo'yicha qidirish">
+      <button type="button" class="clear-btn" id="btn-clear" aria-label="Tozalash" hidden>✕</button>
+    </label>
+    <p class="hint" id="count">—</p>
+  </div>
+</header>
+
+<main id="main">
+  <div class="banner" id="banner" hidden></div>
+  <ul class="list" id="list" aria-label="Audio ro'yxati"></ul>
+  <p class="empty" id="empty" hidden>Hech narsa topilmadi.</p>
+</main>
+
+<!-- TRANSKRIPT -->
+<section class="sheet" id="sheet" aria-labelledby="sheet-title" hidden>
+  <div class="sheet-head">
+    <div>
+      <p class="sheet-kicker">Transkript</p>
+      <h2 id="sheet-title">—</h2>
+    </div>
+    <button type="button" class="icon-btn" id="btn-sheet-close" aria-label="Yopish">✕</button>
+  </div>
+  <div class="sheet-body" id="sheet-body"></div>
+</section>
+<div class="scrim" id="scrim" hidden></div>
+
+<!-- PLEYER -->
+<footer class="player" id="player" aria-label="Pleyer">
+  <div class="seek-row">
+    <span class="time" id="time-now">0:00</span>
+    <input type="range" id="seek" class="seek" min="0" max="1000" value="0" step="1" aria-label="Vaqt">
+    <span class="time" id="time-end">0:00</span>
+  </div>
+
+  <div class="player-main">
+    <div class="now" id="now">
+      <img class="now-cover" id="now-cover" alt="" hidden>
+      <span class="now-num" id="now-num">—</span>
+      <span class="now-title" id="now-title">Audio tanlanmagan</span>
+    </div>
+
+    <div class="controls">
+      <button type="button" class="ctl" id="btn-prev" aria-label="Oldingi audio" title="Oldingi · P">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="20,5 20,19 9,12"/><rect x="5" y="5" width="2.6" height="14"/></svg>
+      </button>
+      <button type="button" class="ctl" id="btn-back" aria-label="5 soniya orqaga" title="5s orqaga · ←">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>
+        <span class="ctl-sub">5</span>
+      </button>
+      <button type="button" class="ctl ctl-play" id="btn-play" aria-label="Play / Pauza" title="Play / Pauza · Space">
+        <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7,4 20,12 7,20"/></svg>
+        <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+      </button>
+      <button type="button" class="ctl" id="btn-fwd" aria-label="5 soniya oldinga" title="5s oldinga · →">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V2l5 4-5 4V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg>
+        <span class="ctl-sub">5</span>
+      </button>
+      <button type="button" class="ctl" id="btn-next" aria-label="Keyingi audio" title="Keyingi · N">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="4,5 4,19 15,12"/><rect x="16.4" y="5" width="2.6" height="14"/></svg>
+      </button>
+    </div>
+
+    <div class="extras">
+      <button type="button" class="pill" id="btn-transcript" title="Transkript · T">Transkript</button>
+      <button type="button" class="pill pill-rate" id="btn-rate" title="Tezlik" aria-haspopup="true" aria-expanded="false">1×</button>
+    </div>
+  </div>
+
+  <div class="rates" id="rates" hidden>
+    <button type="button" data-rate="0.25">0.25×</button>
+    <button type="button" data-rate="0.5">0.5×</button>
+    <button type="button" data-rate="0.75">0.75×</button>
+    <button type="button" data-rate="1">1×</button>
+    <button type="button" data-rate="1.5">1.5×</button>
+    <button type="button" data-rate="2">2×</button>
+    <button type="button" data-rate="4">4×</button>
+  </div>
+</footer>
+
+<!-- KLAVIATURA -->
+<div class="modal" id="help" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="sheet-head">
+      <h2 id="help-title">Klaviatura</h2>
+      <button type="button" class="icon-btn" id="btn-help-close" aria-label="Yopish">✕</button>
+    </div>
+    <dl class="keys">
+      <div><dt><kbd>Space</kbd> <kbd>K</kbd></dt><dd>Play / Pauza</dd></div>
+      <div><dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>5 soniya orqaga / oldinga</dd></div>
+      <div><dt><kbd>N</kbd> <kbd>P</kbd></dt><dd>Keyingi / oldingi audio</dd></div>
+      <div><dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>Ovoz balandligi</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>Ovozni o'chirish</dd></div>
+      <div><dt><kbd>1</kbd> … <kbd>7</kbd></dt><dd>Tezlik: 0.25× 0.5× 0.75× 1× 1.5× 2× 4×</dd></div>
+      <div><dt><kbd>[</kbd> <kbd>]</kbd></dt><dd>Tezlikni bir pog'ona past / baland</dd></div>
+      <div><dt><kbd>0</kbd></dt><dd>Boshidan boshlash</dd></div>
+      <div><dt><kbd>T</kbd></dt><dd>Transkriptni ochish / yopish</dd></div>
+      <div><dt><kbd>/</kbd></dt><dd>Qidiruvga o'tish</dd></div>
+      <div><dt><kbd>Enter</kbd></dt><dd>Qidiruvdagi birinchi natijani ijro etish</dd></div>
+      <div><dt><kbd>Esc</kbd></dt><dd>Yopish / qidiruvdan chiqish</dd></div>
+    </dl>
+    <p class="note">Telefonda hammasi pastdagi tugmalar orqali ishlaydi.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<audio id="audio" preload="metadata"></audio>
+
+<script src="data/tracks.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+[00:00] you will hear a design and technology lecturer talking about inclusive design.
+[00:05] First, you have some time to look at questions 31 to 40.
+[01:00] Now listen carefully and answer questions 31 to 40.
+[01:08] It's only relatively recently that designers have become aware of the need
+[01:12] to be inclusive when designing products.
+[01:16] But what does that mean exactly?
+[01:18] Well, it simply means designing products that span economic, social and cultural barriers.
+[01:26] It means making sure products are accessible, so that as many different types of people
+[01:31] as possible can use them without any type of adaptation having to be made to the original
+[01:38] design.
+[01:40] Inclusive design is often linked with universal design, although they are not quite the same
+[01:45] thing.
+[01:47] Successful design aims to make products that work for everyone and that includes considering
+[01:52] the needs of people who have cognitive difficulties, which can present quite a challenge.
+[01:59] Today, examples of successful inclusive design can be seen all around us.
+[02:05] In workplaces, it is common to see desks which can be adjusted to suit people of different
+[02:11] heights or for wheelchair users.
+[02:15] This still isn't always the case, however, and is one reason why office workers often
+[02:20] suffer from back or neck problems.
+[02:24] You'll find another example in the public toilets of countless hotels, airports and
+[02:30] offices.
+[02:32] Taps that you activate by sensor require no pressing or twisting movements.
+[02:38] These are not only more hygienic, they're also easier for people with dexterity or mobility
+[02:44] issues. The tech industry has been criticized in the past for focusing too
+[02:50] much on young consumers, but this is changing. Many products are now designed
+[02:57] with the elderly in mind. For example, it's well known that vision declines
+[03:03] with age and that we also become worse at distinguishing between similar colors,
+[03:09] In particular, shades of blue, which is why software designers rarely create interfaces with this colour.
+[03:18] Motor skills also decline with age and some people have difficulty doing everyday things like picking up a cup or opening a door.
+[03:28] This can also affect their ability to use a mouse or keyboard.
+[03:33] So voice access is now a routine way of making commands.
+[03:39] It's worth looking at the problems non-inclusive designs cause when not enough consideration is given to a range of users,
+[03:53] as it can have a serious impact on people's lives.
+[03:57] Access is one obvious example because it has such a huge impact on disabled people's independence.
+[04:05] Not being able to access public transport because buses or trains are not wheelchair friendly
+[04:13] means many disabled people can't go out unless someone goes with them.
+[04:19] Safety is another issue. Inexplicably, most cars are still crash tested using a dummy based on an average sized male.
+[04:29] This has safety implications for all women, particularly those who are pregnant, as the seatbelts worn by the dummy are not adapted to accommodate them.
+[04:42] Over the past 100 years, workplaces in the UK have, on the whole, become considerably safer.
+[04:50] Employers are legally required to provide well-maintained Personal Protective Equipment, or PPE, anything from goggles to full body suits, to workers who need it, free of charge.
+[05:03] But most PPE is designed to fit men.
+[05:07] A recent report found that employers often think that when it comes to female workers,
+[05:14] all they need to do to comply with this legal requirement is to buy jackets, for example,
+[05:20] designed for a small man.
+[05:22] The problem with this is that women can be tall and still have much smaller shoulders
+[05:28] than the average man.
+[05:31] Ill-fitting PPE such as high-vis jackets, vests and body armour can put women at risk.
+[05:39] The report found that 95% of women said that their PPE often hampered their work and that
+[05:46] this problem was worst in the emergency services, particularly the police.
+[05:53] Another problem is related to comfort at work.
+[05:57] A very common scenario in offices in summertime is to see women wrapped in blankets or wearing
+[06:03] sweaters while the air conditioning is on high.
+[06:07] Meanwhile, the men are in shorts and t-shirts.
+[06:12] This is due to differences in metabolic rates for men and women.
+[06:17] There is a standard setting for air conditioning to be at a temperature of 21 degrees, designed
+[06:23] to suit men, and in most modern offices it's not possible to turn the air conditioning
+[06:29] up or down. This means that many offices which mainly employ women are wasting energy by
+[06:36] having the air conditioning set too high. As you can see from the examples I've just
+[06:43] mentioned, there are serious consequences for designs which don't consider the needs
+[06:48] You now have one minute to check your answers.

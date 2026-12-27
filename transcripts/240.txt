@@ -1,0 +1,52 @@
+[00:00] You will hear part of a lecture for astronomy students about the need for a system to manage satellites and other objects orbiting the Earth.
+[00:09] First, you have some time to look at questions 31 to 40.
+[00:14] Now listen carefully and answer questions 31 to 40.
+[01:09] In today's astronomy lecture, I'm going to talk about the need for a system to manage the movement of satellites and other objects in orbit around the Earth.
+[01:24] In other words, a space traffic management system.
+[01:28] We already have effective air traffic control systems that are used internationally to ensure that planes navigate our skies safely.
+[01:38] Well, space traffic management is a similar concept, but focusing on the control of satellites.
+[01:45] The aim of such a system would be to prevent the danger of collisions in space
+[01:51] between the objects in orbit around the Earth.
+[01:54] In order to do this, we'd need to have a set of legal measures,
+[01:59] and we'd also have to develop the technical systems to enable us to prevent such accidents.
+[02:06] But unfortunately, at present, we don't actually have a space traffic management system that works.
+[02:14] So, why not? What are the problems in developing such a system?
+[02:20] Well, for one thing, satellites are relatively cheap these days, compared with how they were in the past,
+[02:28] meaning that more people can afford to put them into space.
+[02:32] So there's a lot more of them out there and people aren't just launching single satellites
+[02:39] but whole constellations consisting of thousands of them designed to work together.
+[02:45] So space is getting more crowded every day.
+[02:50] But in spite of this, one thing you may be surprised to learn is that you can launch
+[02:56] a satellite into space and once it's out there it doesn't have to send back any information
+[03:02] to Earth to allow its identification. So, while we have international systems for
+[03:09] ensuring we know where the planes in our skies are, and to prevent them from colliding with
+[03:15] one another, when it comes to the safety of satellites, at present we don't have anything
+[03:21] like enough proper ways of tracking them. And it isn't just entire satellites that
+[03:27] we need to consider. A greater threat is the huge amount of space debris in orbit around
+[03:34] the Earth, broken bits of satellite and junk from space stations and so on. And some of
+[03:41] these are so small that they can be very hard to identify, but they can still be very dangerous.
+[03:49] In addition, some operators may be unwilling to share information about the satellites
+[03:55] they've launched. For example, a satellite may be designed for military purposes or it
+[04:02] may have been launched for commercial reasons and the operators don't want competitors to
+[04:07] have information about it. And even if the operators are willing to provide it, the information
+[04:14] isn't easy to collect. Details are needed about the object itself as well as about its
+[04:21] location at a particular time and remember that a satellite isn't very big
+[04:27] and it's likely to be moving at thousands of kilometres an hour. We don't
+[04:33] have any sensors that can constantly follow something moving so fast so all
+[04:39] that the scientists can do is to put forward a prediction concerning where
+[04:44] the satellite is heading next. So those are some of the problems that we're
+[04:54] Let's consider now some of the solutions that have been suggested.
+[04:59] One key issue is the way in which information is dealt with.
+[05:05] We need more information, but it also needs to be accessible at a global level,
+[05:12] so we need to establish shared standards that we can all agree on
+[05:17] for the way in which this information is presented.
+[05:20] We already do this in other areas of science, so although this is a challenge, it's not an impossible task.
+[05:29] Then as all this information is collected, it needs to be put together so it can be used,
+[05:36] and that will involve creating a single database on which it can be entered.
+[05:42] As we continue to push forward new developments,
+[05:45] developments, congestion of the space environment is only going to increase. To
+[05:51] cope with this, we need to develop a system like the one I've described to
+[05:56] coordinate the work of the numerous spacecraft operators. But it's also
+[06:01] essential that this system is one that establishes trust in the people that use
+[06:05] it, both nationally and at a global level. One interesting development that I'll
+[06:12] You now have one minute to check your answers to part four.
